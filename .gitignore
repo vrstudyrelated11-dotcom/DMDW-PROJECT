@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/
+models/*
+!models/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+reports/*
+!reports/.gitkeep
+
+datasets/
