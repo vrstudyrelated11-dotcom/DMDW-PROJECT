@@ -1,0 +1,21 @@
+Si. No. (Col. 1),City (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1,Ahmedabad (Gujarat),99415,8092,107507,99413,8092,107505,6734,654,7388,3,1,4,7736,527,8263
+2,Bengaluru (Karnataka),32553,2538,35091,35473,2530,38003,5634,46,5680,11,0,11,5083,406,5489
+3,Chennai (Tamil Nadu),298659,30027,328686,21130,1077,22207,8525,167,8692,0,0,0,1398,97,1495
+4,Coimbatore (Tamil Nadu),28361,493,28854,28425,498,28923,8476,133,8609,0,0,0,1235,87,1322
+5,Delhi City,127830,2580,130410,103153,2377,105530,23208,146,23354,1316,43,1359,3698,107,3805
+6,Ghaziabad (Uttar Pradesh),5344,63,5407,11891,109,12000,264,0,264,0,0,0,79,0,79
+7,Hyderabad (Telangana),5906,257,6163,19366,1037,20403,4428,84,4512,0,0,0,2881,79,2960
+8,Indore (Madhya Pradesh),18408,982,19390,22699,1524,24223,3167,22,3189,0,0,0,309,13,322
+9,Jaipur (Rajasthan),19139,935,20074,19489,976,20465,9599,220,9819,2260,61,2321,1585,59,1644
+10,Kanpur (Uttar Pradesh),20596,82,20678,18359,39,18398,7200,32,7232,0,0,0,3193,69,3262
+11,Kochi (Kerala),20288,241,20529,23915,342,24257,21098,12,21110,0,0,0,794,14,808
+12,Kolkata (West Bengal),25958,4431,30389,14140,1089,15229,444,70,514,0,0,0,120,24,144
+13,Kozhikode (Kerala),3317,102,3419,17712,181,17893,3257,9,3266,6,0,6,870,7,877
+14,Lucknow (Uttar Pradesh),15901,33,15934,27465,695,28160,787,0,787,81,0,81,0,0,0
+15,Mumbai (Maharashtra),67018,2504,69522,44600,1424,46024,7104,74,7178,274,2,276,2814,102,2916
+16,Nagpur (Maharashtra),21896,1156,23052,21477,1089,22566,1280,17,1297,0,0,0,2983,103,3086
+17,Patna (Bihar),8413,614,9027,13064,0,13064,25,0,25,0,0,0,196,5,201
+18,Pune (Maharashtra),22559,1398,23957,20083,1204,21287,1073,11,1084,28,2,30,685,37,722
+19,Surat (Gujarat),65347,7770,73117,65314,7766,73080,2946,1,2947,0,0,0,1,0,1
+Total Cities,Total Cities,906908,64298,971206,627168,32049,659217,115249,1698,116947,3979,109,4088,35660,1736,37396

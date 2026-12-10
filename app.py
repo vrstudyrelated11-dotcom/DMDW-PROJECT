@@ -412,53 +412,150 @@ render_html("""
 
 
 # ============================================================
-# LOAD DATA
+# OPTIMIZED DATA LOADING
 # ============================================================
 
-data = load_all_datasets()
+def get_csv_signature(folder):
+
+    folder = Path(folder)
+
+    if not folder.exists():
+        return ()
+
+    files = []
+
+    for path in sorted(folder.rglob("*.csv")):
+
+        try:
+
+            stat = path.stat()
+
+            files.append((
+                str(path),
+                stat.st_mtime_ns,
+                stat.st_size
+            ))
+
+        except OSError:
+            continue
+
+    return tuple(files)
+
+
+@st.cache_data(show_spinner="Loading CrimeScope datasets...")
+def load_original_data(signature):
+
+    data = load_all_datasets()
+
+    if not data:
+
+        return (
+            {},
+            pd.DataFrame(),
+            {}
+        )
+
+    summary = inspect_datasets(data)
+
+    cleaned = clean_datasets(data)
+
+    return data, summary, cleaned
+
+
+# ------------------------------------------------------------
+# ORIGINAL DATASETS
+# ------------------------------------------------------------
+
+raw_signature = get_csv_signature(
+    ROOT / "datasets" / "raw"
+)
+
+data, summary, cleaned = load_original_data(
+    raw_signature
+)
+
 
 if not data:
+
     st.error(
-        "No CSV files found. Place NCRB CSV files inside "
-        "datasets/raw/ and restart."
+        "No CSV files found. Check datasets/raw/."
     )
+
     st.stop()
 
-summary = inspect_datasets(data)
-cleaned = clean_datasets(data)
+
+# ------------------------------------------------------------
+# EXPANDED DATASETS
+# ------------------------------------------------------------
+
 expanded_records = discover_expanded(ROOT)
 
-# One shared catalogue for the complete application. Original source tables
-# and expanded tables remain separate records (never row-concatenated).
-expanded_summary_rows = []
-for record in expanded_records:
-    frame = record["data"]
-    geo_col = next((c for c in frame.columns if any(
-        token in str(c).lower() for token in
-        ("state/ut", "state", "district", "city", "region", "unit")
-    )), None)
-    expanded_summary_rows.append({
-        "file": friendly_table_name(record["name"], record["kind"]),
-        "source_file": record["name"],
-        "rows": len(frame),
-        "columns": len(frame.columns),
-        "missing_cells": int(frame.isna().sum().sum()),
-        "duplicate_rows": int(frame.duplicated().sum()),
-        "numeric_columns": len(numeric_columns(frame)),
-        "geography_column": geo_col or "Not detected",
-        "family": record["kind"],
-        "source_group": "Expanded"
-    })
+
+# ------------------------------------------------------------
+# EXPANDED DATASET SUMMARY (CACHED)
+# ------------------------------------------------------------
+
+@st.cache_data(show_spinner=False)
+def build_expanded_summary(signature):
+    """Build the expanded-source catalogue once per dataset version."""
+    rows = []
+
+    for record in expanded_records:
+        frame = record["data"]
+        geo_col = next(
+            (
+                column
+                for column in frame.columns
+                if any(
+                    token in str(column).lower()
+                    for token in (
+                        "state/ut", "state", "district", "city", "region", "unit"
+                    )
+                )
+            ),
+            None,
+        )
+
+        rows.append({
+            "file": friendly_table_name(record["name"], record["kind"]),
+            "source_file": record["name"],
+            "rows": len(frame),
+            "columns": len(frame.columns),
+            "missing_cells": int(frame.isna().sum().sum()),
+            "duplicate_rows": int(frame.duplicated().sum()),
+            "numeric_columns": len(numeric_columns(frame)),
+            "geography_column": geo_col or "Not detected",
+            "family": record["kind"],
+            "source_group": "Expanded",
+        })
+
+    return pd.DataFrame(rows)
+
+
+expanded_summary = build_expanded_summary(
+    get_csv_signature(ROOT / "datasets" / "expanded")
+)
+
+# ------------------------------------------------------------
+# ORIGINAL DATASET SUMMARY
+# ------------------------------------------------------------
 
 original_summary = summary.copy()
 original_summary["source_file"] = original_summary["file"]
-original_summary["file"] = original_summary["file"].map(lambda n: friendly_table_name(n, "NCRB"))
+original_summary["file"] = original_summary["file"].map(
+    lambda name: friendly_table_name(name, "NCRB")
+)
 original_summary["family"] = "Original NCRB"
 original_summary["source_group"] = "Original"
+
+# ------------------------------------------------------------
+# COMBINED DATASET SUMMARY
+# ------------------------------------------------------------
+
 combined_summary = pd.concat(
-    [original_summary, pd.DataFrame(expanded_summary_rows)],
-    ignore_index=True
- ) if expanded_summary_rows else original_summary
+    [original_summary, expanded_summary],
+    ignore_index=True,
+) if not expanded_summary.empty else original_summary
 
 
 # ============================================================

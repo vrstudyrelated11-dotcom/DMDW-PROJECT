@@ -1,0 +1,63 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Within 2 Months - (Col. 3),2 to 3 Months - (Col. 4),3 to 6 Months - (Col. 5),6 to 12 Months - (Col. 6),1 to 2 Yrs - (Col. 7),More than 2 Yrs - (Col. 8),Total FR Submitted - (Col. 9)
+1,Murder,367,680,836,930,847,389,4049
+2,Culpable Homicide not amounting to Murder,79,118,116,86,76,21,496
+3,Causing Death by Negligence,3973,5595,7593,7426,3909,722,29218
+4,Dowry Deaths,137,245,172,52,43,5,654
+5,Abetment of Suicide,161,244,317,263,126,20,1131
+6,Attempt to Commit Murder,724,912,1027,927,657,214,4461
+7,Attempt to commit Culpable Homicide,108,121,115,130,23,7,504
+8,Attempt to Commit Suicide,28,36,83,95,64,12,318
+9,"Miscarriage, Infanticide, Foeticide and Abandonment",141,220,377,294,138,9,1179
+10,Hurt,13893,18594,12658,8657,5158,1638,60598
+11,Wrongful Restraint/Confinement,3023,2793,1015,694,196,54,7775
+12,Assault on Women with Intent to Outrage her Modesty,3144,3560,2459,1910,973,380,12426
+13,Kidnapping and Abduction,11008,13524,12223,10436,5115,1523,53829
+14,Human Trafficking,8,32,19,55,13,10,137
+15,Exploitation of Trafficked Person,1,2,1,2,1,0,7
+16,Selling of Minors for Prostitution,1,0,0,0,0,6,7
+17,Buying of Minors for Prostitution,0,0,0,0,1,1,2
+18,Rape,1512,1435,1089,610,300,69,5015
+19,Attempt to Commit Rape,334,266,200,84,49,12,945
+20,Unnatural Offences,46,34,19,24,4,2,129
+Offences Affecting the Human Body (Total),Offences Affecting the Human Body (Total),38688,48411,40319,32675,17693,5094,182880
+21,Offences against State,6,0,10,6,9,2,33
+Offences against the State (Total),Offences against the State (Total),6,0,10,6,9,2,33
+22,Unlawful Assembly,442,276,284,212,203,52,1469
+23,Riots,1076,1097,1065,1088,689,187,5202
+24,Offences promoting enmity between different groups,36,47,72,88,40,18,301
+25,Affray,11,9,6,4,1,0,31
+Offences against Public Tranquility (Total),Offences against Public Tranquility (Total),1565,1429,1427,1392,933,257,7003
+26,Theft,86527,90703,89709,69188,39822,7245,383194
+27,Burglary,5388,10689,13654,14628,7221,1753,53333
+28,Extortion & Blackmailing,399,536,433,553,321,147,2389
+29,Robbery,656,1320,1718,2146,1181,433,7454
+30,Attempt to Commit Dacoity/Robbery,10,24,22,19,15,0,90
+31,Dacoity,40,142,136,183,123,126,750
+32,Making Preparation and Assembly for committing Dacoity,0,7,1,2,10,7,27
+33,Criminal Misappropriation,16,39,88,29,6,0,178
+34,Criminal Breach of Trust,680,1081,1107,1226,996,423,5513
+35,Dishonestly Receiving/Dealing-in Stolen Property,30,33,41,68,50,65,287
+Offences against Property (Total),Offences against Property (Total),93746,104574,106909,88042,49745,10199,453215
+36,Counterfeiting,20,19,40,33,22,32,166
+37,"Forgery, Cheating & Fraud",5786,9240,12067,13110,9675,3446,53324
+Offences Relating to Documents & Property Marks (Total),Offences Relating to Documents & Property Marks (Total),5806,9259,12107,13143,9697,3478,53490
+38,Offences relating to Elections,8,11,30,65,36,12,162
+39,Disobedience to order duly promulgated by Public Servant,515,856,711,633,188,51,2954
+40,Harbouring an Offender,0,0,0,5,1,0,6
+41,Offences relating to Adulteration or Sale of Food/Drugs,17,14,5,2,5,1,44
+42,Rash Driving on Public way,4870,6827,7079,6702,3140,716,29334
+43,Obstruction on Public way,48,67,43,64,58,3,283
+44,Sale of obscene Books/Objects,1,1,9,22,2,0,35
+45,Obscene Acts and Songs at Public Places,149,183,157,219,42,11,761
+46,Offences relating to Religion,47,62,144,144,68,13,478
+47,Cheating by Impersonation,4,4,28,14,89,4,143
+48,Offences related to Mischief,97,145,136,131,60,13,582
+49,Arson,292,576,716,759,518,113,2974
+50,Criminal Trespass,1638,1642,1772,1153,825,184,7214
+51,Cruelty by Husband or his Relatives,4222,4131,3651,2831,1085,231,16151
+52,Circulate False/Fake News/Rumours,30,33,53,33,12,0,161
+53,Criminal Intimidation,3537,4429,2449,924,476,264,12079
+54,Insult to the Modesty of Women,110,128,187,186,112,54,777
+Miscellaneous IPC Crimes(Total),Miscellaneous IPC Crimes(Total),15585,19109,17170,13887,6717,1670,74138
+55,Other IPC crimes,11550,12071,12969,16456,8721,984,62751
+Total Cognizable IPC crimes,Total Cognizable IPC crimes,166946,194853,190911,165601,93515,21684,833510

@@ -1,0 +1,40 @@
+Sl. No. (Col. 1),State/UT (Col. 2),Jail Inspections - Medical - (Col. 3),Jail Inspections - Executive - (Col. 4),Jail Inspections - Judicial - (Col. 5),Jail Inspections - Others - (Col. 6),Jail Inspections - Total (Col. 3 + Col. 4 + Col. 5 + Col. 6) - (Col. 7)
+1,Andhra Pradesh,4411,883,494,166,5954
+2,Arunachal Pradesh,7,4,14,1,26
+3,Assam,550,185,63,212,1010
+4,Bihar,105,119,213,108,545
+5,Chhattisgarh,219,60,259,69,607
+6,Goa,1,20,2,2,25
+7,Gujarat,687,65,491,37,1280
+8,Haryana,1086,76,233,0,1395
+9,Himachal Pradesh,283,68,99,24,474
+10,Jharkhand,84,54,108,5,251
+11,Karnataka,687,220,430,70,1407
+12,Kerala,733,153,72,43,1001
+13,Madhya Pradesh,2318,231,885,355,3789
+14,Maharashtra,2136,57,247,35,2475
+15,Manipur,13,0,3,0,16
+16,Meghalaya,22,6,26,1,55
+17,Mizoram,72,14,50,13,149
+18,Nagaland,66,8,46,43,163
+19,Odisha,189,162,1594,121,2066
+20,Punjab,240,294,436,102,1072
+21,Rajasthan,1212,154,443,207,2016
+22,Sikkim,46,0,6,0,52
+23,Tamil Nadu,1423,204,330,93,2050
+24,Telangana,694,206,308,57,1265
+25,Tripura,543,506,210,365,1624
+26,Uttar Pradesh,1499,454,1392,205,3550
+27,Uttarakhand,37,12,64,0,113
+28,West Bengal,863,621,455,52,1991
+Total (States),Total (States),20226,4836,8973,2386,36421
+29,A & N Islands,24,5,24,4,57
+30,Chandigarh,42,8,8,5,63
+31,Dadra and Nagar Haveli and Daman and Diu,60,10,72,0,142
+32,Delhi,353,45,85,50,533
+33,Jammu & Kashmir,124,19,75,58,276
+34,Ladakh,19,7,8,0,34
+35,Lakshadweep,21,9,9,9,48
+36,Puducherry,2,0,3,0,5
+Total (UTs),Total (UTs),645,103,284,126,1158
+Total (All-India),Total (All-India),20871,4939,9257,2512,37579

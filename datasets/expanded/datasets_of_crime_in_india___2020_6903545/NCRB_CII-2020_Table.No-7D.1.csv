@@ -1,0 +1,21 @@
+Si. No (Col. 1),City (Col. 2),2018 - (Col. 3),2019 - (Col. 4),2020 - (Col. 5),Chargesheeting Rate (2020) - (Col. 6)
+1,Ahmedabad (Gujarat),9,10,9,87.5
+2,Bengaluru (Karnataka),14,12,13,62.5
+3,Chennai (Tamil Nadu),1,0,0,NA
+4,Coimbatore (Tamil nadu),0,0,0,NA
+5,Delhi City,0,2,1,100
+6,Ghaziabad (Uttar Pradesh),0,0,0,NA
+7,Hyderabad (Telangana),25,16,26,73.9
+8,Indore (Madhya Pradesh),7,9,12,100
+9,Jaipur (Rajasthan),76,168,134,34.2
+10,Kanpur (Uttar Pradesh),0,0,0,NA
+11,Kochi (Kerala),0,2,2,100
+12,Kolkata (West Bengal),3,5,2,66.7
+13,Kozhikode (Kerala),1,0,0,100
+14,Lucknow (Uttar Pradesh),0,0,0,NA
+15,Mumbai (Maharashtra),0,7,6,100
+16,Nagpur (Maharashtra),0,8,3,100
+17,Patna (Bihar),0,0,0,NA
+18,Pune (Maharashtra),1,0,1,100
+19,Surat (Gujarat),13,19,12,90.9
+Total Cities,Total Cities,150,258,221,53.8

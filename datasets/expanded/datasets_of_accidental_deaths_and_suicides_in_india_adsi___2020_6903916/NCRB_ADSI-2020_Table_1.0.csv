@@ -1,0 +1,40 @@
+Si. No.,Category,Cause,2019 - No.of Deaths,2019 - % Share (w.r.t. All India),2020 - No. of Deaths,2020 - % Share (w.r.t. All India),% Variation during 2020 over 2019
+1,A. Forces of Nature,Avalanche,35,0.4,13,0.2,-62.9
+2,A. Forces of Nature,Exposure to Cold ,796,9.8,776,10.5,-2.5
+3,A. Forces of Nature,Cyclone,33,0.4,37,0.5,12.1
+4,A. Forces of Nature,Tornado,15,0.2,16,0.2,6.7
+5,A. Forces of Nature,Tsunami,0,0,0,0,NA
+6,A. Forces of Nature,Earthquake,1,0,0,0,-100
+7,A. Forces of Nature,Epidemic,1,0,0,0,-100
+8,A. Forces of Nature,Flood,948,11.6,959,13,1.2
+9,A. Forces of Nature,Heat/Sun Stroke,1274,15.6,530,7.2,-58.4
+10,A. Forces of Nature,Landslide,264,3.2,295,4,11.7
+11,A. Forces of Nature,Lightning,2876,35.3,2862,38.6,-0.5
+12,A. Forces of Nature,Torrential Rain,69,0.8,43,0.6,-37.7
+13,A. Forces of Nature,Forest Fire,9,0.1,13,0.2,44.4
+14,A. Forces of Nature,Causes other than above,1824,22.4,1861,25.1,2
+15,A. Forces of Nature,Total (A),8145,100,7405,100,-9.1
+1,B. Other Causes,Air-Crash,12,0,26,0,116.7
+2,B. Other Causes,Ship Accidents,0,0,0,0,0
+3,B. Other Causes,Collapse of Structure,1929,0.5,1536,0.4,-20.4
+4,B. Other Causes,Drowning,32671,7.9,37238,10.1,14
+5,B. Other Causes,Electrocution,13432,3.3,13446,3.7,0.1
+6,B. Other Causes,Accidental Explosion,655,0.2,494,0.1,-24.6
+7,B. Other Causes,Falls,20901,5.1,20579,5.6,-1.5
+8,B. Other Causes,Factory/Machine Accidents,1001,0.2,705,0.2,-29.6
+9,B. Other Causes,Accidental Fire,10915,2.6,9110,2.5,-16.5
+10,B. Other Causes,Firearm,320,0.1,318,0.1,-0.6
+11,B. Other Causes,Mines or Quarry Disaster,82,0,77,0,-6.1
+12,B. Other Causes,Traffic Accidents,181113,43.9,146354,39.9,-19.2
+13,B. Other Causes,Stampede,12,0,14,0,16.7
+14,B. Other Causes,Sudden Deaths,47295,11.5,49925,13.6,5.6
+15,B. Other Causes,Deaths of Women during Pregnancy,1160,0.3,1121,0.3,-3.4
+16,B. Other Causes,Deaths due to Consumption of Illicit/Poisonous Liquor,1296,0.3,947,0.3,-26.9
+17,B. Other Causes,Killed by Animals,1425,0.3,1305,0.4,-8.4
+18,B. Other Causes,Poisoning,21196,5.1,22221,6.1,4.8
+19,B. Other Causes,Suffocation,1598,0.4,2096,0.6,31.2
+20,B. Other Causes,Drug Overdose,704,0.2,514,0.1,-27
+21,B. Other Causes,Causes Not Known,58576,14.2,43869,12,-25.1
+22,B. Other Causes,Causes other than above,16666,4,15097,4.1,-9.4
+23,B. Other Causes,Total (B),412959,100,366992,100,-11.1
+Grand Total (A+B),Grand Total (A+B),Grand Total (A+B),421104,100,374397,100,-11.1

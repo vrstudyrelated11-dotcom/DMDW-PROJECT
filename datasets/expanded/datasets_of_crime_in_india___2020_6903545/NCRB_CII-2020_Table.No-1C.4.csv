@@ -1,0 +1,21 @@
+Si.No. (Col. 1),City (Col. 2),Murder (Sec.302 IPC) - (Col. 3),Culpable Homicide not amounting to Murder (Sec.304 IPC) - (Col. 4),Infanticide (Sec.315 IPC) - (Col. 5),Foeticide (Sec.316 IPC) - (Col. 6),Dowry Deaths (Sec.304B IPC) - (Col. 7),Attempt to Commit Murder (Sec.307 IPC) - (Col. 8),Attempt to Commit Culpable Homicide (Sec.308 IPC) - (Col. 9),"Grievous Hurt (Secs.325, 326, 326A & 326B IPC) - (Col. 10)",Kidnapping and Abduction (Secs.363-369 IPC) - (Col. 11),Rape (Sec.376 IPC) - (Col. 12),Attempt to Commit Rape (Sec.376 r/w 511 IPC) - (Col. 13),Rioting (Secs.147-151 & 153A IPC) - (Col. 14),Robbery (Secs.392 to 394 IPC) - (Col. 15),Dacoity (Secs.395 to 398 IPC) - (Col. 16),Arson (Secs.435 to 438 IPC) - (Col. 17),Total Violent Crimes (Cols.3 to 17) - (Col. 18)
+1,Ahmedabad (Gujarat),70,12,1,0,0,133,6,213,181,77,0,93,119,23,29,957
+2,Bengaluru (Karnataka),179,10,0,0,28,502,2,213,712,108,5,196,503,32,55,2545
+3,Chennai (Tamil Nadu),150,2,4,0,3,335,9,107,37,31,1,47,658,21,34,1439
+4,Coimbatore (Tamil Nadu),31,0,0,0,0,24,0,19,4,2,0,23,54,3,4,164
+5,Delhi City,461,57,3,1,109,562,564,406,4011,967,9,688,1946,9,68,9861
+6,Ghaziabad (Uttar Pradesh),23,6,1,0,11,23,20,57,78,18,0,11,23,2,6,279
+7,Hyderabad (Telangana),71,5,0,0,21,139,7,107,451,92,0,19,81,5,47,1045
+8,Indore (Madhya Pradesh),63,5,0,0,20,78,3,63,466,128,0,21,63,2,27,939
+9,Jaipur (Rajasthan),95,7,0,0,26,85,18,7,532,409,27,26,83,2,16,1333
+10,Kanpur (Uttar Pradesh),41,11,0,0,30,36,24,53,223,42,0,5,8,0,0,473
+11,Kochi (Kerala),9,3,0,0,0,21,58,51,15,43,1,20,61,3,2,287
+12,Kolkata (West Bengal),53,16,0,0,9,121,1,357,308,11,0,69,17,7,12,981
+13,Kozhikode (Kerala),5,4,0,0,0,11,58,45,12,24,2,214,54,4,20,453
+14,Lucknow (Uttar Pradesh),81,28,0,4,48,88,55,243,735,76,4,70,134,2,24,1592
+15,Mumbai (Maharashtra),148,9,1,4,12,348,1,1068,1173,322,0,309,718,15,23,4151
+16,Nagpur (Maharashtra),97,2,2,0,8,121,0,281,334,79,0,103,159,19,23,1228
+17,Patna (Bihar),79,0,0,0,24,705,0,152,427,18,8,146,64,8,0,1631
+18,Pune (Maharashtra),77,8,1,0,6,115,0,273,435,59,0,146,172,8,20,1320
+19,Surat (Gujarat),116,7,0,5,0,82,0,141,163,27,0,58,36,3,9,647
+Total Cities,Total Cities,1849,192,13,14,355,3529,826,3856,10297,2533,57,2264,4953,168,419,31325

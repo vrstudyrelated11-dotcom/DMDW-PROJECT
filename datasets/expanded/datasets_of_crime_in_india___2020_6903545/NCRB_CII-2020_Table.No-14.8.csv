@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),No. of Police Districts - (Col. 3),No. of AHT Units - (Col. 4)
+1,State,Andhra Pradesh,13,3
+2,State,Arunachal Pradesh,26,8
+3,State,Assam,35,37
+4,State,Bihar,44,44
+5,State,Chhattisgarh,29,8
+6,State,Goa,2,2
+7,State,Gujarat,40,40
+8,State,Haryana,23,7
+9,State,Himachal Pradesh,13,4
+10,State,Jharkhand,24,24
+11,State,Karnataka,37,30
+12,State,Kerala,21,19
+13,State,Madhya Pradesh,52,51
+14,State,Maharashtra,49,36
+15,State,Manipur,16,5
+16,State,Meghalaya,11,11
+17,State,Mizoram,11,4
+18,State,Nagaland,12,12
+19,State,Odisha,36,36
+20,State,Punjab,27,27
+21,State,Rajasthan,43,43
+22,State,Sikkim,4,5
+23,State,Tamil Nadu,46,43
+24,State,Telangana,30,30
+25,State,Tripura,8,2
+26,State,Uttar Pradesh,75,75
+27,State,Uttarakhand,13,13
+28,State,West Bengal,38,38
+Total State(s),Total State(s),Total State(s),778,657
+29,Union Territories,A & N Islands,3,1
+30,Union Territories,Chandigarh,1,1
+31,Union Territories,D & N Haveli and Daman & Diu,3,3
+32,Union Territories,Delhi,17,17
+33,Union Territories,Jammu & Kashmir,28,13
+34,Union Territories,Ladakh,2,2
+35,Union Territories,Lakshadweep,1,1
+36,Union Territories,Puducherry,2,1
+Total UT(s),Total UT(s),Total UT(s),57,39
+Total All India,Total All India,Total All India,835,696

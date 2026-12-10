@@ -1,0 +1,70 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+ Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+Col.16+Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+ Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/ Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/Col.5)*100 - (Col. 22)
+1,Murder,898,74,972,4,0,0,0,0,4,0,5,0,5,0,0,5,9,963,100,99.1
+1.1,Murder with Rape/POCSO,36,7,43,0,0,0,0,0,0,0,4,0,4,0,0,4,4,39,100,90.7
+1.2,Other Murder,862,67,929,4,0,0,0,0,4,0,1,0,1,0,0,1,5,924,100,99.5
+2,Abetment of Suicide of Child,76,8,84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,84,NA,100
+3,Attempt to Commit Murder,192,16,208,0,0,0,0,0,0,0,0,0,0,0,1,1,1,207,0,99.5
+4,Infanticide,18,4,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,NA,100
+5,Foeticide,23,3,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,NA,100
+6,Exposure and Abandonment,169,15,184,0,0,0,0,0,0,0,0,0,0,2,0,2,2,182,0,98.9
+7,Simple Hurt,655,195,850,0,0,7,0,0,7,0,2,0,2,4,5,11,18,832,18.2,97.9
+8,Grievous Hurt,67,21,88,0,0,0,0,0,0,0,1,0,1,1,0,2,2,86,50,97.7
+9,Kidnapping and Abduction of Children,11297,1037,12334,5,0,10,1,7,23,1,29,1,30,9,107,146,169,12165,20.5,98.6
+9.1,Kidnapping and Abduction,7043,733,7776,5,0,10,1,7,23,0,22,1,23,5,89,117,140,7636,19.7,98.2
+9.1.1,Missing Children Deemed as Kidnapped,2670,387,3057,2,0,7,0,6,15,0,3,0,3,3,28,34,49,3008,8.8,98.4
+9.1.2,Other Kidnapping & Abduction,4373,346,4719,3,0,3,1,1,8,0,19,1,20,2,61,83,91,4628,24.1,98.1
+9.2,Kidnapping and Abduction for the Purpose of Begging,15,3,18,0,0,0,0,0,0,0,1,0,1,0,0,1,1,17,100,94.4
+9.3,Kidnapping and Abduction in order to Murder,42,2,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,NA,100
+9.4,Kidnapping for Ransom,177,10,187,0,0,0,0,0,0,0,0,0,0,0,0,0,0,187,NA,100
+9.5,Kidnapping and Abduction of Minor Girls to compel her for marriage,2805,225,3030,0,0,0,0,0,0,0,5,0,5,1,14,20,20,3010,25,99.3
+9.6,Procuration of Minor Girls,242,11,253,0,0,0,0,0,0,1,0,0,0,0,4,4,4,249,0,98.4
+9.7,Importation of Girls from Foreign Country,1,3,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,NA,100
+9.8,Other Kidnapping & Abduction,972,50,1022,0,0,0,0,0,0,0,1,0,1,3,0,4,4,1018,25,99.6
+10,Human Trafficking,185,35,220,0,0,0,0,0,0,0,1,0,1,0,3,4,4,216,25,98.2
+11,Selling of Minors for Prostitution,72,7,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,NA,100
+11.1,Boys,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+11.2,Girls,72,7,79,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,NA,100
+12,Buying of Minors for Prostitution,126,6,132,0,0,0,0,0,0,0,0,0,0,0,0,0,0,132,NA,100
+12.1,Boys,119,0,119,0,0,0,0,0,0,0,0,0,0,0,0,0,0,119,NA,100
+12.2,Girls,7,6,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,NA,100
+13,Rape,843,109,952,0,0,0,0,0,0,0,10,1,11,10,4,25,25,927,44,97.4
+14,Attempt to Commit Rape,44,10,54,0,0,0,0,0,0,0,0,0,0,1,0,1,1,53,0,98.1
+15,Assault on Women with Intent to Outrage her Modesty,808,96,904,0,0,0,0,0,0,0,7,0,7,1,9,17,17,887,41.2,98.1
+16,Insult to the Modesty of Women,93,2,95,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,NA,100
+17,Other IPC Crimes,5173,494,5667,0,0,15,0,0,15,0,16,40,56,5,13,74,89,5578,75.7,98.4
+Total IPC Crimes against Children,Total IPC Crimes against Children,20739,2132,22871,9,0,32,1,7,49,1,71,42,113,33,142,288,337,22534,39.2,98.5
+18,Protection of Children from Sexual Offences Act.,22328,4923,27251,9,0,82,0,3,94,1,280,57,337,7,445,789,883,26368,42.7,96.8
+18.1,Section 4 & 6 of POCSO Act or POCSO Act ( Section 4 & 6) r/w Section 376 IPC,12961,2765,15726,5,0,23,0,1,29,1,155,9,164,5,262,431,460,15266,38.1,97.1
+18.1.1A,Girls,12913,2758,15671,5,0,23,0,1,29,1,152,9,161,5,262,428,457,15214,37.6,97.1
+18.1.1B,Boys,48,7,55,0,0,0,0,0,0,0,3,0,3,0,0,3,3,52,100,94.5
+18.2,Section 8 & 10 of POCSO Act or POCSO Act (Section 8 & 10) r/w Section 354 IPC,7791,1848,9639,4,0,59,0,1,64,0,116,48,164,2,157,323,387,9252,50.8,96
+18.2.1A,Girls,7734,1819,9553,3,0,59,0,1,63,0,116,48,164,2,156,322,385,9168,50.9,96
+18.2.1B,Boys,57,29,86,1,0,0,0,0,1,0,0,0,0,0,1,1,2,84,0,97.7
+18.3,Section 12 of POCSO Act or POCSO Act (Section 12) r/w Section 509 IPC,757,166,923,0,0,0,0,1,1,0,2,0,2,0,16,18,19,904,11.1,97.9
+18.3.1A,Girls,742,159,901,0,0,0,0,1,1,0,2,0,2,0,16,18,19,882,11.1,97.9
+18.3.1B,Boys,15,7,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,NA,100
+18.4,Section 14 & 15 of POCSO Act,99,7,106,0,0,0,0,0,0,0,0,0,0,0,1,1,1,105,0,99.1
+18.4.1A,Girls,83,6,89,0,0,0,0,0,0,0,0,0,0,0,1,1,1,88,0,98.9
+18.4.1B,Boys,16,1,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,NA,100
+18.5,POCSO Act r/w Section 377 IPC,339,101,440,0,0,0,0,0,0,0,5,0,5,0,4,9,9,431,55.6,98
+18.5.1A,Girls,44,4,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,NA,100
+18.5.1B,Boys,295,97,392,0,0,0,0,0,0,0,5,0,5,0,4,9,9,383,55.6,97.7
+18.6,Sections 17 to 22 of POCSO Act,381,36,417,0,0,0,0,0,0,0,2,0,2,0,5,7,7,410,28.6,98.3
+18.6.1A,Girls,372,35,407,0,0,0,0,0,0,0,2,0,2,0,5,7,7,400,28.6,98.3
+18.6.1B,Boys,9,1,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,NA,100
+19,Juvenile Justice (Care and Protection of Children) Act,2480,241,2721,0,0,1,0,0,1,0,12,0,12,1,29,42,43,2678,28.6,98.4
+19.1,Offences by Care Takers/In-charge of Juvenile Homes,765,68,833,0,0,1,0,0,1,0,0,0,0,0,2,2,3,830,0,99.6
+19.2,Other Offences,1715,173,1888,0,0,0,0,0,0,0,12,0,12,1,27,40,40,1848,30,97.9
+20,Immoral Traffic (Prevention) Act,146,2,148,0,0,0,0,0,0,0,0,0,0,0,0,0,0,148,NA,100
+20.1,"Procuring, inducing Children for the sake of prostitution",46,1,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,NA,100
+20.2,Detaining a person in premises where prostitution is carried on,6,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,NA,100
+20.3,Others,94,1,95,0,0,0,0,0,0,0,0,0,0,0,0,0,0,95,NA,100
+21,Child Labour (Prohibition & Regulation) Act,534,64,598,0,0,0,0,0,0,0,2,0,2,2,3,7,7,591,28.6,98.8
+22,Prohibition of Child Marriage Act,51,20,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,71,NA,100
+23,Transplantation of Human Organs Act,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+24,Cyber Crimes/Information Technology Act,6,31,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,NA,100
+24.1,Publishing or Transmitting of material depicting children in sexually explicit act,4,18,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,NA,100
+24.2,Other Cyber Crimes against Children,2,13,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,NA,100
+25,Other SLL crimes,1844,6,1850,0,0,0,0,0,0,0,1,0,1,0,0,1,1,1849,100,99.9
+Total SLL Crimes,Total SLL Crimes,27390,5287,32677,9,0,83,0,3,95,1,295,57,352,10,477,839,934,31743,42,97.1
+Total Crimes against Children,Total Crimes against Children,48129,7419,55548,18,0,115,1,10,144,2,366,99,465,43,619,1127,1271,54277,41.3,97.7

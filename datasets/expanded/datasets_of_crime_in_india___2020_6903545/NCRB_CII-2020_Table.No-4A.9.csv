@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Victims below 6 Years - Boys - (Col. 3),Victims below 6 Years - Girls - (Col. 4),Victims below 6 Years - Total - (Col. 5),Victims 6 to 12 Years - Boys - (Col. 6),Victims 6 to 12 Years - Girls - (Col. 7),Victims 6 to 12 Years - Total - (Col. 8),Victims 12 to 16 Years - Boys - (Col. 9),Victims 12 to 16 Years - Girls - (Col. 10),Victims 12 to 16 Years - Total - (Col. 11),Victims 16 to 18 Years - Boys - (Col. 12),Victims 16 to 18 Years - Girls - (Col. 13),Victims 16 to 18 Years - Total - (Col. 14),Total Child Victims - Boys - (Col. 15),Total Child Victims - Girls - (Col. 16),Total Child Victims - Total - (Col. 17)
+1,State,Andhra Pradesh,0,3,3,1,19,20,1,48,49,0,204,204,2,274,276
+2,State,Arunachal Pradesh,0,0,0,0,1,1,0,3,3,1,12,13,1,16,17
+3,State,Assam,0,10,10,0,91,91,0,468,468,0,509,509,0,1078,1078
+4,State,Bihar,0,12,12,0,59,59,0,287,287,0,270,270,0,628,628
+5,State,Chhattisgarh,0,34,34,0,85,85,1,574,575,0,848,848,1,1541,1542
+6,State,Goa,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,State,Gujarat,0,14,14,0,63,63,0,832,832,0,972,972,0,1881,1881
+8,State,Haryana,5,33,38,29,93,122,27,473,500,8,435,443,69,1034,1103
+9,State,Himachal Pradesh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+10,State,Jharkhand,0,0,0,0,21,21,0,195,195,2,466,468,2,682,684
+11,State,Karnataka,0,24,24,0,82,82,3,653,656,0,888,888,3,1647,1650
+12,State,Kerala,1,40,41,11,133,144,11,363,374,7,723,730,30,1259,1289
+13,State,Madhya Pradesh,0,55,55,0,203,203,0,1394,1394,0,1610,1610,0,3262,3262
+14,State,Maharashtra,0,82,82,0,254,254,0,1066,1066,0,1398,1398,0,2800,2800
+15,State,Manipur,0,0,0,0,15,15,0,19,19,0,22,22,0,56,56
+16,State,Meghalaya,0,18,18,6,41,47,2,107,109,0,85,85,8,251,259
+17,State,Mizoram,1,9,10,4,17,21,1,20,21,0,12,12,6,58,64
+18,State,Nagaland,0,2,2,0,2,2,2,5,7,0,5,5,2,14,16
+19,State,Odisha,0,2,2,0,22,22,0,404,404,0,1201,1201,0,1629,1629
+20,State,Punjab,0,20,20,0,69,69,0,225,225,0,240,240,0,554,554
+21,State,Rajasthan,0,0,0,0,0,0,0,1,1,1,0,1,1,1,2
+22,State,Sikkim,0,6,6,0,12,12,0,46,46,0,8,8,0,72,72
+23,State,Tamil Nadu,2,66,68,16,173,189,7,718,725,2,1270,1272,27,2227,2254
+24,State,Telangana,0,18,18,0,138,138,0,647,647,0,626,626,0,1429,1429
+25,State,Tripura,0,0,0,0,18,18,0,53,53,0,16,16,0,87,87
+26,State,Uttar Pradesh,8,69,77,67,426,493,20,1108,1128,2,930,932,97,2533,2630
+27,State,Uttarakhand,0,0,0,0,15,15,0,105,105,0,276,276,0,396,396
+28,State,West Bengal,1,76,77,10,236,246,5,665,670,3,609,612,19,1586,1605
+Total State(s),Total State(s),Total State(s),18,593,611,144,2288,2432,80,10479,10559,26,13635,13661,268,26995,27263
+29,Union Territories,A & N Islands,0,2,2,1,5,6,0,25,25,0,72,72,1,104,105
+30,Union Territories,Chandigarh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+31,Union Territories,D & N Haveli and Daman & Diu,0,1,1,0,2,2,0,21,21,0,15,15,0,39,39
+32,Union Territories,Delhi,0,24,24,0,77,77,0,314,314,0,306,306,0,721,721
+33,Union Territories,Jammu & Kashmir,0,2,2,0,23,23,0,109,109,0,18,18,0,152,152
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,1,1,0,2,2,0,3,3
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0,0,0,44,44,0,44,44
+Total UT(s),Total UT(s),Total UT(s),0,29,29,1,107,108,0,470,470,0,457,457,1,1063,1064
+Total All India,Total All India,Total All India,18,622,640,145,2395,2540,80,10949,11029,26,14092,14118,269,28058,28327

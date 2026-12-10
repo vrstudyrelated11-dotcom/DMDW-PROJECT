@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Number of Cases - Registered - (Col. 3),Number of Cases - Quashed / Stayed by Courts - (Col. 4),Number of Cases - Charge-Sheeted - (Col. 5),Number of Cases - Final Report Submitted - (Col. 6),Number of Police Personnel - Arrested - (Col. 7),Number of Police Personnel - Charge-Sheeted - (Col. 8),Number of Police Personnel - Cases With-drawn / Disposed Off - (Col. 9),Number of Police Personnel - Trials were Completed - (Col. 10),Number of Police Personnel - Convicted - (Col. 11),Number of Police Personnel - Acquitted or Discharged - (Col. 12)
+1,State,Andhra Pradesh,261,10,70,17,159,64,8,6,0,6
+2,State,Arunachal Pradesh,244,0,52,43,42,42,0,0,0,0
+3,State,Assam,2179,0,3,3,4,1,1,0,0,0
+4,State,Bihar,24,0,7,0,8,6,0,0,0,0
+5,State,Chhattisgarh,54,2,46,28,54,40,4,0,0,0
+6,State,Goa,9,0,6,0,3,6,0,1,0,1
+7,State,Gujarat,207,10,188,617,221,219,0,0,0,0
+8,State,Haryana,49,0,23,10,37,35,1,1,0,1
+9,State,Himachal Pradesh,19,0,11,39,14,10,0,1,0,1
+10,State,Jharkhand,4,0,2,0,2,2,0,0,0,0
+11,State,Karnataka,182,1,183,8,25,15,0,0,0,0
+12,State,Kerala,87,2,33,7,25,27,2,0,0,0
+13,State,Madhya Pradesh,107,6,56,77,65,66,56,223,13,210
+14,State,Maharashtra,407,4,167,25,273,170,3,0,0,0
+15,State,Manipur,10,0,0,0,10,0,0,0,0,0
+16,State,Meghalaya,2,0,1,0,2,1,0,0,0,0
+17,State,Mizoram,0,0,0,0,0,0,0,0,0,0
+18,State,Nagaland,3,0,3,0,3,3,0,0,0,0
+19,State,Odisha,73,0,10,1,13,4,0,0,0,0
+20,State,Punjab,164,26,36,14,131,40,6,12,1,11
+21,State,Rajasthan,223,0,33,115,24,36,13,0,0,0
+22,State,Sikkim,0,0,0,0,0,0,0,0,0,0
+23,State,Tamil Nadu,99,1,48,15,52,41,2,2,1,1
+24,State,Telangana,92,0,36,5,45,30,2,0,0,0
+25,State,Tripura,7,0,0,3,1,1,0,0,0,0
+26,State,Uttar Pradesh,100,1,40,10,49,38,2,3,2,1
+27,State,Uttarakhand,6,0,2,1,0,1,0,0,0,0
+28,State,West Bengal,5,1,2,0,2,2,0,0,0,0
+Total State(s),Total State(s),Total State(s),4617,64,1058,1038,1264,900,100,249,17,232
+29,Union Territories,A & N Islands,4,0,4,0,4,6,0,0,0,0
+30,Union Territories,Chandigarh,2,0,0,0,0,0,0,0,0,0
+31,Union Territories,D & N Haveli and Daman & Diu,0,0,0,0,0,0,0,0,0,0
+32,Union Territories,Delhi,3,0,2,2,5,3,0,1,0,1
+33,Union Territories,Jammu & Kashmir,93,1,46,38,82,47,1,2,1,1
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,1,0,0,0,1,0,0,0,0,0
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0,0,0
+Total UT(s),Total UT(s),Total UT(s),103,1,52,40,92,56,1,3,1,2
+Total All India,Total All India,Total All India,4720,65,1110,1078,1356,956,101,252,18,234

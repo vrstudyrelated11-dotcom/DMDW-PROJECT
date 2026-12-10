@@ -1,0 +1,9 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+ Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+ Col.16+ Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+ Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/ Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/ Col.5)*100 - (Col. 22)
+1,The Forest Act & The Forest Conservation Act,18244,1991,20235,1,1,0,0,1,3,24,1473,70,1543,47,389,1979,1982,18253,78,90.2
+2,The Wildlife Protection Act,3211,507,3718,0,0,0,0,0,0,0,90,4,94,3,96,193,193,3525,48.7,94.8
+3,The Environmental (Protection) Act,980,838,1818,0,0,0,0,0,0,0,20,0,20,0,12,32,32,1786,62.5,98.2
+4,The Air & The Water (Prevention & Control of Pollution) Act,237,517,754,0,0,0,0,0,0,0,20,2,22,0,0,22,22,732,100,97.1
+5,The Cigarette and Other Tobacco Products Act,21040,41821,62861,0,0,21,0,3,24,0,4705,12503,17208,1,90,17299,17323,45538,99.5,72.4
+6,Noise Pollution Acts,6086,7339,13425,1,0,1,0,0,2,1,2708,3356,6064,0,37,6101,6103,7322,99.4,54.5
+7,The National Green Tribunal Act,117,125,242,0,0,0,0,0,0,0,0,0,0,0,0,0,0,242,NA,100
+Environment & Pollution– Related Acts,Environment & Pollution– Related Acts,49915,53138,103053,2,1,22,0,4,29,25,9016,15935,24951,51,624,25626,25655,77398,97.4,75.1

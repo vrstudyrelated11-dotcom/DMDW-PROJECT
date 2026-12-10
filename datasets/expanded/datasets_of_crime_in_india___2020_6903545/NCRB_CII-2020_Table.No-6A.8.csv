@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1,State,Andhra Pradesh,1753,176,1929,2617,267,2884,86,2,88,0,0,0,350,30,380
+2,State,Arunachal Pradesh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,State,Assam,6,0,6,0,0,0,0,0,0,0,0,0,0,0,0
+4,State,Bihar,245,17,262,300,17,317,1,0,1,0,0,0,0,0,0
+5,State,Chhattisgarh,2056,194,2250,1862,176,2038,144,12,156,58,5,63,187,40,227
+6,State,Goa,30,9,39,28,11,39,2,0,2,0,0,0,6,0,6
+7,State,Gujarat,4001,337,4338,4714,475,5189,0,0,0,0,0,0,62,6,68
+8,State,Haryana,476,20,496,457,23,480,6,0,6,0,0,0,58,3,61
+9,State,Himachal Pradesh,147,21,168,396,160,556,4,0,4,0,0,0,18,3,21
+10,State,Jharkhand,0,0,0,0,0,0,2,0,2,0,0,0,0,0,0
+11,State,Karnataka,1172,215,1387,1317,223,1540,11,2,13,0,0,0,177,22,199
+12,State,Kerala,627,34,661,609,27,636,59,0,59,0,0,0,106,9,115
+13,State,Madhya Pradesh,4601,314,4915,9890,672,10562,355,6,361,105,0,105,518,10,528
+14,State,Maharashtra,4108,262,4370,4685,348,5033,82,2,84,2,0,2,291,34,325
+15,State,Manipur,1,0,1,0,0,0,0,0,0,0,0,0,1,0,1
+16,State,Meghalaya,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17,State,Mizoram,9,0,9,9,0,9,6,0,6,0,0,0,0,0,0
+18,State,Nagaland,1,0,1,1,0,1,1,0,1,0,0,0,0,0,0
+19,State,Odisha,131,0,131,411,43,454,0,0,0,0,0,0,0,0,0
+20,State,Punjab,418,45,463,344,37,381,11,1,12,0,0,0,62,8,70
+21,State,Rajasthan,319,12,331,396,12,408,80,0,80,5,0,5,31,0,31
+22,State,Sikkim,1,0,1,1,0,1,0,0,0,0,0,0,1,0,1
+23,State,Tamil Nadu,2047,155,2202,1434,95,1529,195,6,201,0,0,0,429,17,446
+24,State,Telangana,669,23,692,1615,143,1758,76,3,79,0,0,0,245,10,255
+25,State,Tripura,11,0,11,13,0,13,0,0,0,0,0,0,2,0,2
+26,State,Uttar Pradesh,532,6,538,590,6,596,36,0,36,0,0,0,5,0,5
+27,State,Uttarakhand,0,0,0,4,1,5,0,0,0,0,0,0,0,0,0
+28,State,West Bengal,170,13,183,431,50,481,0,0,0,0,0,0,2,0,2
+Total State(s),Total State(s),Total State(s),23531,1853,25384,32124,2786,34910,1157,34,1191,170,5,175,2551,192,2743
+29,Union Territories,A & N Islands,18,2,20,16,3,19,0,0,0,0,0,0,0,0,0
+30,Union Territories,Chandigarh,40,2,42,35,5,40,3,0,3,0,0,0,1,0,1
+31,Union Territories,D & N Haveli and Daman & Diu,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+32,Union Territories,Delhi,457,3,460,350,2,352,0,0,0,1,0,1,5,0,5
+33,Union Territories,Jammu & Kashmir,4,0,4,3,0,3,0,0,0,0,0,0,0,0,0
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Total UT(s),Total UT(s),Total UT(s),519,7,526,404,10,414,3,0,3,1,0,1,6,0,6
+Total All India,Total All India,Total All India,24050,1860,25910,32528,2796,35324,1160,34,1194,171,5,176,2557,192,2749

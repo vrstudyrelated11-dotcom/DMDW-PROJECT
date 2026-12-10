@@ -1,0 +1,50 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1,Tampering computer source documents,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+2,Computer Related Offences,829,12,841,3173,61,3234,13,0,13,0,0,0,45,6,51
+2.1,Computer Related Offences,329,1,330,277,0,277,8,0,8,0,0,0,17,0,17
+2.1.1,Ransom-ware,98,0,98,98,0,98,0,0,0,0,0,0,0,0,0
+2.1.2,Offences other than Ransom-ware,231,1,232,179,0,179,8,0,8,0,0,0,17,0,17
+2.2,Dishonestly receiving stolen computer resource or communication device,5,0,5,5,0,5,0,0,0,0,0,0,0,0,0
+2.3,Identity Theft,215,7,222,2285,59,2344,5,0,5,0,0,0,11,0,11
+2.4,Cheating by personation by using computer resource,264,4,268,592,2,594,0,0,0,0,0,0,17,6,23
+2.5,Violation of Privacy,16,0,16,14,0,14,0,0,0,0,0,0,0,0,0
+3,Cyber Terrorism,3,0,3,2,0,2,0,0,0,0,0,0,0,0,0
+4,Publication/transmission of obscene / sexually explicit act in electronic form,310,5,315,251,5,256,9,0,9,0,0,0,10,0,10
+4.1,Publishing or transmitting obscene material in Electronic Form,196,3,199,171,4,175,9,0,9,0,0,0,10,0,10
+4.2,Publishing or transmitting of material containing Sexually explicit act in electronic form,52,1,53,40,0,40,0,0,0,0,0,0,0,0,0
+4.3,Publishing or transmitting of material depicting children in Sexually explicit act in electronic form,38,1,39,20,1,21,0,0,0,0,0,0,0,0,0
+4.4,Preservation and retention of information by intermediaries,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4.5,Other Sections 67 IT Act,24,0,24,20,0,20,0,0,0,0,0,0,0,0,0
+5,Interception or Monitoring or decryption of Information,3,0,3,3,0,3,0,0,0,0,0,0,0,0,0
+6,Un-authorized access/attempt to access to protected computer system,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,Abetment to Commit Offences,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,Attempt to Commit Offences,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+9,Other Sections of IT Act,48,1,49,42,0,42,6,0,6,9,0,9,0,0,0
+Total Offences under I.T. Act,Total Offences under I.T. Act,1194,18,1212,3472,66,3538,28,0,28,9,0,9,55,6,61
+10,Abetment of Suicide (Online),2,0,2,2,0,2,0,0,0,0,0,0,0,0,0
+11,Cyber Stalking/Bullying of Women/Children,112,4,116,91,2,93,1,0,1,0,0,0,0,0,0
+12,Data theft,46,0,46,46,0,46,0,0,0,0,0,0,0,0,0
+13,Fraud,603,5,608,548,4,552,0,0,0,0,0,0,0,0,0
+13.1,Credit Card/Debit Card,51,0,51,131,0,131,0,0,0,0,0,0,0,0,0
+13.2,ATMs,282,0,282,216,0,216,0,0,0,0,0,0,0,0,0
+13.3,Online Banking Fraud,125,2,127,109,2,111,0,0,0,0,0,0,0,0,0
+13.4,OTP Frauds,52,0,52,50,0,50,0,0,0,0,0,0,0,0,0
+13.5,Others,93,3,96,42,2,44,0,0,0,0,0,0,0,0,0
+14,Cheating,354,19,373,280,17,297,1,0,1,0,0,0,0,0,0
+15,Forgery,16,0,16,14,0,14,0,0,0,0,0,0,0,0,0
+16,Defamation/Morphing,2,0,2,2,0,2,0,0,0,0,0,0,0,0,0
+17,Fake Profile,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+18,Counterfeiting,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18.1,Currency,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18.2,Stamps,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+19,Cyber Blackmailing/Threatening,15,2,17,21,2,23,0,0,0,0,0,0,0,0,0
+20,Fake News on Social Media,16,1,17,9,0,9,0,0,0,0,0,0,0,0,0
+21,Other Offences,289,17,306,243,7,250,0,0,0,1,0,1,4,0,4
+Total Offences under IPC,Total Offences under IPC,1456,48,1504,1256,32,1288,2,0,2,1,0,1,4,0,4
+22,Gambling Act (Online Gambling),43,1,44,43,1,44,0,0,0,0,0,0,0,0,0
+23,Lotteries Act (Online Lotteries),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+24,Copy Right Act,19,0,19,19,0,19,0,0,0,0,0,0,0,0,0
+25,Trade Marks Act,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+26,Other SLL Crimes,15,2,17,9,2,11,0,0,0,0,0,0,0,0,0
+Total Offences under SLL,Total Offences under SLL,78,3,81,72,3,75,0,0,0,0,0,0,0,0,0
+Total Cyber Crimes,Total Cyber Crimes,2728,69,2797,4800,101,4901,30,0,30,10,0,10,59,6,65

@@ -1,0 +1,12 @@
+Sl. No. (Col. 1),Country (Col. 2),Category - (Col. 3),16 - 18 Years - (Col. 4),% Share - (Col. 5),18 - 30 Years - (Col. 6),% Share - (Col. 7),30 - 50 Years - (Col. 8),% Share - (Col. 9),50 Years & above - (Col. 10),% Share - (Col. 11),Total - (Col. 12)
+1,Indians,Convicts,0,0,937,20.5,2221,48.7,1404,30.8,4562
+2,Indians,Under Trials,0,0,4921,33.6,7239,49.5,2468,16.9,14628
+3,Indians,Detenues,0,0,14,22.6,35,56.5,13,21,62
+4,Indians,Others,0,0,1,33.3,2,66.7,0,0,3
+5,Total (Indians),Total (Indians),0,0,5873,30.5,9497,49.3,3885,20.2,19255
+6,Foreigners,Convicts,0,0,65,43,54,35.8,32,21.2,151
+7,Foreigners,Under Trials,0,0,264,49,247,45.8,28,5.2,539
+8,Foreigners,Detenues,0,0,0,0,0,0,0,0,0
+9,Foreigners,Others,0,0,44,43.6,49,48.5,8,7.9,101
+10,Total (Foreigners),Total (Foreigners),0,0,373,47.2,350,44.2,68,8.6,791
+11,Total (Indian + Foreigners),Total (Indian + Foreigners),0,0,6246,31.2,9847,49.1,3953,19.7,20046

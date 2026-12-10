@@ -1,0 +1,9 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+ Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+ Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+ Col.16+ Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+ Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/ Col.18) * 100 - (Col. 21),Pendency Percentage (Col.20/ Col.5)*100 - (Col. 22)
+1,Offences against State,528,61,589,0,0,0,0,0,0,0,4,0,4,0,8,12,12,577,33.3,98
+1.1,Sedition,86,23,109,0,0,0,0,0,0,0,2,0,2,0,4,6,6,103,33.3,94.5
+1.2,Others,442,38,480,0,0,0,0,0,0,0,2,0,2,0,4,6,6,474,33.3,98.8
+2,"Imputation, assertions prejudicial to national integration",102,33,135,0,0,0,0,0,0,0,0,0,0,0,2,2,2,133,0,98.5
+3,The Prevention of Damage to Public Property Act,19432,3886,23318,3,4,0,0,10,17,7,346,291,637,38,614,1289,1306,22012,49.4,94.4
+4,The Unlawful Activities (P) Act,2244,398,2642,14,0,0,0,0,14,0,27,0,27,2,99,128,142,2500,21.1,94.6
+5,The Official Secrets Act,86,32,118,0,0,0,0,0,0,0,1,0,1,0,1,2,2,116,50,98.3
+Offences against State,Offences against State,22392,4410,26802,17,4,0,0,10,31,7,378,291,669,40,724,1433,1464,25338,46.7,94.5

@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+Col.16+ Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/ Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/ Col.5)*100 - (Col. 22)
+1,State,Andhra Pradesh,265,76,341,0,0,4,0,3,7,0,1,10,11,0,3,14,21,320,78.6,93.8
+2,State,Arunachal Pradesh,10,1,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,NA,100
+3,State,Assam,273,66,339,0,0,0,0,0,0,0,0,0,0,0,9,9,9,330,0,97.3
+4,State,Bihar,592,63,655,0,0,0,0,0,0,0,0,0,0,0,1,1,1,654,0,99.8
+5,State,Chhattisgarh,68,83,151,0,0,0,0,0,0,0,0,63,63,0,1,64,64,87,98.4,57.6
+6,State,Goa,73,1,74,0,0,0,0,0,0,0,2,0,2,2,1,5,5,69,40,93.2
+7,State,Gujarat,348,58,406,0,0,0,0,0,0,0,4,0,4,0,0,4,4,402,100,99
+8,State,Haryana,122,48,170,0,0,0,0,0,0,0,0,1,1,0,0,1,1,169,100,99.4
+9,State,Himachal Pradesh,1512,134,1646,0,0,1,0,0,1,1,7,0,7,0,67,74,75,1571,9.5,95.4
+10,State,Jharkhand,500,124,624,0,0,0,0,0,0,0,6,11,17,6,56,79,79,545,21.5,87.3
+11,State,Karnataka,1148,395,1543,0,0,0,0,0,0,24,110,98,208,0,40,248,248,1295,83.9,83.9
+12,State,Kerala,11827,1733,13560,0,0,17,0,0,17,0,1018,425,1443,1,4,1448,1465,12095,99.7,89.2
+13,State,Madhya Pradesh,214,111,325,0,0,0,0,0,0,0,5,44,49,5,2,56,56,269,87.5,82.8
+14,State,Maharashtra,2101,657,2758,0,0,0,0,0,0,0,67,94,161,1,13,175,175,2583,92,93.7
+15,State,Manipur,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+16,State,Meghalaya,62,64,126,0,0,0,0,0,0,0,0,0,0,0,0,0,0,126,NA,100
+17,State,Mizoram,1,0,1,0,0,0,0,0,0,0,1,0,1,0,0,1,1,0,100,0
+18,State,Nagaland,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,100,0
+19,State,Odisha,6,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,NA,100
+20,State,Punjab,49,74,123,0,0,0,0,0,0,0,0,0,0,0,2,2,2,121,0,98.4
+21,State,Rajasthan,13276,9451,22727,2,1,0,0,1,4,0,4070,3994,8064,29,213,8306,8310,14417,97.1,63.4
+22,State,Sikkim,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+23,State,Tamil Nadu,5674,35078,40752,0,0,0,0,0,0,0,2325,10709,13034,0,51,13085,13085,27667,99.6,67.9
+24,State,Telangana,431,811,1242,0,0,0,0,0,0,0,91,405,496,0,15,511,511,731,97.1,58.9
+25,State,Tripura,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,NA,100
+26,State,Uttar Pradesh,10317,2693,13010,0,0,0,0,0,0,0,1309,35,1344,7,121,1472,1472,11538,91.3,88.7
+27,State,Uttarakhand,261,1269,1530,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1529,0,99.9
+28,State,West Bengal,352,41,393,0,0,0,0,0,0,0,0,0,0,0,7,7,7,386,0,98.2
+Total State(s),Total State(s),Total State(s),49483,53037,102520,2,1,22,0,4,29,25,9016,15890,24906,51,607,25564,25593,76927,97.4,75
+29,Union Territories,A & N Islands,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,NA,100
+30,Union Territories,Chandigarh,6,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,NA,100
+31,Union Territories,D & N Haveli and Daman & Diu,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+32,Union Territories,Delhi,68,20,88,0,0,0,0,0,0,0,0,15,15,0,0,15,15,73,100,83
+33,Union Territories,Jammu & Kashmir,258,22,280,0,0,0,0,0,0,0,0,0,0,0,17,17,17,263,0,93.9
+34,Union Territories,Ladakh,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,NA,100
+35,Union Territories,Lakshadweep,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+36,Union Territories,Puducherry,93,59,152,0,0,0,0,0,0,0,0,30,30,0,0,30,30,122,100,80.3
+Total UT(s),Total UT(s),Total UT(s),432,101,533,0,0,0,0,0,0,0,0,45,45,0,17,62,62,471,72.6,88.4
+Total All India,Total All India,Total All India,49915,53138,103053,2,1,22,0,4,29,25,9016,15935,24951,51,624,25626,25655,77398,97.4,75.1

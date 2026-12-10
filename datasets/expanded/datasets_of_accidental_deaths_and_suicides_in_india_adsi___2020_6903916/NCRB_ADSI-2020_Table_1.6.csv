@@ -1,0 +1,62 @@
+Si. No,Cause,No. of Cases - 2019,No. of Cases - 2020,% Variation in 2020 over 2019
+1,Air Crash,2,4,100
+2,Ship Accidents,0,0,NA
+3,Collapse of Structure (Total),1866,1481,-20.6
+3.1,Collapse of Dwelling House/Residential Building,1218,1051,-13.7
+3.2,Collapse of Official/Commercial Building,89,57,-36
+3.3,Collapse of Dam,0,12,NA
+3.4,Collapse of Bridge,23,9,-60.9
+3.5,Others,536,352,-34.3
+4,Drowning (Total),32271,36354,12.7
+4.1,Boat Capsize,162,291,79.6
+4.2,Accidental Falls into Waterbody,21826,26553,21.7
+4.3,Other Cases,10283,9510,-7.5
+5,Electrocution,13378,13433,0.4
+6,Accidental Explosion (Total),620,465,-25
+6.1,Domestic Gas Cylinder,314,245,-22
+6.2,Industrial Boiler/Gas Cylinder Explosion,95,73,-23.2
+6.3,Ammunition Explosion in Armed Forces/Police/CPMF,19,7,-63.2
+6.4,Other,192,140,-27.1
+7,Falls (Total),21481,20482,-4.7
+7.1,Fall from Height,12048,10949,-9.1
+7.2,"Fall from Vehicles (Automobile like Bus, Trucks, etc.)",4346,4785,10.1
+7.3,Fall into Manhole/Sewer,101,140,38.6
+7.4,Fall into Pit,901,691,-23.3
+7.5,Fall into Borewell,62,65,4.8
+7.6,Others,4023,3852,-4.3
+8,Factory/Machine Accidents,784,749,-4.5
+9,Accidental Fire (Total),11037,9329,-15.5
+9.1,Electrical Short circuit,2183,1943,-11
+9.2,Riot/Agitation,6,36,500
+9.3,Fireworks,102,77,-24.5
+9.4,Cooking Gas Cylinder/Stove Burst,2137,2056,-3.8
+9.5,Other Causes,6609,5217,-21.1
+10,Firearm,376,347,-7.7
+11,Mines or Quarry Disaster,85,77,-9.4
+12,Traffic Accidents (Total),467171,368828,-21.1
+12.1,Road Accidents,437396,354796,-18.9
+12.2,Railway Crossing Accidents,1788,1014,-43.3
+12.3,Railway Accidents,27987,13018,-53.5
+13,Stampede,14,16,14.3
+14,Sudden Deaths (Total),47731,49552,3.2
+14.1,Heart Attack,28005,28579,2
+14.2,Others,19726,20973,4.7
+15,Deaths of Women during Pregnancy (Total),1162,1125,-3.2
+15.1,Due to Abortions,200,94,-53
+15.2,Other than Abortions,962,1031,7.2
+16,Deaths Due to Consumption of Illicit/Spurious Liquor,1141,931,-18.4
+17,Killed / Injured by Animals,1431,1306,-8.7
+18,Poisoning (Total),21318,22186,4.1
+18.1,Food Poisoning,1145,780,-31.9
+18.2,Accidental Intake of Insecticides/Pesticides,7007,7402,5.6
+18.3,Poisonous Gases (Total),230,282,22.6
+18.3.1,Carbon Monoxide (CO) Gas,35,12,-65.7
+18.3.2,Other Poisonous Gases,195,270,38.5
+18.4,Snake Bite,9239,9829,6.4
+18.5,Animal/Reptiles/Insects Bite,946,1000,5.7
+18.6,Other,2754,2893,5
+19,Suffocation,1584,2083,31.5
+20,Drug Overdose,729,513,-29.6
+21,Other than above Causes,59321,44381,-25.2
+22,Causes Not Known,17524,15096,-13.9
+Total,Total,701324,588738,-16.1

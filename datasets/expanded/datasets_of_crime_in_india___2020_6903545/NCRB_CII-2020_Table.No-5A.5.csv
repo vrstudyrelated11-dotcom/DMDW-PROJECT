@@ -1,0 +1,40 @@
+Si. No (Col. 1) ,Category ,State/UT (Col. 2),Number of Juveniles whose Cases pending disposal at the beginning of the year - (Col. 3) ,Juveniles Appre- hended During the Year - (Col. 4) ,Total Number of Juveniles Appre- hended (Col. 3+4) - (Col. 5) ,Juveniles Released as cases un- occurred/ quashed/ Discharge d by courts - (Col. 6) ,Juvenile s sent home after adivce or admoni tion - (Col. 7) ,Juvenile Sent to Special Home or Fit Institute - (Col. 8) ,Juveniles dealt with fine - (Col. 9) ,Juveniles award ed Impris onme nt - (Col. 10) ,Juveniles Acquitt ed or Dischar ged - (Col. 11) ,Percentage of Juveniles held Guilty * - (Col. 12) ,Pending Disposal (Col.5- (Col.6 to Col.11)) - (Col. 13) 
+1,State,Andhra Pradesh,852,900,1752,150,173,96,69,19,171,67.6,1074
+2,State,Arunachal Pradesh,92,33,125,45,18,6,0,0,18,57.1,38
+3,State,Assam,228,254,482,79,102,53,15,0,23,88.1,210
+4,State,Bihar,1396,869,2265,7,424,194,28,0,43,93.8,1569
+5,State,Chhattisgarh,3385,2553,5938,232,734,1239,244,134,197,92.3,3158
+6,State,Goa,78,29,107,0,6,3,0,0,14,39.1,84
+7,State,Gujarat,1758,2171,3929,33,1363,807,8,2,145,93.8,1571
+8,State,Haryana,1614,1271,2885,23,168,224,46,45,139,77.7,2240
+9,State,Himachal Pradesh,103,245,348,2,185,18,3,0,12,94.5,128
+10,State,Jharkhand,111,59,170,28,0,4,0,0,0,100,138
+11,State,Karnataka,549,531,1080,8,340,224,27,0,43,93.2,438
+12,State,Kerala,327,434,761,52,286,68,13,5,31,92.3,306
+13,State,Madhya Pradesh,7304,5497,12801,671,2595,1008,869,48,427,91.4,7183
+14,State,Maharashtra,6980,5080,12060,539,3425,673,137,24,237,94.7,7025
+15,State,Manipur,6,28,34,0,16,16,0,0,0,100,2
+16,State,Meghalaya,116,72,188,0,26,1,11,0,20,65.5,130
+17,State,Mizoram,1,22,23,0,13,3,0,0,0,100,7
+18,State,Nagaland,7,11,18,0,0,0,0,0,0,NA,18
+19,State,Odisha,49,1360,1409,0,58,1200,0,0,27,97.9,124
+20,State,Punjab,356,332,688,24,87,135,36,5,43,85.9,358
+21,State,Rajasthan,1744,2930,4674,102,614,1319,218,47,220,90.9,2154
+22,State,Sikkim,19,13,32,1,1,4,0,0,2,71.4,24
+23,State,Tamil Nadu,2766,3843,6609,32,2151,256,67,94,274,90.4,3735
+24,State,Telangana,1282,1266,2548,59,794,154,93,14,43,96.1,1391
+25,State,Tripura,74,29,103,52,8,27,0,0,0,100,16
+26,State,Uttar Pradesh,1395,1458,2853,97,270,704,163,57,62,95.1,1500
+27,State,Uttarakhand,105,85,190,10,60,9,0,0,12,85.2,99
+28,State,West Bengal,1441,630,2071,156,208,143,19,7,143,72.5,1395
+Total State(s),Total State(s),Total State(s),34138,32005,66143,2402,14125,8588,2066,501,2346,91.5,36115
+29,Union Territories,A & N Islands,140,25,165,0,0,2,24,0,1,96.3,138
+30,Union Territories,Chandigarh,127,78,205,0,0,0,10,20,52,36.6,123
+31,Union Territories,D & N Haveli and Daman & Diu,39,29,68,5,2,1,0,0,28,9.7,32
+32,Union Territories,Delhi,3552,2940,6492,303,2202,692,57,5,150,95.2,3083
+33,Union Territories,Jammu & Kashmir,453,215,668,38,151,26,0,0,20,89.8,433
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,NA,0
+35,Union Territories,Lakshadweep,0,2,2,0,2,0,0,0,0,100,0
+36,Union Territories,Puducherry,323,58,381,0,0,0,0,0,0,NA,381
+Total UT(s),Total UT(s),Total UT(s),4634,3347,7981,346,2357,721,91,25,251,92.7,4190
+Total All India,Total All India,Total All India,38772,35352,74124,2748,16482,9309,2157,526,2597,91.6,40305

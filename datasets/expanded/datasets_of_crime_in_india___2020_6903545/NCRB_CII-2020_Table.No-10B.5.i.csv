@@ -1,0 +1,15 @@
+Si. No. (Col. 1),Arm Type - (Col. 2),No. of Arms - (Col. 3),Ammunition - (Col. 4)
+1,LMG/Other Machine Gun,0,0
+2,Rifle,34,1224
+2.1,AK47/56/74/87,20,498
+2.2,SLR,2,339
+2.3,INSAS,9,260
+2.4,0.303-Rifle,2,7
+2.5,Other Rifles,1,120
+3,Carbine/Stun-Gun,1,0
+4,Gun,5,10
+5,Musket,0,0
+6,Pistol,26,119
+7,Revolver,0,0
+8,Other Fire Arms,10,1
+Total,Total,76,1354

@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Cases Pending Investigation from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases Reopened for Investigation - (Col. 5),Total Cases for Investigation (Col.3+Col.4+Col.5) - (Col. 6),Cases Not Investigated Under 157_1_b CRPC - (Col. 7),Cases Transferred to Other State or Agency - (Col. 8),Cases Withdrawn by the Govt during Investigation - (Col. 9),Final Report - Cases Ended as FR Non Cognizable - (Col. 10),Final Report - Cases Ended as Final Report False - (Col. 11),Final Report - Cases Ended as Mistake of Fact or of law or Civil Dispute - (Col. 12),Final Report - Cases True but Insufficient Evidence or Untraced or No Clue - (Col. 13),Final Report - Cases Abated during Investigation - (Col. 14),Final Report - Total (Col.10+Col.11+Col.12+Col13+Col.14) - (Col. 15),Charge Sheets Submitted - Cases ChargeSheeted Out of cases frm prv. Year - (Col. 16),Charge Sheets Submitted - Cases Chargesheeted Out of Cases during the year - (Col. 17),Charge Sheets Submitted - Cases Chargesheeted (Col.16+Col.17) - (Col. 18),Total Cases Disposed Off by Police (Col.7+8+15+18) - (Col. 19),Cases Quashed Investigation Stage - (Col. 20),Cases Stayed at Investigation Stage - (Col. 21),Cases Pending Invsgn.at end of the year (Cols. 6-9-19-20) - (Col. 22),Chargesheeting Rate (Col.18/19*100) - (Col. 23),Pendency Percentage (Col.22/6*100) - (Col. 24)
+1,State,Andhra Pradesh,513,320,0,833,0,0,0,0,87,15,11,0,113,148,86,234,347,1,3,485,67.4,58.2
+2,State,Arunachal Pradesh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+3,State,Assam,15,10,0,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,25,NA,100
+4,State,Bihar,32,94,0,126,0,0,0,0,3,0,0,0,3,19,56,75,78,0,0,48,96.2,38.1
+5,State,Chhattisgarh,92,502,0,594,0,0,0,0,4,0,2,0,6,32,430,462,468,0,0,126,98.7,21.2
+6,State,Goa,0,2,0,2,0,0,0,0,0,0,0,0,0,0,2,2,2,0,0,0,100,0
+7,State,Gujarat,83,291,1,375,0,0,0,0,3,2,12,1,18,9,244,253,271,4,7,100,93.4,26.7
+8,State,Haryana,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+9,State,Himachal Pradesh,0,3,0,3,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,2,100,66.7
+10,State,Jharkhand,435,347,0,782,0,0,0,11,7,24,25,0,67,23,63,86,153,0,0,629,56.2,80.4
+11,State,Karnataka,162,293,0,455,0,13,0,0,25,7,1,0,33,47,215,262,308,0,0,147,85.1,32.3
+12,State,Kerala,96,130,5,231,0,0,0,0,10,4,3,8,25,42,67,109,134,1,0,96,81.3,41.6
+13,State,Madhya Pradesh,128,2401,0,2529,0,1,0,0,3,0,5,0,8,100,2262,2362,2371,1,0,157,99.6,6.2
+14,State,Maharashtra,356,663,0,1019,0,0,0,6,39,11,8,1,65,227,406,633,698,2,3,319,90.7,31.3
+15,State,Manipur,5,2,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,NA,100
+16,State,Meghalaya,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+17,State,Mizoram,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+18,State,Nagaland,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+19,State,Odisha,99,624,0,723,0,0,0,0,13,6,3,0,22,52,523,575,597,0,0,126,96.3,17.4
+20,State,Punjab,1,4,0,5,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,4,100,80
+21,State,Rajasthan,255,1878,0,2133,0,0,0,1,709,131,2,0,843,95,823,918,1761,0,0,372,52.1,17.4
+22,State,Sikkim,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+23,State,Tamil Nadu,8,23,0,31,0,0,0,0,0,2,0,0,2,2,12,14,16,0,0,15,87.5,48.4
+24,State,Telangana,500,573,1,1074,0,0,0,0,81,31,11,1,124,205,202,407,531,0,3,543,76.6,50.6
+25,State,Tripura,0,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,NA,100
+26,State,Uttar Pradesh,3,3,0,6,0,0,0,0,3,0,0,0,3,0,3,3,6,0,0,0,50,0
+27,State,Uttarakhand,2,13,0,15,0,0,0,0,1,0,0,0,1,0,11,11,12,0,0,3,91.7,20
+28,State,West Bengal,121,90,0,211,0,0,0,0,0,8,0,0,8,36,33,69,77,0,0,134,89.6,63.5
+Total State(s),Total State(s),Total State(s),2907,8268,7,11182,0,14,0,18,988,241,83,11,1341,1037,5440,6477,7832,9,16,3341,82.7,29.9
+29,Union Territories,A & N Islands,3,2,0,5,0,0,0,0,1,0,0,0,1,1,2,3,4,0,0,1,75,20
+30,Union Territories,Chandigarh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+31,Union Territories,D & N Haveli and Daman & Diu,7,0,0,7,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,6,100,85.7
+32,Union Territories,Delhi,3,1,0,4,0,0,0,0,0,0,0,0,0,2,1,3,3,0,0,1,100,25
+33,Union Territories,Jammu & Kashmir,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+35,Union Territories,Lakshadweep,1,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,NA,100
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+Total UT(s),Total UT(s),Total UT(s),14,4,0,18,0,0,0,0,1,0,0,0,1,4,3,7,8,0,0,10,87.5,55.6
+Total All India,Total All India,Total All India,2921,8272,7,11200,0,14,0,18,989,241,83,11,1342,1041,5443,6484,7840,9,16,3351,82.7,29.9

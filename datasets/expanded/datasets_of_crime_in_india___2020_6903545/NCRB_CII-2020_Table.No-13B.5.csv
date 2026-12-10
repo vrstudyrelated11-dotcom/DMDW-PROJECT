@@ -1,0 +1,29 @@
+Si. No. (Col. 1),Category,Crime Head (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1,IPC - CASES,Murder,15,3,18,20,3,23,2,1,3,0,0,0,2,0,2
+2,IPC - CASES,Attempt to Commit Murder,33,11,44,40,11,51,3,0,3,0,0,0,16,5,21
+3,IPC - CASES,Culpable Homicide not Amounting to Murder,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+4,IPC - CASES,Hurt,28,2,30,19,2,21,12,2,14,0,0,0,2,0,2
+5,IPC - CASES,Grievous Hurt,7,0,7,2,0,2,0,0,0,0,0,0,0,0,0
+6,IPC - CASES,Kidnapping and Abduction,3,0,3,2,0,2,0,0,0,0,0,0,0,0,0
+7,IPC - CASES,Human Trafficking,1,2,3,3,3,6,0,0,0,0,0,0,3,0,3
+8,IPC - CASES,Rape,12,0,12,13,0,13,3,0,3,0,0,0,5,0,5
+9,IPC - CASES,Unnatural Offences,1,0,1,1,0,1,1,0,1,0,0,0,0,0,0
+10,IPC - CASES,Theft,57,3,60,56,3,59,18,0,18,0,0,0,9,0,9
+11,IPC - CASES,Extortion,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+12,IPC - CASES,Robbery,4,1,5,4,1,5,0,0,0,0,0,0,0,0,0
+13,IPC - CASES,Dacoity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+14,IPC - CASES,Cheating,119,10,129,94,12,106,2,1,3,0,0,0,1,0,1
+15,IPC - CASES,Forgery,26,4,30,32,4,36,6,0,6,0,0,0,2,0,2
+16,IPC - CASES,Counterfeiting,3,0,3,4,0,4,0,0,0,0,0,0,0,0,0
+17,IPC - CASES,Other IPC Crimes,411,24,435,370,23,393,184,9,193,0,0,0,17,0,17
+18,SLL - CASES,Foreigner Act & Registration of Foreigners Act,1885,218,2103,1732,190,1922,332,24,356,0,0,0,47,5,52
+19,SLL - CASES,Narcotic Drugs & Psychotropic Substances Act,261,15,276,267,12,279,9,0,9,0,0,0,7,1,8
+20,SLL - CASES,Passport Act,254,115,369,190,68,258,63,11,74,2,0,2,13,4,17
+21,SLL - CASES,Arms Act,14,1,15,8,1,9,1,0,1,0,1,1,0,0,0
+22,SLL - CASES,POCSO Act,2,0,2,2,0,2,0,0,0,0,0,0,0,0,0
+23,SLL - CASES,Information Technology Act,33,4,37,63,3,66,0,0,0,0,0,0,0,0,0
+24,SLL - CASES,Explosives and Explosive Substances Act,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25,SLL - CASES,Copy Right Act,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+26,SLL - CASES,The Unlawful Activities (P) Act,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+27,SLL - CASES,Other SLL Crimes,219,41,260,205,31,236,116,8,124,0,0,0,2,0,2
+Total Crimes Committed by Foreigners,Total Crimes Committed by Foreigners,Total Crimes Committed by Foreigners,3389,454,3843,3127,367,3494,752,56,808,2,1,3,126,15,141

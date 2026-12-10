@@ -1,0 +1,24 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1,Murder,127,10,137,97,5,102,0,0,0,0,0,0,5,0,5
+2,Culpable Homicide not amounting to Murder,7,0,7,18,0,18,0,0,0,0,0,0,0,0,0
+3,Attempt to Commit Murder,58,1,59,43,1,44,0,0,0,0,0,0,7,0,7
+4,Attempt to commit Culpable Homicide,7,0,7,3,0,3,0,0,0,0,0,0,0,0,0
+5,Simple Hurt,403,54,457,338,46,384,10,0,10,0,0,0,20,0,20
+6,Grievous Hurt,109,18,127,96,15,111,0,0,0,0,0,0,0,0,0
+7,Assault on Women with Intent to Outrage her Modesty,33,0,33,28,0,28,0,0,0,0,0,0,0,0,0
+8,Kidnapping and Abduction,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+9,Rape,5,0,5,5,0,5,0,0,0,0,0,0,0,0,0
+10,Theft,468,10,478,318,3,321,4,0,4,0,0,0,14,1,15
+11,Extortion,19,0,19,17,0,17,0,0,0,0,0,0,0,0,0
+12,Robbery,317,5,322,178,0,178,5,0,5,0,0,0,11,0,11
+13,Dacoity,26,0,26,8,0,8,0,0,0,0,0,0,0,0,0
+13.1,Dacoity,26,0,26,8,0,8,0,0,0,0,0,0,0,0,0
+13.2,Dacoity with Murder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+14,Criminal Trespass,58,5,63,100,2,102,12,0,12,0,0,0,18,0,18
+15,"Forgery, Cheating & Fraud",372,27,399,379,20,399,1,0,1,0,0,0,34,0,34
+15.1,Fraud,27,0,27,25,0,25,0,0,0,0,0,0,0,0,0
+15.2,Other Cheating,325,27,352,340,20,360,1,0,1,0,0,0,34,0,34
+15.3,Other Forgery,20,0,20,14,0,14,0,0,0,0,0,0,0,0,0
+16,Criminal Intimidation,262,61,323,273,61,334,0,0,0,0,0,0,3,0,3
+17,Other IPC Crimes,915,33,948,671,39,710,14,0,14,1,0,1,15,0,15
+Total Crimes against Senior Citizen,Total Crimes against Senior Citizen,3187,224,3411,2572,192,2764,46,0,46,1,0,1,127,1,128

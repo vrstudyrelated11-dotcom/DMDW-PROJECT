@@ -1,0 +1,21 @@
+Si. No (Col. 1),City (Col. 2),Number of Juveniles whose Cases pending disposal at the beginning of the year - (Col. 3),Juveniles Apprehended During the Year - (Col. 4),Total Number of Juveniles Appre- hended (Col. 3+4) - (Col. 5),Juveniles Released as cases un- occurred/ quashed/ Discharge d by courts - (Col. 6),Juvenile s sent home after adivce or admoni tion - (Col. 7),Juvenile Sent to Special Home or Fit Institute - (Col. 8),Juveniles dealt with fine - (Col. 9),Juveni les award ed Impris onme nt - (Col. 10),Juveniles Acquitted or Dischar ged - (Col. 11),Percent-age of Juveniles held Guilty * - (Col. 12),Pending Disposal (Col.5- (Col.6 to Col.11)) - (Col. 13)
+1,Ahmedabad (Gujarat),0,530,530,0,437,93,0,0,0,100,0
+2,Bengaluru (Karnataka),49,213,262,2,137,66,7,0,7,96.8,43
+3,Chennai (Tamil Nadu),237,1020,1257,3,18,0,0,84,27,79.1,1125
+4,Coimbatore (Tamil nadu),20,33,53,0,0,0,0,0,8,0,45
+5,Delhi City,3244,2898,6142,303,2168,611,57,3,144,95.2,2856
+6,Ghaziabad (Uttar Pradesh),0,0,0,0,0,0,0,0,0,NA,0
+7,Hyderabad (Telangana),12,281,293,0,159,89,0,0,0,100,45
+8,Indore (Madhya Pradesh),1172,354,1526,0,81,0,195,0,26,91.4,1224
+9,Jaipur (Rajasthan),124,266,390,0,106,109,0,0,0,100,175
+10,Kanpur (Uttar Pradesh),25,19,44,0,0,0,0,0,0,NA,44
+11,Kochi (Kerala),3,35,38,0,38,0,0,0,0,100,0
+12,Kolkata (West Bengal),11,107,118,0,46,5,0,0,0,100,67
+13,Kozhikode (Kerala),23,13,36,6,3,2,1,0,3,66.7,21
+14,Lucknow (Uttar Pradesh),0,144,144,0,0,123,0,21,0,100,0
+15,Mumbai (Maharashtra),1503,408,1911,26,328,26,24,2,15,96.2,1490
+16,Nagpur (Maharashtra),628,340,968,200,422,44,0,8,0,100,294
+17,Patna (Bihar),197,28,225,0,0,0,0,0,0,NA,225
+18,Pune (Maharashtra),1666,361,2027,27,175,9,0,0,1,99.5,1815
+19,Surat (Gujarat),0,425,425,0,0,425,0,0,0,100,0
+Total Cities,Total Cities,8914,7475,16389,567,4118,1602,284,118,231,96.4,9469

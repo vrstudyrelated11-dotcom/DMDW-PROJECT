@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),2018 - (Col. 3),Note of 2018 - (Col. 3),2019 - (Col. 4),Note of 2019 - (Col. 4),2020 - (Col. 5),Mid-Year Projected Population (in Lakhs) - (Col. 6),Rate of Offences against State (2020) - (Col. 7),Chargesheeting Rate (2020) - (Col. 8)
+1,State,Andhra Pradesh,173,NA,246,NA,115,526,0.2,97.6
+2,State,Arunachal Pradesh,9,NA,33,NA,6,15.2,0.4,83.3
+3,State,Assam,578,NA,447,NA,333,347.9,1,39.7
+4,State,Bihar,62,NA,96,NA,100,1219,0.1,98.8
+5,State,Chhattisgarh,18,NA,12,NA,12,292.4,0,62.5
+6,State,Goa,22,NA,9,NA,7,15.5,0.5,55.6
+7,State,Gujarat,42,NA,29,NA,28,691.7,0,93.5
+8,State,Haryana,418,NA,572,NA,199,292.1,0.7,69.4
+9,State,Himachal Pradesh,81,NA,74,NA,64,73.6,0.9,49.2
+10,State,Jharkhand,191,NA,170,NA,211,381.2,0.6,81.2
+11,State,Karnataka,112,NA,229,NA,164,665,0.2,72.1
+12,State,Kerala,341,NA,404,NA,171,353.7,0.5,75.8
+13,State,Madhya Pradesh,223,NA,101,NA,17,837.6,0,61.5
+14,State,Maharashtra,423,NA,537,NA,252,1236.8,0.2,75.2
+15,State,Manipur,307,NA,315,NA,191,31.4,6.1,0.4
+16,State,Meghalaya,22,NA,17,NA,23,32.6,0.7,6.7
+17,State,Mizoram,0,NA,1,NA,0,12.1,0,NA
+18,State,Nagaland,12,NA,19,NA,5,21.8,0.2,85.7
+19,State,Odisha,15,NA,15,NA,2,454.7,0,100
+20,State,Punjab,39,NA,35,NA,70,301.8,0.2,82.9
+21,State,Rajasthan,125,NA,122,NA,97,786.1,0.1,48.2
+22,State,Sikkim,3,NA,3,NA,0,6.7,0,NA
+23,State,Tamil Nadu,2241,NA,1311,NA,668,761.7,0.9,85.9
+24,State,Telangana,53,NA,119,NA,67,375.4,0.2,89.1
+25,State,Tripura,17,NA,20,NA,13,40.4,0.3,40
+26,State,Uttar Pradesh,2503,NA,2107,NA,2217,2289.3,1,93.4
+27,State,Uttarakhand,8,NA,10,NA,2,113.1,0,100
+28,State,West Bengal,184,NA,271,NA,235,977.2,0.2,76
+Total State(s),Total State(s),Total State(s),8222,NA,7324,NA,5269,13151.8,0.4,79.1
+29,Union Territories,A & N Islands,3,NA,6,NA,0,4,0,75
+30,Union Territories,Chandigarh,1,NA,1,NA,0,12,0,NA
+31,Union Territories,D & N Haveli and Daman & Diu,1, +,2, +,2,10.4,0.2,100
+32,Union Territories,Delhi,11,NA,26,NA,18,203.2,0.1,84.2
+33,Union Territories,Jammu & Kashmir,281,*,284,*,317,133.4,2.4,69
+34,Union Territories,Ladakh,NA,NA,NA,NA,0,3,0,NA
+35,Union Territories,Lakshadweep,4,NA,6,NA,3,0.7,4.4,66.7
+36,Union Territories,Puducherry,13,NA,7,NA,4,15.5,0.3,100
+Total UT(s),Total UT(s),Total UT(s),314,NA,332,NA,344,382.1,0.9,71.1
+Total All India,Total All India,Total All India,8536,NA,7656,NA,5613,13533.9,0.4,78.8

@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Trap Cases - (Col. 3),Disproportionate Assets - (Col. 4),Criminal Misconduct - (Col. 5),Others - (Col. 6),Total - (Col. 7)
+1,State,Andhra Pradesh,62,14,15,0,91
+2,State,Arunachal Pradesh,0,0,21,0,21
+3,State,Assam,13,2,1,0,16
+4,State,Bihar,22,6,13,0,41
+5,State,Chhattisgarh,NA,NA,NA,NA,NA
+6,State,Goa,1,1,3,0,5
+7,State,Gujarat,146,37,3,13,199
+8,State,Haryana,32,2,0,23,57
+9,State,Himachal Pradesh,19,0,9,20,48
+10,State,Jharkhand,61,0,2,0,63
+11,State,Karnataka,185,20,47,44,296
+12,State,Kerala,NA,NA,NA,NA,NA
+13,State,Madhya Pradesh,119,12,20,0,151
+14,State,Maharashtra,631,12,21,0,664
+15,State,Manipur,0,0,9,0,9
+16,State,Meghalaya,0,0,6,2,8
+17,State,Mizoram,0,0,0,0,0
+18,State,Nagaland,0,0,0,4,4
+19,State,Odisha,103,93,49,0,245
+20,State,Punjab,77,4,59,3,143
+21,State,Rajasthan,313,16,34,0,363
+22,State,Sikkim,0,0,0,0,0
+23,State,Tamil Nadu,91,21,48,144,304
+24,State,Telangana,61,9,14,0,84
+25,State,Tripura,0,0,0,0,0
+26,State,Uttar Pradesh,34,21,6,1,62
+27,State,Uttarakhand,4,6,0,4,14
+28,State,West Bengal,1,2,0,8,11
+Total State(s),Total State(s),Total State(s),2000,292,438,278,3008
+29,Union Territories,A & N Islands,2,0,0,0,2
+30,Union Territories,Chandigarh,1,0,1,3,5
+31,Union Territories,D & N Haveli and Daman & Diu,0,0,0,0,0
+32,Union Territories,Delhi,1,0,11,0,12
+33,Union Territories,Jammu & Kashmir,10,6,7,48,71
+34,Union Territories,Ladakh,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0
+36,Union Territories,Puducherry,0,2,0,0,2
+Total UT(s),Total UT(s),Total UT(s),14,8,19,51,92
+Total All India,Total All India,Total All India,2014,300,457,329,3100

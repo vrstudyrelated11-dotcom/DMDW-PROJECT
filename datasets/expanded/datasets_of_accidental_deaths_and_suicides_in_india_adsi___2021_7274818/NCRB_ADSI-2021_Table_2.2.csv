@@ -1,0 +1,94 @@
+Category,State/UT/City,Number of Suicides - (Col.3),Percentage Share in Total Suicides,Projected Mid-Year Population - (in Lakh) (Col.5),Rate of Suicides (Col.3/Col.5)
+State,Andhra Pradesh,8067,4.9,528.49,15.3
+State,Arunachal Pradesh,160,0.1,15.37,10.4
+State,Assam,3262,2,351.55,9.3
+State,Bihar,827,0.5,1236.95,0.7
+State,Chhattisgarh,7828,4.8,296.07,26.4
+State,Goa,321,0.2,15.61,20.6
+State,Gujarat,8789,5.4,700.75,12.5
+State,Haryana,3692,2.3,296.04,12.5
+State,Himachal Pradesh,889,0.5,74.06,12
+State,Jharkhand,1825,1.1,386.37,4.7
+State,Karnataka,13056,8,669.86,19.5
+State,Kerala,9549,5.8,355.37,26.9
+State,Madhya Pradesh,14965,9.1,848.6,17.6
+State,Maharashtra,22207,13.5,1247.62,17.8
+State,Manipur,49,0,31.72,1.5
+State,Meghalaya,226,0.1,32.95,6.9
+State,Mizoram,99,0.1,12.19,8.1
+State,Nagaland,43,0,21.98,2
+State,Odisha,5651,3.4,457.93,12.3
+State,Punjab,2600,1.6,304.04,8.6
+State,Rajasthan,5593,3.4,795.72,7
+State,Sikkim,266,0.2,6.78,39.2
+State,Tamil Nadu,18925,11.5,764.79,24.7
+State,Telangana,10171,6.2,377.71,26.9
+State,Tripura,771,0.5,40.81,18.9
+State,Uttar Pradesh,5932,3.6,2317.04,2.6
+State,Uttarakhand,717,0.4,114.39,6.3
+State,West Bengal,13500,8.2,982.85,13.7
+State,Total (States),159980,97.5,13283.6,12
+UT,Andaman and Nicobar Islands,159,0.1,4.01,39.7
+UT,Chandigarh,120,0.1,12.12,9.9
+UT,Dadra and Nagar Haveli and Daman and Diu,171,0.1,11.08,15.4
+UT,Delhi,2840,1.7,207.03,13.7
+UT,Jammu and Kashmir,247,0.2,134.4,1.8
+UT,Ladakh,11,0,2.98,3.7
+UT,Lakshadweep,1,0,0.68,1.5
+UT,Puducherry,504,0.3,15.84,31.8
+UT,Total (UTs),4053,2.5,388.1,10.4
+Total (All India),Total (All India),164033,100,13671.8,12
+City,Agra,99,0.4,17.5,5.7
+City,Ahmedabad,991,3.8,63.5,15.6
+City,Allahabad,45,0.2,12.2,3.7
+City,Amritsar,69,0.3,11.8,5.8
+City,Asansol,477,1.8,12.4,38.5
+City,Aurangabad,297,1.1,11.9,25
+City,Bengaluru,2292,8.9,85,27
+City,Bhopal,566,2.2,18.8,30.1
+City,Chandigarh (City),120,0.5,10.3,11.7
+City,Chennai,2699,10.4,87,31
+City,Coimbatore,390,1.5,21.5,18.1
+City,Delhi (City),2760,10.7,163.2,16.9
+City,Dhanbad,113,0.4,12,9.4
+City,Durg Bhilainagar,338,1.3,10.6,31.9
+City,Faridabad,339,1.3,14.1,24
+City,Ghaziabad,64,0.2,23.6,2.7
+City,Gwalior,320,1.2,11,29.1
+City,Hyderabad,571,2.2,77.5,7.4
+City,Indore,737,2.8,21.7,34
+City,Jabalpur,214,0.8,12.7,16.9
+City,Jaipur,593,2.3,30.7,19.3
+City,Jamshedpur,112,0.4,13.4,8.4
+City,Jodhpur,184,0.7,11.4,16.1
+City,Kannur,379,1.5,16.4,23.1
+City,Kanpur,372,1.4,29.2,12.7
+City,Kochi,304,1.2,21.2,14.3
+City,Kolkata,413,1.6,141.1,2.9
+City,Kollam,487,1.9,11.1,43.9
+City,Kota,115,0.4,10,11.5
+City,Kozhikode,228,0.9,20.3,11.2
+City,Lucknow,304,1.2,29,10.5
+City,Ludhiana,307,1.2,16.1,19.1
+City,Madurai,388,1.5,14.6,26.6
+City,Malappuram,160,0.6,17,9.4
+City,Meerut,23,0.1,14.3,1.6
+City,Mumbai,1436,5.5,184.1,7.8
+City,Nagpur,777,3,25,31.1
+City,Nasik,351,1.4,15.6,22.5
+City,Patna,59,0.2,20.5,2.9
+City,Pune,1018,3.9,50.5,20.2
+City,Raipur,325,1.3,11.2,29
+City,Rajkot,426,1.6,13.9,30.6
+City,Ranchi,104,0.4,11.3,9.2
+City,Srinagar,18,0.1,12.7,1.4
+City,Surat,1059,4.1,45.9,23.1
+City,Thiruvananthapuram,344,1.3,16.9,20.4
+City,Thrissur,441,1.7,18.6,23.7
+City,Tiruchirappalli,192,0.7,10.2,18.8
+City,Vadodara,290,1.1,18.2,15.9
+City,Varanasi,90,0.3,14.4,6.3
+City,Vasai Virar,328,1.3,12.2,26.9
+City,Vijayawada,385,1.5,14.9,25.8
+City,Vishakhapatnam,378,1.5,17.3,21.8
+City,Total (Cities),25891,100,1607.2,16.1

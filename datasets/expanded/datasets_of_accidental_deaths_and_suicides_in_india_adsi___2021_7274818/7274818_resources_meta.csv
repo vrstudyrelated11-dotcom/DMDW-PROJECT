@@ -1,0 +1,55 @@
+"Catalog Info"
+Title,"Accidental Deaths & Suicides in India (ADSI) - 2021"
+Link,https://data.gov.in/catalog/accidental-deaths-suicides-india-adsi-2021
+Contributor,"Ministry of Home Affairs, Department of States, National Crime Records Bureau (NCRB)"
+Keywords,"Accidental Deaths"
+Sectors,Police
+"Published Date","2023/02/10 15:37:11"
+Source,data.gov.in
+"No Of Resources",41
+"Released Under","National Data Sharing and Accessibility Policy (NDSAP)"
+"
+"
+"Resource Info"
+"Resource Title","Resource File","Resource Updated","Resource Size"
+"1. Category-wise Number and Share of Accidental Deaths due to Forces of Nature and Other Causes during 2020 and 2021",NCRB_ADSI-2021_Table_1.0.csv,"2023/02/10 15:44:00","2.36 kb",
+"2. Year-wise Incidence and Rate of Accidental Deaths in India from 2011 to 2021",NCRB_ADSI-2021_Table_1.1.csv,"2023/02/10 15:44:02","796 b",
+"3. State/UTs/City-wise Incidence and Rate of Accidental Deaths due to Forces of Nature and Other Causes during 2021",NCRB_ADSI-2021_Table_1.2.csv,"2023/02/10 15:44:04","4.16 kb",
+"4. State/UTs/City-wise Percentage Variation of Accidental Deaths due to Forces of Nature, Other Causes and Total Accidental Deaths during 2021 and 2020",NCRB_ADSI-2021_Table_1.3.csv,"2023/02/10 15:44:07","5.24 kb",
+"5. State/UTs/City-wise Age and Gender-wise Distribution of Total Accidental Deaths during 2021",NCRB_ADSI-2021_Table_1.4.csv,"2023/02/10 15:44:09","10.46 kb",
+"6. Age and Gender-wise Distribution of Accidental Deaths due to Forces of Nature in India during 2021",NCRB_ADSI-2021_Table_1.5.csv,"2023/02/10 15:44:13","2.21 kb",
+"7. Cause-wise Number of Accidents due to Other Cause in India during 2020-2021 ",NCRB_ADSI-2021_Table_1.6.csv,"2023/02/10 15:43:53","2.57 kb",
+"8. Causes-wise Number of Persons Injured and Died due to Other Causes in India during 2021",NCRB_ADSI-2021_Table_1.7.csv,"2023/02/10 15:43:55","3.71 kb",
+"9. Age and Gender-wise Distribution of Deaths due to Other Causes in India during 2021",NCRB_ADSI-2021_Table_1.8.csv,"2023/02/10 15:43:57","8.01 kb",
+"10. State/UTs-wise Distribution of Accidental Deaths due to Forces of Nature during 2021",NCRB_ADSI-2021_Table_1.9.csv,"2023/02/10 15:43:40","7.09 kb",
+"11. State/UTs-wise Number of Cases, Persons Injured & Persons Died during 2021",NCRB_ADSI-2021_Table_1.10.csv,"2023/02/10 15:43:43","83.75 kb",
+"12. Place of Occurrence-wise Number of Fire Accidents, Persons Injured and Died in India during 2021",NCRB_ADSI-2021_Table_1.11.csv,"2023/02/10 15:43:46","1.34 kb",
+"13. State/UTs-wise Number of Fire Accidents, Persons Injured and Died during 2021",NCRB_ADSI-2021_Table_1.12.csv,"2023/02/10 15:43:48","19.75 kb",
+"14. State/UTs/City-wise Cases Reported and Percentage Change in Traffic Accidents during 2021 and 2020",NCRB_ADSI-2021_Table_1A.1.csv,"2023/02/10 15:43:51","6.36 kb",
+"15. State/UTs/City-wise Cases Reported and Persons Injured & Died due to Traffic Accidents during 2021",NCRB_ADSI-2021_Table_1A.2.csv,"2023/02/10 15:43:18","5.65 kb",
+"16. Mode of Transport-wise Number of Persons Died in Road Accidents in India during 2021",NCRB_ADSI-2021_Table_1A.3.csv,"2023/02/10 15:43:20","984 b",
+"17. State/UTs/City-wise Number of Persons Died in Road Accidents during 2021",NCRB_ADSI-2021_Table_1A.4.csv,"2023/02/10 15:43:25","9.21 kb",
+"18. State/UTs/City-wise Month of Occurrence Number of Traffic Accidents during 2021",NCRB_ADSI-2021_Table_1A.5.csv,"2023/02/10 15:43:28","17.07 kb",
+"19. State/UTs/City-wise Time of Occurrence Number of Traffic Accidents during 2021",NCRB_ADSI-2021_Table_1A.6.csv,"2023/02/10 15:43:31","13.24 kb",
+"20. State/UTs/City-wise Number of Road Accidents, Injuries and Deaths during 2021",NCRB_ADSI-2021_Table_1A.7.csv,"2023/02/10 15:43:33","6.8 kb",
+"21. Cause-wise Distribution of Road Accidents and Unmanned Railway Crossing Accidents in India during 2021",NCRB_ADSI-2021_Table_1A.8.csv,"2023/02/10 15:43:38","1.41 kb",
+"22. State/UTs/City-wise Distribution of Road Accidents and Unmanned Railway Crossing Accidents during 2021",NCRB_ADSI-2021_Table_1A.9.csv,"2023/02/10 15:43:05","15.94 kb",
+"23. Place of Occurrence-wise Road Accident Cases, Persons Injured and Died in India during 2021",NCRB_ADSI-2021_Table_1A.10.csv,"2023/02/10 15:43:08","1.52 kb",
+"24. State/UTs/City-wise Road Accident Deaths during 2021",NCRB_ADSI-2021_Table_1A.11.csv,"2023/02/10 15:43:10","19.37 kb",
+"25. State/UTs-wise Classification of Railway Accidents during 2021",NCRB_ADSI-2021_Table_1A.12.csv,"2023/02/10 15:43:13","2.85 kb",
+"26. State/UTs-wise Distribution of Railway Accidents during 2021",NCRB_ADSI-2021_Table_1A.13.csv,"2023/02/10 15:43:15","3.05 kb",
+"27. Cause-wise Distribution of Suicides during 2021",NCRB_ADSI-2021_Table_2.0.csv,"2023/02/10 15:42:48","3.96 kb",
+"28. Year-wise Incidence and Rate of Suicides from 2011 to 2021",NCRB_ADSI-2021_Table_2.1.csv,"2023/02/10 15:42:50","438 b",
+"29. State/UTs/City-wise Incidence and Rate of Suicides during 2021",NCRB_ADSI-2021_Table_2.2.csv,"2023/02/10 15:42:53","3.32 kb",
+"30. State/UTs/City-wise Incidence of Suicides and their Percentage Variation during 2020 and 2021",NCRB_ADSI-2021_Table_2.3.csv,"2023/02/10 15:42:55","2.83 kb",
+"31. Causes -wise Distribution of Suicides in India during 2021",NCRB_ADSI-2021_Table_2.4.csv,"2023/02/10 15:42:57","1.8 kb",
+"32. State/UTs/City-wise Distribution of Suicides in India during 2021",NCRB_ADSI-2021_Table_2.5.csv,"2023/02/10 15:43:00","32.83 kb",
+"33. Profession-wise Distribution of Suicides in India during 2021",NCRB_ADSI-2021_Table_2.6.csv,"2023/02/10 15:43:03","1.4 kb",
+"34. State/UTs-wise Profession Distribution of Suicides during 2021",NCRB_ADSI-2021_Table_2.7.csv,"2023/02/10 15:42:24","16.05 kb",
+"35. Status-wise Social, Economic and Educational Distribution of Suicides in India during 2021",NCRB_ADSI-2021_Table_2.8_0.csv,"2023/02/10 14:34:47","1.42 kb",
+"36. State/UTs-wise Social Status Distribution of Suicides during 2021",NCRB_ADSI-2021_Table_2.9_0.csv,"2023/02/10 14:34:47","4.9 kb",
+"37. State/UTs-wise Economic Status Distribution of Suicides during 2021",NCRB_ADSI-2021_Table_2.10_0.csv,"2023/02/10 14:34:47","3.8 kb",
+"38. State/UTs-wise Educational Status Distribution of Suicides during 2021",NCRB_ADSI-2021_Table_2.11.csv,"2023/02/10 15:42:41","6.76 kb",
+"39. Cause-wise Distribution of Suicides by Means/Mode Adopted in India during 2021",NCRB_ADSI-2021_Table_2.12.csv,"2023/02/10 15:42:43","841 b",
+"40. State/UTs-wise Distribution of Suicides by Means Adopted during 2021",NCRB_ADSI-2021_Table_2.13.csv,"2023/02/10 15:42:46","9.91 kb",
+"41. State/UTs/City-wise Distribution of Mass/Family Suicides during 2021",NCRB_ADSI-2021_Table_2.14.csv,"2023/02/10 15:42:21","2.33 kb",

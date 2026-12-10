@@ -1,0 +1,21 @@
+Si. No. (Col. 1),City (Col. 2),Cases Pending Investigation from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases Reopened for Investigation - (Col. 5),Total Cases for Investigation (Col.3+Col.4+Col.5) - (Col. 6),Cases Not Investigated Under 157_1_b CRPC - (Col. 7),Cases Transferred to Other State or Agency - (Col. 8),Cases Withdrawn by the Govt during Investigation - (Col. 9),Final Report - Cases Ended as FR Non Cognizable - (Col. 10),Final Report - Cases Ended as Final Report False - (Col. 11),Final Report - Cases Ended as Mistake of Fact or of law or Civil Dispute - (Col. 12),Final Report - Cases True but Insufficient Evidence or Untraced or No Clue - (Col. 13),Final Report - Cases Abated during Investigation - (Col. 14),Final Report - Total (Col.10+Col.11+Col.12+Col13+Col.14) - (Col. 15),Charge Sheets Submitted - Cases ChargeSheeted Out of cases frm prv. Year - (Col. 16),Charge Sheets Submitted - Cases Chargesheeted Out of Cases during the year - (Col. 17),Charge Sheets Submitted - Cases Chargesheeted (Col.16+Col.17) - (Col. 18),Total Cases Disposed Off by Police (Col.7+8+15+18) - (Col. 19),Cases Quashed at Investigation Stage - (Col. 20),Cases Stayed at Investigation Stage - (Col. 21),Cases Pending Invsgn. at end of the year (Cols.6-9- 19-20) - (Col. 22),Chargesheeting Rate (Col.18/19*100) - (Col. 23),Pendency Percentage (Col.22/6*100) - (Col. 24)
+1,Ahmedabad (Gujarat),954,61395,0,62349,0,2,7,1,36,174,1972,65,2248,348,57430,57778,60028,95,8,2219,96.3,3.6
+2,Bengaluru (Karnataka),11086,19964,8,31058,1,156,0,1,1789,419,6144,11,8364,4292,9362,13654,22175,11,108,8872,61.6,28.6
+3,Chennai (Tamil Nadu),25576,88388,15,113979,0,0,0,0,0,238,1029,7,1274,2243,3173,5416,6690,15,2,107274,81,94.1
+4,Coimbatore (Tamil Nadu),1047,10112,0,11159,0,2,0,0,0,23,311,1,335,374,9295,9669,10006,0,0,1153,96.6,10.3
+5,Delhi City,92622,245844,57,338523,0,140,9,0,0,36158,143165,8,179331,15993,51828,67821,247292,525,0,90697,27.4,26.8
+6,Ghaziabad (Uttar Pradesh),220,7328,0,7548,0,0,0,0,62,0,3266,0,3328,101,3899,4000,7328,0,0,220,54.6,2.9
+7,Hyderabad (Telangana),6747,15978,3,22728,0,6,0,0,3,860,1976,2,2841,4396,6762,11158,14005,3,6,8720,79.7,38.4
+8,Indore (Madhya Pradesh),1630,13406,65,15101,1,0,0,0,397,0,3170,0,3567,599,8246,8845,12413,0,0,2688,71.3,17.8
+9,Jaipur (Rajasthan),4467,18940,2,23409,0,4,0,153,1269,3463,6541,0,11426,940,5491,6431,17861,4,4,5544,36,23.7
+10,Kanpur (Uttar Pradesh),3038,5450,0,8488,0,0,0,0,45,0,2760,0,2805,1418,2608,4026,6831,0,0,1657,58.9,19.5
+11,Kochi (Kerala),1964,5973,0,7937,0,0,0,0,92,379,85,3,559,1508,4628,6136,6695,4,0,1238,91.7,15.6
+12,Kolkata (West Bengal),15737,15517,0,31254,0,0,0,0,3,166,581,0,750,6704,6644,13348,14098,0,0,17156,94.7,54.9
+13,Kozhikode (Kerala),1752,5013,13,6778,0,1,0,0,45,82,247,12,386,1038,3458,4496,4883,3,0,1892,92.1,27.9
+14,Lucknow (Uttar Pradesh),6792,14515,0,21307,0,0,0,246,13,0,5796,0,6055,3229,6147,9376,15431,0,0,5876,60.8,27.6
+15,Mumbai (Maharashtra),76763,50158,0,126921,0,0,0,31,153,1219,8004,30,9437,9416,12004,21420,30857,7,5,96057,69.4,75.7
+16,Nagpur (Maharashtra),6290,13457,14,19761,0,2,1,26,139,447,2827,43,3482,3316,5939,9255,12739,10,11,7011,72.7,35.5
+17,Patna (Bihar),7642,10286,0,17928,0,0,0,0,1251,1281,29,0,2561,2555,2909,5464,8025,0,0,9903,68.1,55.2
+18,Pune (Maharashtra),3461,32513,0,35974,0,0,0,16,166,442,1605,32,2261,1963,10563,12526,14787,0,0,21187,84.7,58.9
+19,Surat (Gujarat),201,33824,0,34025,0,0,0,0,19,102,962,34,1117,4,32599,32603,33720,19,0,286,96.7,0.8
+Total Cities,Total Cities,267989,668061,177,936227,2,313,17,474,5482,45453,190470,248,242127,60437,242985,303422,545864,696,144,389650,55.6,41.6

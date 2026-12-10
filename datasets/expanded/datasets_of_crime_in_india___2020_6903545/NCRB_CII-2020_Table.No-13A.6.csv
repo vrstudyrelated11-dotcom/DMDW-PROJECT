@@ -1,0 +1,21 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Afghanistan - (Col. 3),Bangladesh - (Col. 4),Nepal - (Col. 5),Pakistan - (Col. 6),Sri Lanka - (Col. 7),Other SAARC Countries - (Col. 8),China - (Col. 9),Israel - (Col. 10),Iran - (Col. 11),Iraq - (Col. 12),Japan - (Col. 13),Myanmar - (Col. 14),South Korea - (Col. 15),Yemen - (Col. 16),Other Asian Countries - (Col. 17),Britain - (Col. 18),France - (Col. 19),Germany - (Col. 20),Holland - (Col. 21),Italy - (Col. 22),Russia - (Col. 23),Spain - (Col. 24),Sweden - (Col. 25),Other European Countries - (Col. 26),USA - (Col. 27),Canada - (Col. 28),Other North American Countries - (Col. 29),Argentina - (Col. 30),Brazil - (Col. 31),Mexico - (Col. 32),Other South American Countries - (Col. 33),Australia - (Col. 34),New Zealand - (Col. 35),Other Australian Countries - (Col. 36),Nigeria - (Col. 37),South Africa - (Col. 38),Sudan - (Col. 39),Other African Countries - (Col. 40),Total Foreign Victims - (Col. 41)
+1,Murder,0,1,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,7
+2,Culpable Homicide not amounting to Murder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
+3,Attempt to Commit Murder/Culpable Homicide,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,1,6
+4,Simple Hurt,0,0,2,0,9,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,16
+5,Grievous Hurt,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+6,Assault on Women with Intent to Outrage her Modesty,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,5
+7,Kidnapping and Abduction,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7
+8,Human Trafficking,0,14,0,0,0,0,0,0,0,0,0,3,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,23
+9,Rape,0,0,3,0,0,0,0,0,0,0,1,1,0,0,2,3,0,0,0,0,1,0,0,2,2,1,0,0,0,0,0,0,0,0,1,0,0,0,17
+10,Theft,2,2,5,0,0,0,3,0,1,0,0,0,2,0,1,4,1,2,0,0,1,1,1,5,7,2,0,0,0,0,1,1,0,0,6,0,1,3,52
+11,Extortion,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+12,Robbery,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,0,0,4
+13,Dacoity,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+14,Cheating,2,0,0,0,1,0,0,0,2,0,0,0,0,0,2,26,0,0,0,0,0,1,0,2,1,0,0,0,0,0,0,0,0,0,1,0,0,1,39
+15,Forgery,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+16,Insult to the Modesty of Women,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17,Other IPC Crimes,0,4,2,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,1,0,2,0,0,1,0,0,0,0,0,0,1,0,0,0,1,0,1,2,18
+18,Immoral Traffic (Prevention) Act,0,1,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,19
+19,Other SLL Crimes,0,13,7,0,3,0,0,0,1,0,0,0,0,0,4,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,33
+Total Foreign Victims,Total Foreign Victims,7,36,22,0,14,0,4,0,4,0,1,5,2,0,29,36,3,2,1,1,5,2,1,12,12,3,0,0,0,1,2,2,0,0,21,1,5,14,248

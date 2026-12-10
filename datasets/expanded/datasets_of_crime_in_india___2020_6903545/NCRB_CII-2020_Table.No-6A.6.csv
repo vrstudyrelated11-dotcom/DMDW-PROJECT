@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+Col.16+Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/Col.5)*100 - (Col. 22)
+1,State,Andhra Pradesh,2957,1541,4498,6,0,489,0,0,495,0,34,41,75,0,218,293,788,3710,25.6,82.5
+2,State,Arunachal Pradesh,5,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,NA,100
+3,State,Assam,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,NA,100
+4,State,Bihar,1462,251,1713,0,0,0,0,0,0,0,1,0,1,0,0,1,1,1712,100,99.9
+5,State,Chhattisgarh,2718,1186,3904,0,0,25,0,0,25,0,84,23,107,48,143,298,323,3581,35.9,91.7
+6,State,Goa,136,23,159,0,0,1,0,0,1,0,1,0,1,0,5,6,7,152,16.7,95.6
+7,State,Gujarat,6100,2327,8427,1,0,0,0,1,2,4,0,0,0,0,39,39,41,8386,0,99.5
+8,State,Haryana,671,262,933,0,0,0,0,0,0,0,6,0,6,0,45,51,51,882,11.8,94.5
+9,State,Himachal Pradesh,615,360,975,0,0,1,0,0,1,0,3,0,3,0,12,15,16,959,20,98.4
+10,State,Jharkhand,21,0,21,0,0,0,0,0,0,0,2,0,2,0,0,2,2,19,100,90.5
+11,State,Karnataka,2779,696,3475,2,0,28,0,0,30,0,5,4,9,0,94,103,133,3342,8.7,96.2
+12,State,Kerala,2019,483,2502,1,0,0,0,1,2,0,24,1,25,0,68,93,95,2407,26.9,96.2
+13,State,Madhya Pradesh,13236,4316,17552,0,0,256,18,0,274,0,223,20,243,98,338,679,953,16599,35.8,94.6
+14,State,Maharashtra,16061,3162,19223,3,0,27,0,0,30,0,47,13,60,2,194,256,286,18937,23.4,98.5
+15,State,Manipur,4,0,4,0,0,0,0,0,0,0,0,0,0,0,1,1,1,3,0,75
+16,State,Meghalaya,8,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,NA,100
+17,State,Mizoram,22,8,30,0,0,0,0,0,0,0,3,2,5,0,0,5,5,25,100,83.3
+18,State,Nagaland,15,1,16,0,0,0,0,0,0,0,0,1,1,0,0,1,1,15,100,93.8
+19,State,Odisha,1146,307,1453,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1453,NA,100
+20,State,Punjab,275,158,433,0,0,0,0,2,2,0,9,0,9,0,35,44,46,387,20.5,89.4
+21,State,Rajasthan,1196,251,1447,0,0,2,4,0,6,0,38,14,52,3,18,73,79,1368,71.2,94.5
+22,State,Sikkim,4,1,5,0,0,1,0,0,1,0,0,0,0,0,1,1,2,3,0,60
+23,State,Tamil Nadu,4756,1113,5869,4,0,0,0,2,6,0,143,24,167,0,295,462,468,5401,36.1,92
+24,State,Telangana,2156,1169,3325,2,0,266,0,3,271,0,34,23,57,0,208,265,536,2789,21.5,83.9
+25,State,Tripura,29,8,37,0,0,0,0,0,0,0,0,0,0,0,2,2,2,35,0,94.6
+26,State,Uttar Pradesh,1661,313,1974,0,0,0,0,0,0,0,27,0,27,0,4,31,31,1943,87.1,98.4
+27,State,Uttarakhand,9,4,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,NA,100
+28,State,West Bengal,794,289,1083,0,0,0,0,0,0,0,0,0,0,0,2,2,2,1081,0,99.8
+Total State(s),Total State(s),Total State(s),60858,18229,79087,19,0,1096,22,9,1146,4,684,166,850,151,1722,2723,3869,75218,31.2,95.1
+29,Union Territories,A & N Islands,44,15,59,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59,NA,100
+30,Union Territories,Chandigarh,46,29,75,0,0,0,0,0,0,0,3,0,3,0,1,4,4,71,75,94.7
+31,Union Territories,D & N Haveli and Daman & Diu,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,NA,100
+32,Union Territories,Delhi,1382,240,1622,0,0,15,1,0,16,0,0,0,0,1,4,5,21,1601,0,98.7
+33,Union Territories,Jammu & Kashmir,5,3,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,NA,100
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+36,Union Territories,Puducherry,20,0,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,NA,100
+Total UT(s),Total UT(s),Total UT(s),1499,287,1786,0,0,15,1,0,16,0,3,0,3,1,5,9,25,1761,33.3,98.6
+Total All India,Total All India,Total All India,62357,18516,80873,19,0,1111,23,9,1162,4,687,166,853,152,1727,2732,3894,76979,31.2,95.2

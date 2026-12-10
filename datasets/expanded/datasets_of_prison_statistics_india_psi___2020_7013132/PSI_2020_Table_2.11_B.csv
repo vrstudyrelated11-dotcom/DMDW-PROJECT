@@ -1,0 +1,40 @@
+Sl. No.,State/UT,Domicile - Belongs to State,Domicile - Belongs to other State,Domicile - Belongs to other Country,Domicile - Total
+1,Andhra Pradesh,4444,547,10,5001
+2,Arunachal Pradesh,91,36,0,127
+3,Assam,6050,400,45,6495
+4,Bihar,42918,1195,74,44187
+5,Chhattisgarh,10810,1142,11,11963
+6,Goa,187,175,57,419
+7,Gujarat,9398,747,50,10195
+8,Haryana,11764,3142,45,14951
+9,Himachal Pradesh,1191,264,119,1574
+10,Jharkhand,15747,1353,3,17103
+11,Karnataka,9454,968,155,10577
+12,Kerala,3259,259,51,3569
+13,Madhya Pradesh,29892,1803,17,31712
+14,Maharashtra,20528,5263,380,26171
+15,Manipur,480,14,12,506
+16,Meghalaya,680,108,33,821
+17,Mizoram,579,21,9,609
+18,Nagaland,196,65,0,261
+19,Odisha,14610,1003,6,15619
+20,Punjab,14493,1052,98,15643
+21,Rajasthan,15024,1884,22,16930
+22,Sikkim,257,71,0,328
+23,Tamil Nadu,8545,100,64,8709
+24,Telangana,3213,696,37,3946
+25,Tripura,436,18,18,472
+26,Uttar Pradesh,76107,4160,290,80557
+27,Uttarakhand,2940,917,49,3906
+28,West Bengal,18112,737,1295,20144
+Total (States),Total (States),321405,28140,2950,352495
+29,A & N Islands,128,0,66,194
+30,Chandigarh,363,247,9,619
+31,Dadra and Nagar Haveli and Daman and Diu,58,80,0,138
+32,Delhi,10897,3209,400,14506
+33,Jammu & Kashmir,3258,420,39,3717
+34,Ladakh,9,9,3,21
+35,Lakshadweep,2,0,0,2
+36,Puducherry,127,29,0,156
+Total (UTs),Total (UTs),14842,3994,517,19353
+Total (All-India),Total (All-India),336247,32134,3467,371848

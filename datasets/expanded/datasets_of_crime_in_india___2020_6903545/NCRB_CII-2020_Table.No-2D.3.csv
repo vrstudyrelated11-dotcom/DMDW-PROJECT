@@ -1,0 +1,29 @@
+Si. No. (Col. 1),Purpose (Col. 2),Victims Recovered Alive - Child Victims - M - (Col. 3),Victims Recovered Alive - Child Victims - F - (Col. 4),Victims Recovered Alive - Child Victims - T - (Col. 5),Victims Recovered Alive - Adult Victims - M - (Col. 6),Victims Recovered Alive - Adult Victims - F - (Col. 7),Victims Recovered Alive - Adult Victims - T - (Col. 8),Victims Recovered Alive - Total Victims - M - (Col. 9),Victims Recovered Alive - Total Victims - F - (Col. 10),Victims Recovered Alive - Total Victims - T - (Col. 11),Purpose wise % Share of Victims - (Col. 12)
+1,For Murder,15,0,15,64,1,65,79,1,80,0.7
+2,For Ransom,6,2,8,61,1,62,67,3,70,0.6
+3,For Revenge,8,6,14,30,1,31,38,7,45,0.4
+4,For Marriage,8,216,224,19,519,538,27,735,762,6.7
+5,For Illicit Intercourse,0,6,6,0,10,10,0,16,16,0.1
+6,For Prostitution,0,5,5,0,22,22,0,27,27,0.2
+7,For Adoption,1,0,1,0,0,0,1,0,1,0
+8,For Begging,3,1,4,0,0,0,3,1,4,0
+9,For Domestic Servitude,0,0,0,0,0,0,0,0,0,0
+10,For Forced Labour/Slavary,0,0,0,0,0,0,0,0,0,0
+12,For Recovery of Loans,0,0,0,4,1,5,4,1,5,0
+13,Wrongful Confinement,0,1,1,22,2,24,22,3,25,0.2
+14,For Unlawful Activity,2,2,4,12,3,15,14,5,19,0.2
+14.1,Drug Pedling/Smugling,0,0,0,0,0,0,0,0,0,0
+14.2,Petty Crimes (Theft etc),0,0,0,0,0,0,0,0,0,0
+14.3,Pornography purpose,0,0,0,0,0,0,0,0,0,0
+14.4,Terrorist Activities/Child Soldiers,0,0,0,0,0,0,0,0,0,0
+14.5,For Selling Body Parts,0,0,0,0,0,0,0,0,0,0
+14.6,Others,2,2,4,12,3,15,14,5,19,0.2
+15,Deemed Kidnapped,1851,4237,6088,189,994,1183,2040,5231,7271,63.5
+15.1,Missing Deemed Kidnapped,946,2262,3208,0,0,0,946,2262,3208,28
+15.2,Left Home by own will/Scolding by parents,722,1137,1859,172,497,669,894,1634,2528,22.1
+15.3,Elopement/Love Relationship,183,838,1021,17,497,514,200,1335,1535,13.4
+16,Family Disputes,117,299,416,151,156,307,268,455,723,6.3
+17,Land or Property/Civil Disputes,1,4,5,43,6,49,44,10,54,0.5
+18,Other Motives/Purposes,602,1395,1997,170,189,359,772,1584,2356,20.6
+Total Recovered Alive,Total Recovered Alive,2614,6174,8788,765,1905,2670,3379,8079,11458,100
+Victims Group-wise % Share,Victims Group-wise % Share,22.8,53.9,76.7,6.7,16.6,23.3,29.5,70.5,100,NA

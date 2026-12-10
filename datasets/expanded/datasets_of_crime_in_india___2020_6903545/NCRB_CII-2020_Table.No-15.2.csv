@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Unrecovered / Untraced Persons from Previous Years - Male - (Col. 3),Unrecovered / Untraced Persons from Previous Years - Female - (Col. 4),Unrecovered / Untraced Persons from Previous Years - Trans - (Col. 5),Unrecovered / Untraced Persons from Previous Years - Total - (Col. 6),Persons Missing in2020 - Male - (Col. 7),Persons Missing in2020 - Female - (Col. 8),Persons Missing in2020 - Trans - (Col. 9),Persons Missing in2020 - Total - (Col. 10),Total Persons Missing - Male - (Col. 11),Total Persons Missing - Female - (Col. 12),Total Persons Missing - Trans - (Col. 13),Total Persons Missing - Total - (Col. 14),Total Recovered/ Traced in (2020) - Male - (Col. 15),Total Recovered/ Traced in (2020) - Female - (Col. 16),Total Recovered/ Traced in (2020) - Trans - (Col. 17),Total Recovered/ Traced in (2020) - Total - (Col. 18),Percentage Recovery (Total Recovered or Traced/Total Missing) * 100 - Male - (Col. 19),Percentage Recovery (Total Recovered or Traced/Total Missing) * 100 - Fem - (Col. 20),Percentage Recovery (Total Recovered or Traced/Total Missing) * 100 - Trans - (Col. 21),Percentage Recovery (Total Recovered or Traced/Total Missing) * 100 - Total - (Col. 22),Un-recovered / Untraced Missing Persons (including previous years Untraced Missing Persons) - Male - (Col. 23),Un-recovered / Untraced Missing Persons (including previous years Untraced Missing Persons) - Female - (Col. 24),Un-recovered / Untraced Missing Persons (including previous years Untraced Missing Persons) - Trans - (Col. 25),Un-recovered / Untraced Missing Persons (including previous years Untraced Missing Persons) - Total - (Col. 26)
+1,State,Andhra Pradesh,3079,1855,5,4939,3239,7576,0,10815,6318,9431,5,15754,3102,7195,5,10302,49.1,76.3,100,65.4,3216,2236,0,5452
+2,State,Arunachal Pradesh,5,2,0,7,11,9,0,20,16,11,0,27,10,9,0,19,62.5,81.8,NA,70.4,6,2,0,8
+3,State,Assam,1274,2063,100,3437,1140,2714,5,3859,2414,4777,105,7296,1996,3963,104,6063,82.7,83,99,83.1,418,814,1,1233
+4,State,Bihar,2324,8269,0,10593,1509,6287,0,7796,3833,14556,0,18389,1311,5831,0,7142,34.2,40.1,NA,38.8,2522,8725,0,11247
+5,State,Chhattisgarh,5884,9653,0,15537,3173,9113,0,12286,9057,18766,0,27823,3087,8749,0,11836,34.1,46.6,NA,42.5,5970,10017,0,15987
+6,State,Goa,591,316,0,907,257,190,0,447,848,506,0,1354,279,254,0,533,32.9,50.2,NA,39.4,569,252,0,821
+7,State,Gujarat,4515,4872,1,9388,3758,8290,1,12049,8273,13162,2,21437,3623,7753,2,11378,43.8,58.9,100,53.1,4650,5409,0,10059
+8,State,Haryana,3353,3418,0,6771,3506,6698,0,10204,6859,10116,0,16975,3231,6434,0,9665,47.1,63.6,NA,56.9,3628,3682,0,7310
+9,State,Himachal Pradesh,912,742,0,1654,447,1095,0,1542,1359,1837,0,3196,552,1147,0,1699,40.6,62.4,NA,53.2,807,690,0,1497
+10,State,Jharkhand,624,538,0,1162,291,408,0,699,915,946,0,1861,459,483,0,942,50.2,51.1,NA,50.6,456,463,0,919
+11,State,Karnataka,5157,3242,0,8399,4798,9542,0,14340,9955,12784,0,22739,4870,9545,0,14415,48.9,74.7,NA,63.4,5085,3239,0,8324
+12,State,Kerala,1296,476,0,1772,2774,6395,14,9183,4070,6871,14,10955,2892,6426,13,9331,71.1,93.5,92.9,85.2,1178,445,1,1624
+13,State,Madhya Pradesh,16162,34654,0,50816,10895,29588,0,40483,27057,64242,0,91299,12027,31142,0,43169,44.5,48.5,NA,47.3,15030,33100,0,48130
+14,State,Maharashtra,26515,30969,13,57497,19804,32283,1,52088,46319,63252,14,109585,26486,40095,13,66594,57.2,63.4,92.9,60.8,19833,23157,1,42991
+15,State,Manipur,50,47,0,97,76,125,0,201,126,172,0,298,88,137,0,225,69.8,79.7,NA,75.5,38,35,0,73
+16,State,Meghalaya,64,86,0,150,92,102,0,194,156,188,0,344,99,135,0,234,63.5,71.8,NA,68,57,53,0,110
+17,State,Mizoram,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA,NA,NA,0,0,0,0
+18,State,Nagaland,9,14,0,23,14,27,0,41,23,41,0,64,16,33,0,49,69.6,80.5,NA,76.6,7,8,0,15
+19,State,Odisha,4911,17465,0,22376,2836,11856,0,14692,7747,29321,0,37068,1579,6326,0,7905,20.4,21.6,NA,21.3,6168,22995,0,29163
+20,State,Punjab,6766,4292,0,11058,1251,1784,0,3035,8017,6076,0,14093,1010,1135,0,2145,12.6,18.7,NA,15.2,7007,4941,0,11948
+21,State,Rajasthan,5760,7749,0,13509,4944,16601,0,21545,10704,24350,0,35054,3842,14211,0,18053,35.9,58.4,NA,51.5,6862,10139,0,17001
+22,State,Sikkim,30,38,0,68,38,95,0,133,68,133,0,201,47,96,0,143,69.1,72.2,NA,71.1,21,37,0,58
+23,State,Tamil Nadu,7430,5361,1,12792,4381,12937,2,17320,11811,18298,3,30112,3918,12038,1,15957,33.2,65.8,33.3,53,7893,6260,2,14155
+24,State,Telangana,1673,1745,0,3418,6416,11404,1,17821,8089,13149,1,21239,5796,10681,1,16478,71.7,81.2,100,77.6,2293,2468,0,4761
+25,State,Tripura,312,321,0,633,342,970,0,1312,654,1291,0,1945,310,941,0,1251,47.4,72.9,NA,64.3,344,350,0,694
+26,State,Uttar Pradesh,6914,6295,0,13209,3982,5020,0,9002,10896,11315,0,22211,4807,5734,0,10541,44.1,50.7,NA,47.5,6089,5581,0,11670
+27,State,Uttarakhand,2846,1858,0,4704,789,1108,0,1897,3635,2966,0,6601,1107,1873,0,2980,30.5,63.1,NA,45.1,2528,1093,0,3621
+28,State,West Bengal,20506,35606,0,56112,11535,27434,0,38969,32041,63040,0,95081,13221,29375,0,42596,41.3,46.6,NA,44.8,18820,33665,0,52485
+Total State(s),Total State(s),Total State(s),128962,181946,120,311028,92298,209651,24,301973,221260,391597,144,613001,99765,211741,139,311645,45.1,54.1,96.5,50.8,121495,179856,5,301356
+29,Union Territories,A & N Islands,160,89,0,249,42,37,0,79,202,126,0,328,38,46,0,84,18.8,36.5,NA,25.6,164,80,0,244
+30,Union Territories,Chandigarh,1044,1090,0,2134,276,442,1,719,1320,1532,1,2853,257,380,1,638,19.5,24.8,100,22.4,1063,1152,0,2215
+31,Union Territories,D & N Haveli and Daman & Diu,52,100,0,152,47,51,0,98,99,151,0,250,49,83,0,132,49.5,55,NA,52.8,50,68,0,118
+32,Union Territories,Delhi,13235,16343,0,29578,7300,10644,2,17946,20535,26987,2,47524,7364,10383,2,17749,35.9,38.5,100,37.3,13171,16604,0,29775
+33,Union Territories,Jammu & Kashmir,2057,1647,0,3704,716,1404,0,2120,2773,3051,0,5824,746,1265,0,2011,26.9,41.5,NA,34.5,2027,1786,0,3813
+34,Union Territories,Ladakh,52,18,0,70,12,8,0,20,64,26,0,90,16,6,0,22,25,23.1,NA,24.4,48,20,0,68
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA,NA,NA,0,0,0,0
+36,Union Territories,Puducherry,33,27,0,60,57,158,0,215,90,185,0,275,63,139,0,202,70,75.1,NA,73.5,27,46,0,73
+Total UT(s),Total UT(s),Total UT(s),16633,19314,0,35947,8450,12744,3,21197,25083,32058,3,57144,8533,12302,3,20838,34,38.4,100,36.5,16550,19756,0,36306
+Total All India,Total All India,Total All India,145595,201260,120,346975,100748,222395,27,323170,246343,423655,147,670145,108298,224043,142,332483,44,52.9,96.6,49.6,138045,199612,5,337662

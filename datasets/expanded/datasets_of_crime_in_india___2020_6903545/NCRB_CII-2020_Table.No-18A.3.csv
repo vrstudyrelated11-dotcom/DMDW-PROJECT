@@ -1,0 +1,92 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+ Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+ Col.9+ Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+ Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+ Col.16+ Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+ Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/Col.5)*100 - (Col. 22)
+1,The Dowry Prohibition Act,48127,8604,56731,4,0,159,0,22,185,11,685,117,802,112,1148,2062,2247,54484,38.9,96
+2,The Immoral Traffic (Prevention) Act,13829,1222,15051,3,81,5,0,1,90,64,126,18,144,16,239,399,489,14562,36.1,96.8
+3,The Protection of Women from Domestic Violence Act,1970,360,2330,0,0,0,0,3,3,0,53,0,53,17,10,80,83,2247,66.3,96.4
+4,The Indecent Representation of Women (Prohibition) Act,558,8,566,0,0,0,0,0,0,0,14,0,14,1,26,41,41,525,34.1,92.8
+Crime Against Women – Related Acts,Crime Against Women – Related Acts,64484,10194,74678,7,81,164,0,26,278,75,878,135,1013,146,1423,2582,2860,71818,39.2,96.2
+5,The Protection of Children from Sexual Offences Act,135184,44709,179893,59,0,183,34,30,306,6,3210,476,3686,497,5133,9316,9622,170271,39.6,94.7
+6,The Juvenile Justice (Care and Protection of Children) Act,6841,1518,8359,0,0,3,0,3,6,1,244,43,287,13,128,428,434,7925,67.1,94.8
+7,The Prohibition of Child Marriage Act,1587,505,2092,0,0,0,0,0,0,0,5,1,6,3,27,36,36,2056,16.7,98.3
+8,The Pre-Natal Diagnostic Techniques (Reg and Prev of Misuse) Act,861,41,902,0,0,0,0,0,0,0,0,0,0,0,3,3,3,899,0,99.7
+9,The Child Labour (Prohibition & Regulation) Act,1502,426,1928,1,0,0,0,0,1,0,56,24,80,3,24,107,108,1820,74.8,94.4
+10,The Medical Termination of Pregnancy Act,212,20,232,0,0,0,0,0,0,0,2,0,2,0,8,10,10,222,20,95.7
+Children Related – Acts,Children Related – Acts,146187,47219,193406,60,0,186,34,33,313,7,3517,544,4061,516,5323,9900,10213,183193,41,94.7
+11,The SC/ST (Prevention of Atrocities) Act against SCs,42710,2932,45642,0,4,0,0,5,9,4,472,156,628,22,581,1231,1240,44402,51,97.3
+12,The SC/ST (Prevention of Atrocities) Act against STs,4596,197,4793,0,0,0,0,1,1,0,1,1,2,1,71,74,75,4718,2.7,98.4
+13,The Protection of Civil Rights Act against SCs,1177,11,1188,0,1,0,0,0,1,0,0,0,0,1,5,6,7,1181,0,99.4
+14,The Protection of Civil Rights Act against STs,84,1,85,0,0,0,0,0,0,0,0,0,0,0,0,0,0,85,NA,100
+Scheduled Castes and Scheduled Tribes – Related Acts,Scheduled Castes and Scheduled Tribes – Related Acts,48567,3141,51708,0,5,0,0,6,11,4,473,157,630,24,657,1311,1322,50386,48.1,97.4
+15,The Prevention of Damage to Public Property Act,19432,3886,23318,3,4,0,0,10,17,7,346,291,637,38,614,1289,1306,22012,49.4,94.4
+16,The Unlawful Activities (P) Act,2244,398,2642,14,0,0,0,0,14,0,27,0,27,2,99,128,142,2500,21.1,94.6
+17,The Official Secrets Act,86,32,118,0,0,0,0,0,0,0,1,0,1,0,1,2,2,116,50,98.3
+Offences against State - Related Acts,Offences against State - Related Acts,21762,4316,26078,17,4,0,0,10,31,7,374,291,665,40,714,1419,1450,24628,46.9,94.4
+18,The Arms Act,390443,66000,456443,50,1,1,1,19,72,107,25884,2146,28030,744,3720,32494,32566,423877,86.3,92.9
+18.1,Fire Arms,268658,43275,311933,24,1,0,1,0,26,58,16446,1139,17585,270,2107,19962,19988,291945,88.1,93.6
+18.1.1,Legal/Licensed Arms,7626,337,7963,0,0,0,0,0,0,0,93,3,96,0,15,111,111,7852,86.5,98.6
+18.1.2,Illegal/Unlicensed Arms,261032,42938,303970,24,1,0,1,0,26,58,16353,1136,17489,270,2092,19851,19877,284093,88.1,93.5
+18.2,Other Arms,121785,22725,144510,26,0,1,0,19,46,49,9438,1007,10445,474,1613,12532,12578,131932,83.3,91.3
+19,The Explosives Act,11115,1684,12799,3,1,1,0,0,5,4,479,282,761,9,125,895,900,11899,85,93
+20,The Explosive Substances Act,12845,1661,14506,3,0,1,0,3,7,4,212,27,239,33,158,430,437,14069,55.6,97
+Arms/Explosive - Related Acts,Arms/Explosive - Related Acts,414403,69345,483748,56,2,3,1,22,84,115,26575,2455,29030,786,4003,33819,33903,449845,85.8,93
+21,The Information Technology Act,16346,9194,25540,11,1,2668,0,12,2692,19,521,110,631,64,288,983,3675,21865,64.2,85.6
+22,The Copy Right Act,27289,1029,28318,2,0,2,0,0,4,28,224,8,232,32,364,628,632,27686,36.9,97.8
+23,The Trade Marks Act,651,96,747,0,0,0,0,0,0,0,3,0,3,0,25,28,28,719,10.7,96.3
+Information Technology/Intellectual Property – Related Acts,Information Technology/Intellectual Property – Related Acts,44286,10319,54605,13,1,2670,0,12,2696,47,748,118,866,96,677,1639,4335,50270,52.8,92.1
+24,The Lotteries (Regulation) Act,3654,5043,8697,4,0,7,0,4,15,0,788,1551,2339,1,119,2459,2474,6223,95.1,71.6
+25,The Chit Funds Acts,360,34,394,0,0,0,0,0,0,0,7,0,7,0,0,7,7,387,100,98.2
+26,The Negotiable Instruments Act,116,25,141,0,0,0,0,0,0,0,0,0,0,0,0,0,0,141,NA,100
+27,The Benami Transaction (Prohibition) Act,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+28,The Mines and Minerals (Development and Regulation) Act,50031,13645,63676,3,0,41,0,1,45,10,3015,543,3558,49,1280,4887,4932,58744,72.8,92.3
+29,Prevention of Corruption Act,7395,733,8128,4,0,0,0,0,4,0,17,1,18,10,65,93,97,8031,19.4,98.8
+Finance & Economic Acts,Finance & Economic Acts,61556,19480,81036,11,0,48,0,5,64,10,3827,2095,5922,60,1464,7446,7510,73526,79.5,90.7
+30,Prohibition Act (State),2700061,522849,3222910,308,23,202,1,0,534,55,55756,50436,106192,2998,35942,145132,145666,3077244,73.2,95.5
+31,The Excise Act,680891,279768,960659,111,142,571,0,11,835,26,71043,74236,145279,1147,8010,154436,155271,805388,94.1,83.8
+32,The Narcotic Drugs & Psychotropic Substances Act,218111,54024,272135,78,33,100,3,1,215,119,10374,3966,14340,269,2956,17565,17780,254355,81.6,93.5
+32.1,Possession of drugs for Personal use/Consumption,119821,30014,149835,42,31,98,3,0,174,52,5375,3794,9169,82,1323,10574,10748,139087,86.7,92.8
+32.2,Possession of drugs for Trafficking,98290,24010,122300,36,2,2,0,1,41,67,4999,172,5171,187,1633,6991,7032,115268,74,94.3
+Liquor & Narcotic Drugs – Related Acts,Liquor & Narcotic Drugs – Related Acts,3599063,856641,4455704,497,198,873,4,12,1584,200,137173,128638,265811,4414,46908,317133,318717,4136987,83.8,92.8
+33,The Forest Act & The Forest Conservation Act,18244,1991,20235,1,1,0,0,1,3,24,1473,70,1543,47,389,1979,1982,18253,78,90.2
+34,The Wildlife Protection Act,3211,507,3718,0,0,0,0,0,0,0,90,4,94,3,96,193,193,3525,48.7,94.8
+35,The Environmental (Protection) Act,980,838,1818,0,0,0,0,0,0,0,20,0,20,0,12,32,32,1786,62.5,98.2
+36,The Air & The Water (Prevention & Control of Pollution) Act,237,517,754,0,0,0,0,0,0,0,20,2,22,0,0,22,22,732,100,97.1
+37,The Cigarette and Other Tobacco Products Act,21040,41821,62861,0,0,21,0,3,24,0,4705,12503,17208,1,90,17299,17323,45538,99.5,72.4
+38,Noise Pollution Acts,6086,7339,13425,1,0,1,0,0,2,1,2708,3356,6064,0,37,6101,6103,7322,99.4,54.5
+39,The National Green Tribunal Act,117,125,242,0,0,0,0,0,0,0,0,0,0,0,0,0,0,242,NA,100
+Environment & Pollution– Related Acts,Environment & Pollution– Related Acts,49915,53138,103053,2,1,22,0,4,29,25,9016,15935,24951,51,624,25626,25655,77398,97.4,75.1
+40,The Registration of Foreigners Act & The Foreigners Act,9228,1073,10301,4,0,0,0,1,5,13,96,161,257,251,40,548,553,9748,46.9,94.6
+41,The Passport Act,4374,396,4770,0,0,0,1,1,2,27,60,33,93,5,62,160,162,4608,58.1,96.6
+42,The Emigration Act,261,29,290,0,0,0,0,0,0,4,18,0,18,0,4,22,22,268,81.8,92.4
+43,The Citizenship Act,27,3,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,NA,100
+Foreigner & Passport – Related Acts,Foreigner & Passport – Related Acts,13890,1501,15391,4,0,0,1,2,7,44,174,194,368,256,106,730,737,14654,50.4,95.2
+44,The Indian Railways Act,3406,40,3446,1,0,7,0,1,9,0,61,16,77,0,5,82,91,3355,93.9,97.4
+45,The Railway Property (Unlawful Possession) Act,10,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,NA,100
+Railways – Related Acts,Railways – Related Acts,3416,40,3456,1,0,7,0,1,9,0,61,16,77,0,5,82,91,3365,93.9,97.4
+46,The Indian Telegraph Act,51,13,64,0,0,0,0,0,0,0,0,0,0,0,6,6,6,58,0,90.6
+47,The Telegraph Wire (Unlawful Possession) Act,2,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,NA,100
+48,The Cinematograph Act,40,0,40,0,0,0,0,0,0,2,0,0,0,0,0,0,0,40,NA,100
+49,The Cable Television Networks (Regulation) Act,92,0,92,0,0,0,0,0,0,0,1,0,1,0,1,2,2,90,50,97.8
+Telegraph/Cinematograph Acts,Telegraph/Cinematograph Acts,185,14,199,0,0,0,0,0,0,2,1,0,1,0,7,8,8,191,12.5,96
+50,The Essential Commodities Act,48896,4634,53530,4,0,2,2,0,8,6,577,116,693,38,618,1349,1357,52173,51.4,97.5
+51,The Prevention of Food Adulteration Act,148,49,197,0,0,0,0,0,0,0,1,0,1,0,5,6,6,191,16.7,97
+52,The Food Safety & Standards Act,444,408,852,0,0,0,0,0,0,0,18,4,22,1,7,30,30,822,73.3,96.5
+"Food, Drugs and Essential Commodities Acts","Food, Drugs and Essential Commodities Acts",49488,5091,54579,4,0,2,2,0,8,6,596,120,716,39,630,1385,1393,53186,51.7,97.4
+53,MACOCA/Control of Organised Crimes,197,58,255,0,0,0,0,0,0,0,3,0,3,0,0,3,3,252,100,98.8
+54,The Gambling Act,422954,150661,573615,22,5,74,2,9,112,7,31251,51992,83243,290,5872,89405,89517,484098,93.1,84.4
+55,The Electricity Act,236897,22253,259150,4,0,858,507,0,1369,0,14196,936,15132,2178,4748,22058,23427,235723,68.6,91
+56,The Antiques and Art Treasures Act,484,18,502,0,0,0,0,0,0,1,0,0,0,0,3,3,3,499,0,99.4
+57,The Representation of the People Act,2325,100,2425,1,0,1,0,3,5,0,30,3,33,4,35,72,77,2348,45.8,96.8
+58,The Bonded Labour System (Abolition) Act,1882,1051,2933,1,0,0,0,0,1,3,12,4,16,1,40,57,58,2875,28.1,98
+58.1,Against SC,1050,844,1894,0,0,0,0,0,0,3,10,2,12,1,15,28,28,1866,42.9,98.5
+58.2,Against ST,515,171,686,0,0,0,0,0,0,0,0,2,2,0,2,4,4,682,50,99.4
+58.3,Against others,317,36,353,1,0,0,0,0,1,0,2,0,2,0,23,25,26,327,8,92.6
+59,The Prevention of Insults to National Honour Act,215,30,245,1,0,0,0,0,1,0,0,0,0,0,4,4,5,240,0,98
+60,Defacement of Public Property Acts,7394,2083,9477,0,1,19,0,0,20,0,838,265,1103,8,46,1157,1177,8300,95.3,87.6
+61,The Transplantation of Human Organs Act,20,1,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,NA,100
+62,Transgender Persons (Protection of Rights) Act,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+63,The Mental Health Act,7,25,32,18,0,0,0,0,18,0,0,0,0,0,4,4,22,10,0,31.3
+64,Motor Vehicle Act,409381,48850,458231,56,0,419,0,0,475,60,38030,11289,49319,100,812,50231,50706,407525,98.2,88.9
+65,City/Town Police Acts,85700,40880,126580,4,58,47,0,0,109,0,4509,18346,22855,82,485,23422,23531,103049,97.6,81.4
+66,Other State Local Acts,429466,399193,828659,49,7,5223,1,7,5287,92,22151,104063,126214,257,2996,129467,134754,693905,97.5,83.7
+Other Regulatory & Enforcement – Acts,Other Regulatory & Enforcement – Acts,1596922,665203,2262125,156,71,6641,510,19,7397,163,111020,186898,297918,2920,15045,315883,323280,1938845,94.3,85.7
+67,Other SLL Crimes,886762,199312,1086074,33,75,944,751,21,1824,62,25674,14658,40332,2155,6644,49131,50955,1035119,82.1,95.3
+Total Cognizable SLL Crimes,Total Cognizable SLL Crimes,7000886,1944954,8945840,861,438,11560,1303,173,14335,767,320107,352254,672361,11503,84230,768094,782429,8163411,87.5,91.3

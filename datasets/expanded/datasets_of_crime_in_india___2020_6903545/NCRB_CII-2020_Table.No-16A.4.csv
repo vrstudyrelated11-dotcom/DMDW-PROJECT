@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Cases Reported - (Col. 3),Persons Escaped - From Lockup - (Col. 4),Persons Escaped - Outside Lockup - (Col. 5),Persons Escaped - Total - (Col. 6),Escapees - Re-Arrested - (Col. 7),Escapees - Absconding - (Col. 8),Cases against Police for Negligence - (Col. 9),Action Taken for Negligence - Police Personnel Arrested - (Col. 10),Action Taken for Negligence - Police Personnel Charge-Sheeted - (Col. 11),Action Taken for Negligence - Police Personnel Convicted - (Col. 12)
+1,State,Andhra Pradesh,21,2,25,27,16,7,1,1,0,0
+2,State,Arunachal Pradesh,0,0,0,0,0,0,0,0,0,0
+3,State,Assam,22,0,24,24,14,5,0,0,0,0
+4,State,Bihar,42,2,43,45,22,6,0,0,0,0
+5,State,Chhattisgarh,13,0,12,12,7,3,3,3,3,0
+6,State,Goa,2,1,1,2,2,0,0,0,0,0
+7,State,Gujarat,54,22,44,66,58,7,8,14,14,0
+8,State,Haryana,40,8,42,50,52,8,11,9,14,0
+9,State,Himachal Pradesh,6,0,6,6,5,1,1,1,1,0
+10,State,Jharkhand,7,5,5,10,5,0,0,0,0,0
+11,State,Karnataka,46,9,40,49,37,7,1,0,0,0
+12,State,Kerala,44,1,51,52,42,5,0,0,0,0
+13,State,Madhya Pradesh,69,14,78,92,79,15,0,0,1,9
+14,State,Maharashtra,88,11,92,103,78,0,0,0,0,0
+15,State,Manipur,0,0,0,0,0,0,0,0,0,0
+16,State,Meghalaya,10,1,1,2,1,0,0,0,0,0
+17,State,Mizoram,3,1,4,5,5,0,0,0,0,0
+18,State,Nagaland,0,0,0,0,0,0,0,0,0,0
+19,State,Odisha,68,0,68,68,22,1,4,1,1,0
+20,State,Punjab,58,31,55,86,64,11,39,24,11,3
+21,State,Rajasthan,63,5,60,65,59,2,0,0,7,2
+22,State,Sikkim,0,0,0,0,0,0,0,0,0,0
+23,State,Tamil Nadu,19,10,15,25,24,0,0,0,0,0
+24,State,Telangana,22,2,20,22,20,1,10,10,10,0
+25,State,Tripura,2,2,0,2,1,1,0,0,0,0
+26,State,Uttar Pradesh,52,5,52,57,47,23,24,12,20,2
+27,State,Uttarakhand,5,2,3,5,5,1,0,0,0,0
+28,State,West Bengal,31,7,24,31,23,1,0,0,0,0
+Total State(s),Total State(s),Total State(s),787,141,765,906,688,105,102,75,82,16
+29,Union Territories,A & N Islands,0,0,0,0,0,0,0,0,0,0
+30,Union Territories,Chandigarh,3,0,3,3,3,0,0,0,0,0
+31,Union Territories,D & N Haveli and Daman & Diu,0,0,0,0,0,0,0,0,0,0
+32,Union Territories,Delhi,10,0,11,11,8,1,5,0,0,0
+33,Union Territories,Jammu & Kashmir,10,4,7,11,9,1,10,10,4,0
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0,0,0
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0,0,0
+Total UT(s),Total UT(s),Total UT(s),23,4,21,25,20,2,15,10,4,0
+Total All India,Total All India,Total All India,810,145,786,931,708,107,117,85,86,16

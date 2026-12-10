@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),From Anti-National Elements - Licensed - Arms - (Col. 3),From Anti-National Elements - Licensed - Ammuntion - (Col. 4),From Anti-National Elements - Unlicensed - Arms - (Col. 5),From Anti-National Elements - Unlicensed - Ammuntion - (Col. 6),From Others - Licensed - Arms - (Col. 7),From Others - Licensed - Ammuntion - (Col. 8),From Others - Unlicensed - Arms - (Col. 9),From Others - Unlicensed - Ammuntion - (Col. 10),Total - Arms - (Col. 11),Total - Ammuntion - (Col. 12)
+1,State,Andhra Pradesh,0,0,6,22,1,12,50,72,57,106
+2,State,Arunachal Pradesh,0,0,32,274,0,0,2,40,34,314
+3,State,Assam,15,0,0,0,11,11,339,3440,365,3451
+4,State,Bihar,0,0,108,827,4,0,3630,11290,3742,12117
+5,State,Chhattisgarh,0,0,102,249,0,0,479,0,581,249
+6,State,Goa,0,0,0,0,0,0,15,17,15,17
+7,State,Gujarat,0,0,0,0,40,69,610,554,650,623
+8,State,Haryana,0,0,0,0,1,0,2427,2577,2428,2577
+9,State,Himachal Pradesh,2,0,0,0,16,0,11,16,29,16
+10,State,Jharkhand,0,0,117,906,1,0,587,1908,705,2814
+11,State,Karnataka,11,0,12,2,26,37,121,178,170,217
+12,State,Kerala,0,0,2,0,7,5,127,147,136,152
+13,State,Madhya Pradesh,0,0,278,4,269,3,10841,2733,11388,2740
+14,State,Maharashtra,0,0,0,0,0,0,2646,1336,2646,1336
+15,State,Manipur,4,0,54,4676,1,20,40,206,99,4902
+16,State,Meghalaya,1,0,0,0,3,0,23,331,27,331
+17,State,Mizoram,1,0,0,0,0,0,9,1,10,1
+18,State,Nagaland,0,0,79,3116,4,6,38,148,121,3270
+19,State,Odisha,0,0,0,0,1,0,19,7,20,7
+20,State,Punjab,0,0,38,243,4,3,839,6412,881,6658
+21,State,Rajasthan,0,0,0,0,6,13,5447,3450,5453,3463
+22,State,Sikkim,0,0,1,0,0,1,2,0,3,1
+23,State,Tamil Nadu,0,0,0,0,12,13,352,403,364,416
+24,State,Telangana,2,0,10,141,3,25,73,5,88,171
+25,State,Tripura,0,0,5,10,0,0,6,3,11,13
+26,State,Uttar Pradesh,373,7,3904,1738,563,1400,32776,9763,37616,12908
+27,State,Uttarakhand,0,0,0,0,23,451,812,167,835,618
+28,State,West Bengal,0,0,0,0,1,55,1851,3715,1852,3770
+Total State(s),Total State(s),Total State(s),409,7,4748,12208,997,2124,64172,48919,70326,63258
+29,Union Territories,A & N Islands,0,0,0,0,0,0,0,0,0,0
+30,Union Territories,Chandigarh,0,0,0,0,0,0,35,178,35,178
+31,Union Territories,D & N Haveli and Daman & Diu,0,0,0,0,0,0,0,0,0,0
+32,Union Territories,Delhi,0,0,0,0,2,2,3734,4724,3736,4726
+33,Union Territories,Jammu & Kashmir,0,0,474,27083,4,0,6,20,484,27103
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0,0,0
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0,0,0
+Total UT(s),Total UT(s),Total UT(s),0,0,474,27083,6,2,3775,4922,4255,32007
+Total All India,Total All India,Total All India,409,7,5222,39291,1003,2126,67947,53841,74581,95265

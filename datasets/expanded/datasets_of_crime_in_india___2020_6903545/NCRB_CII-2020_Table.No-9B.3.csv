@@ -1,0 +1,21 @@
+Si. No (Col. 1),City (Col. 2),Personal Revenge - (Col. 3),Anger - (Col. 4),Fraud - (Col. 5),Extortion - (Col. 6),Causing Disrepute - (Col. 7),Prank - (Col. 8),Sexual Exploitation - (Col. 9),Political Motives - (Col. 10),Terrorist Activities - Terrorist Activities (Total) - (Col. 11),Terrorist Activities - Terrorist Recruitment - (Col. 12),Terrorist Activities - Terrorist Funding - (Col. 13),Terrorist Activities - Others - (Col. 14),Inciting Hate against Country - (Col. 15),Disrupt Public Service - (Col. 16),Sale Purchase illegal drugs - (Col. 17),Developing own business - (Col. 18),Spreading Piracy - (Col. 19),Psycho or Pervert - (Col. 20),Steal Information - (Col. 21),Abetment to Suicide - (Col. 22),Others - (Col. 23),Total - (Col. 24)
+1,Ahmedabad (Gujarat),2,9,309,9,52,13,17,1,0,0,0,0,5,1,2,1,0,0,0,0,0,421
+2,Bengaluru (Karnataka),83,1,8318,11,362,0,89,5,0,0,0,0,0,1,0,6,0,0,0,0,16,8892
+3,Chennai (Tamil Nadu),2,0,72,9,8,0,51,40,0,0,0,0,0,1,0,0,0,0,0,0,3,186
+4,Coimbatore (Tamil nadu),0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4
+5,Delhi City,2,3,23,15,0,0,20,0,0,0,0,0,0,0,0,0,0,0,0,0,103,166
+6,Ghaziabad (Uttar Pradesh),0,0,741,0,5,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,9,756
+7,Hyderabad (Telangana),0,0,2521,20,0,0,10,2,0,0,0,0,0,0,0,0,0,0,0,0,0,2553
+8,Indore (Madhya Pradesh),2,0,30,0,8,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,3,46
+9,Jaipur (Rajasthan),7,4,95,7,23,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,49,192
+10,Kanpur (Uttar Pradesh),0,0,147,67,0,0,62,0,0,0,0,0,0,0,0,0,0,0,0,0,24,300
+11,Kochi (Kerala),2,2,25,1,8,1,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62
+12,Kolkata (West Bengal),54,2,56,9,0,2,15,0,0,0,0,0,0,0,0,0,0,0,0,0,34,172
+13,Kozhikode (Kerala),0,7,2,1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12
+14,Lucknow (Uttar Pradesh),0,0,653,656,42,0,48,0,3,0,0,3,63,0,0,0,0,0,0,0,0,1465
+15,Mumbai (Maharashtra),0,1,1727,17,5,0,212,4,0,0,0,0,0,0,0,1,0,0,0,0,466,2433
+16,Nagpur (Maharashtra),1,70,101,5,8,8,46,0,0,0,0,0,0,0,0,0,0,0,0,0,4,243
+17,Patna (Bihar),16,7,248,32,0,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,312
+18,Pune (Maharashtra),0,0,102,0,7,0,12,0,0,0,0,0,0,0,0,2,0,0,0,0,115,238
+19,Surat (Gujarat),0,0,156,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,204
+Total Cities,Total Cities,171,106,15330,859,576,24,624,52,3,0,0,3,69,4,2,11,0,0,0,0,826,18657

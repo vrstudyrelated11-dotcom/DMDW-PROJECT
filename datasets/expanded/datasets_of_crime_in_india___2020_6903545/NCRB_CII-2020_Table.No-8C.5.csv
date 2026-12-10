@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Action taken by Courts - Persons Arrested - (Col. 3),Action taken by Courts - Persons Charge sheeted - (Col. 4),Action taken by Courts - Persons Convicted - (Col. 5),Action taken by Courts - Persons Discharged - (Col. 6),Action taken by Courts - Persons Acquitted - (Col. 7),Departmental Action - Persons Dismissed or Removed from Service - (Col. 8),Departmental Action - Persons Imprisoned or Awarded Major Punishment - (Col. 9),Departmental Action - Persons Awarded Minor Punishment - (Col. 10)
+1,State,Andhra Pradesh,119,31,8,0,19,5,0,2
+2,State,Arunachal Pradesh,31,23,0,3,0,0,0,0
+3,State,Assam,19,9,2,0,0,0,2,0
+4,State,Bihar,28,113,0,0,0,2,0,0
+5,State,Chhattisgarh,NA,NA,NA,NA,NA,NA,NA,NA
+6,State,Goa,3,5,0,0,1,0,0,0
+7,State,Gujarat,365,223,19,7,29,6,7,2
+8,State,Haryana,93,49,10,0,22,0,3,14
+9,State,Himachal Pradesh,29,27,2,2,19,0,0,0
+10,State,Jharkhand,70,72,16,0,4,0,0,16
+11,State,Karnataka,304,346,45,9,126,1,18,26
+12,State,Kerala,NA,NA,NA,NA,NA,NA,NA,NA
+13,State,Madhya Pradesh,0,126,25,0,21,0,0,0
+14,State,Maharashtra,963,522,14,14,145,11,0,8
+15,State,Manipur,1,0,0,0,0,0,0,0
+16,State,Meghalaya,4,4,0,1,0,0,0,0
+17,State,Mizoram,0,4,10,0,1,0,0,10
+18,State,Nagaland,11,4,0,0,1,0,0,0
+19,State,Odisha,187,204,17,0,18,0,17,0
+20,State,Punjab,250,209,6,0,28,11,1,0
+21,State,Rajasthan,437,297,71,1,72,5,0,0
+22,State,Sikkim,0,2,0,0,0,0,0,0
+23,State,Tamil Nadu,105,253,73,2,32,42,62,11
+24,State,Telangana,108,113,10,0,3,7,12,0
+25,State,Tripura,0,0,0,0,0,0,0,0
+26,State,Uttar Pradesh,34,105,1,0,9,0,1,0
+27,State,Uttarakhand,6,9,7,0,1,0,0,0
+28,State,West Bengal,7,23,0,0,0,0,0,0
+Total State(s),Total State(s),Total State(s),3208,2942,424,69,662,93,128,90
+29,Union Territories,A & N Islands,3,7,0,0,1,0,0,0
+30,Union Territories,Chandigarh,0,1,2,0,22,0,0,0
+31,Union Territories,D & N Haveli and Daman & Diu,5,0,0,0,0,0,0,0
+32,Union Territories,Delhi,268,28,0,2,3,0,0,0
+33,Union Territories,Jammu & Kashmir,256,256,1,0,16,0,1,0
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0
+36,Union Territories,Puducherry,0,5,4,1,0,0,0,0
+Total UT(s),Total UT(s),Total UT(s),532,297,7,3,42,0,1,0
+Total All India,Total All India,Total All India,3740,3239,431,72,704,93,129,90

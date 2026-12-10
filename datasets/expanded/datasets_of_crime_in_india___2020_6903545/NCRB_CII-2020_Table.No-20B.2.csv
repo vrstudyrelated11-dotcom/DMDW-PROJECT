@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Indian Currency - Original Currency - Seized - (Col. 3),Indian Currency - Original Currency - Value - (Col. 4),Indian Currency - Fake Currency - Seized - (Col. 5),Indian Currency - Fake Currency - Value - (Col. 6),Foreign Currency (In Rs.) - Original Currency - Seized - (Col. 7),Foreign Currency (In Rs.) - Original Currency - Value - (Col. 8),Foreign Currency (In Rs.) - Fake Currency - Seized - (Col. 9),Foreign Currency (In Rs.) - Fake Currency - Value - (Col. 10)
+1,State,Andhra Pradesh,32846,8992044,16219,13823450,0,0,300,150000000
+2,State,Arunachal Pradesh,0,0,0,0,0,0,0,0
+3,State,Assam,0,0,21430,10341460,0,0,0,0
+4,State,Bihar,22428,10192810,625,239600,0,0,0,0
+5,State,Chhattisgarh,0,0,6052,2859360,0,0,0,0
+6,State,Goa,20632,4697730,404,297000,0,0,0,0
+7,State,Gujarat,3,310,27934,23425340,0,0,0,0
+8,State,Haryana,0,0,4981,2070100,0,0,0,0
+9,State,Himachal Pradesh,19509,5484487,0,0,0,0,0,0
+10,State,Jharkhand,13657,6209110,51,7280,0,0,0,0
+11,State,Karnataka,46253,25005720,3267,2259250,4,26,532,48538750
+12,State,Kerala,122183,68283875,1654,1256650,0,0,0,0
+13,State,Madhya Pradesh,15888,2443490,7973,3244800,0,0,0,0
+14,State,Maharashtra,24271,12021000,38664,26359440,0,0,0,0
+15,State,Manipur,0,0,0,0,10000,602,0,0
+16,State,Meghalaya,0,0,131,262000,0,0,0,0
+17,State,Mizoram,0,0,0,0,0,0,0,0
+18,State,Nagaland,0,0,77,38500,0,0,0,0
+19,State,Odisha,3190,1039700,4,8000,0,0,0,0
+20,State,Punjab,72408,32399048,15935,9852800,0,0,0,0
+21,State,Rajasthan,16108,10393740,8588,3573080,0,0,0,0
+22,State,Sikkim,0,0,0,0,0,0,0,0
+23,State,Tamil Nadu,90222,27131876,13523,11680300,0,0,0,0
+24,State,Telangana,37842,14720597,2142,2042000,0,0,0,0
+25,State,Tripura,1685,695742,21,3820,31,11356,0,0
+26,State,Uttar Pradesh,28899,3888535,18489,3401556,0,0,0,0
+27,State,Uttarakhand,0,0,0,0,0,0,0,0
+28,State,West Bengal,4239,641047,35154,43190700,0,0,0,0
+Total State(s),Total State(s),Total State(s),572263,234240861,223318,160236486,10035,11984,832,198538750
+29,Union Territories,A & N Islands,0,0,2,1000,0,0,0,0
+30,Union Territories,Chandigarh,0,0,102,40500,0,0,0,0
+31,Union Territories,D & N Haveli and Daman & Diu,0,0,0,0,0,0,0,0
+32,Union Territories,Delhi,37788,8902465,45225,18376160,0,0,0,0
+33,Union Territories,Jammu & Kashmir,8982,3642184,2628,1283300,0,0,0,0
+34,Union Territories,Ladakh,0,0,0,0,0,0,0,0
+35,Union Territories,Lakshadweep,0,0,0,0,0,0,0,0
+36,Union Territories,Puducherry,0,0,0,0,0,0,0,0
+Total UT(s),Total UT(s),Total UT(s),46770,12544649,47957,19700960,0,0,0,0
+Total All India,Total All India,Total All India,619033,246785510,271275,179937446,10035,11984,832,198538750

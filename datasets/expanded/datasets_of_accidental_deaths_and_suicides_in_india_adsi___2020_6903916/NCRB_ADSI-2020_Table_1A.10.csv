@@ -1,0 +1,17 @@
+Si. No. ,Category,Cause,No. of Cases,Persons Injured - Male,Persons Injured - Female,Persons Injured - Transgender,Persons Injured - Total,Persons Died - Male,Persons Died - Female,Persons Died - Transgender,Persons Died - Total,Percentage Share (Cases)
+1,Rural Area,Near School/College/Educational institution,13461,10496,2428,0,12924,4985,883,0,5868,3.8
+2,Rural Area,Near Residential Area,66120,52332,10505,0,62837,21851,3263,0,25114,18.6
+3,Rural Area,Near Religious Place,9745,7931,1994,0,9925,3138,574,0,3712,2.7
+4,Rural Area,Near Recreation Place/Cinema Hall,7442,6212,1526,0,7738,2315,402,0,2717,2.1
+5,Rural Area,Near Factory,9187,7669,1583,0,9252,3233,457,0,3690,2.6
+6,Rural Area,Others,105396,85214,17609,0,102823,39562,5099,0,44661,29.7
+Sub Total (Rural),Sub Total (Rural),Sub Total (Rural),211351,169854,35645,0,205499,75084,10678,0,85762,59.6
+7,Urban Area,Near School/College/Educational institution,14765,10964,2516,0,13480,4146,831,0,4977,4.2
+8,Urban Area,Near Residential Area,46759,33960,7717,0,41677,12877,2220,0,15097,13.2
+9,Urban Area,Near Religious Place,9290,6900,1827,0,8727,2729,524,0,3253,2.6
+10,Urban Area,Near Recreation Place/Cinema Hall,10023,7688,1788,0,9476,2758,518,0,3276,2.8
+11,Urban Area,Near Factory/Industrial area,12036,9025,1952,0,10977,3508,608,0,4116,3.4
+12,Urban Area,At Pedestrian Crossing,7154,3903,1238,0,5141,1644,375,0,2019,2
+13,Urban Area,Others,43418,32798,7275,0,40073,12778,1923,0,14701,12.2
+Sub Total (Urban),Sub Total (Urban),Sub Total (Urban),143445,105238,24313,0,129551,40440,6999,0,47439,40.4
+Grand Total,Grand Total,Grand Total,354796,275092,59958,0,335050,115524,17677,0,133201,100

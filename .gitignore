@@ -10,5 +10,3 @@ datasets/processed/*
 !datasets/processed/.gitkeep
 reports/*
 !reports/.gitkeep
-
-datasets/

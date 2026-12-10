@@ -1,0 +1,50 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+ Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+ Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+Col.16+Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+ Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/ Col.18) *100 - (Col. 21),Pendency Percentage (Col.20/ Col.5)*100 - (Col. 22)
+1,Tampering computer source documents,380,76,456,0,0,1,0,0,1,0,19,1,20,1,1,22,23,433,90.9,95
+2,Computer Related Offences,10331,6435,16766,11,1,2658,0,3,2673,16,411,97,508,36,198,742,3415,13351,68.5,79.6
+2.1,Computer Related Offences,5543,1564,7107,8,0,2,0,1,11,16,298,85,383,26,71,480,491,6616,79.8,93.1
+2.1.1,Ransom-ware,989,235,1224,0,0,1,0,0,1,0,16,0,16,1,8,25,26,1198,64,97.9
+2.1.2,Offences other than Ransom-ware,4554,1329,5883,8,0,1,0,1,10,16,282,85,367,25,63,455,465,5418,80.7,92.1
+2.2,Dishonestly receiving stolen computer resource or communication device,475,117,592,0,0,1,0,1,2,0,11,5,16,2,1,19,21,571,84.2,96.5
+2.3,Identity Theft,1726,2766,4492,0,1,2181,0,1,2183,0,29,1,30,1,48,79,2262,2230,38,49.6
+2.4,Cheating by personation by using computer resource,2062,1385,3447,3,0,473,0,0,476,0,14,6,20,1,73,94,570,2877,21.3,83.5
+2.5,Violation of Privacy,525,603,1128,0,0,1,0,0,1,0,59,0,59,6,5,70,71,1057,84.3,93.7
+3,Cyber Terrorism,26,4,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,NA,100
+4,Publication/transmission of obscene / sexually explicit act in electronic form,3896,2343,6239,0,0,8,0,2,10,3,62,4,66,12,62,140,150,6089,47.1,97.6
+4.1,Publishing or transmitting obscene material in Electronic Form,1649,1095,2744,0,0,5,0,1,6,2,38,1,39,7,34,80,86,2658,48.8,96.9
+4.2,Publishing or transmitting of material containing Sexually explicit act in electronic form,1510,663,2173,0,0,2,0,1,3,1,5,3,8,4,19,31,34,2139,25.8,98.4
+4.3,Publishing or transmitting of material depicting children in Sexually explicit act in electronic form,166,272,438,0,0,1,0,0,1,0,0,0,0,0,1,1,2,436,0,99.5
+4.4,Preservation and retention of information by intermediaries,20,24,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,NA,100
+4.5,Other Sections 67 IT Act,551,289,840,0,0,0,0,0,0,0,19,0,19,1,8,28,28,812,67.9,96.7
+5,Interception or Monitoring or decryption of Information,10,3,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,NA,100
+6,Un-authorized access/attempt to access to protected computer system,11,0,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,NA,100
+7,Abetment to Commit Offences,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+8,Attempt to Commit Offences,20,12,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,NA,100
+9,Other Sections of IT Act,1672,320,1992,0,0,1,0,7,8,0,29,8,37,15,27,79,87,1905,46.8,95.6
+Total Offences under I.T. Act,Total Offences under I.T. Act,16346,9194,25540,11,1,2668,0,12,2692,19,521,110,631,64,288,983,3675,21865,64.2,85.6
+10,Abetment of Suicide (Online),11,6,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,NA,100
+11,Cyber Stalking/Bullying of Women/Children,1110,438,1548,0,0,11,0,0,11,0,8,0,8,3,18,29,40,1508,27.6,97.4
+12,Data theft,111,137,248,0,0,1,0,0,1,0,50,25,75,1,40,116,117,131,64.7,52.8
+13,Fraud,2689,1688,4377,0,0,16,0,0,16,0,201,20,221,0,26,247,263,4114,89.5,94
+13.1,Credit Card/Debit Card,244,318,562,0,0,1,0,0,1,0,59,3,62,0,0,62,63,499,100,88.8
+13.2,ATMs,1262,605,1867,0,0,2,0,0,2,0,34,2,36,0,4,40,42,1825,90,97.8
+13.3,Online Banking Fraud,561,425,986,0,0,5,0,0,5,0,74,5,79,0,11,90,95,891,87.8,90.4
+13.4,OTP Frauds,177,139,316,0,0,6,0,0,6,0,27,10,37,0,3,40,46,270,92.5,85.4
+13.5,Others,445,201,646,0,0,2,0,0,2,0,7,0,7,0,8,15,17,629,46.7,97.4
+14,Cheating,1745,771,2516,0,0,45,0,0,45,0,50,10,60,0,23,83,128,2388,72.3,94.9
+15,Forgery,237,419,656,0,0,0,0,0,0,0,66,11,77,0,0,77,77,579,100,88.3
+16,Defamation/Morphing,15,4,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,19,NA,100
+17,Fake Profile,110,43,153,0,0,3,0,0,3,0,1,1,2,0,0,2,5,148,100,96.7
+18,Counterfeiting,11,2,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,NA,100
+18.1,Currency,11,2,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,NA,100
+18.2,Stamps,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+19,Cyber Blackmailing/Threatening,285,121,406,0,0,4,0,0,4,0,2,4,6,0,3,9,13,393,66.7,96.8
+20,Fake News on Social Media,142,145,287,0,0,3,0,0,3,0,1,0,1,0,4,5,8,279,20,97.2
+21,Other Offences,3024,1123,4147,1,0,17,0,0,18,0,7,2,9,1,44,54,72,4075,16.7,98.3
+Total Offences under IPC,Total Offences under IPC,9490,4897,14387,1,0,100,0,0,101,0,386,73,459,5,158,622,723,13664,73.8,95
+22,Gambling Act (Online Gambling),68,31,99,0,0,0,0,0,0,0,2,5,7,0,0,7,7,92,100,92.9
+23,Lotteries Act (Online Lotteries),1,12,13,0,0,0,0,0,0,0,4,7,11,0,0,11,11,2,100,15.4
+24,Copy Right Act,509,24,533,0,0,0,0,0,0,0,0,0,0,0,1,1,1,532,0,99.8
+25,Trade Marks Act,4,2,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,NA,100
+26,Other SLL Crimes,62,16,78,0,0,0,0,1,1,0,1,1,2,0,0,2,3,75,100,96.2
+Total Offences under SLL,Total Offences under SLL,644,85,729,0,0,0,0,1,1,0,7,13,20,0,1,21,22,707,95.2,97
+Total Cyber Crimes,Total Cyber Crimes,26480,14176,40656,12,1,2768,0,13,2794,19,914,196,1110,69,447,1626,4420,36236,68.3,89.1

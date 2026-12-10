@@ -1,0 +1,63 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Within 2 Months - (Col. 3),2 to 3 Months - (Col. 4),3 to 6 Months - (Col. 5),6 to 12 Months - (Col. 6),1 to 2 Yrs - (Col. 7),More than 2 Yrs - (Col. 8),Total Cases Charge-sheeted - (Col. 9)
+1,Murder,3690,6914,5658,4105,2990,658,24015
+2,Culpable Homicide not amounting to Murder,678,782,681,485,314,40,2980
+3,Causing Death by Negligence,22705,25187,21334,15138,6401,1150,91915
+4,Dowry Deaths,1173,1859,1323,1064,549,141,6109
+5,Abetment of Suicide,1250,1745,1705,1354,657,80,6791
+6,Attempt to Commit Murder,8694,12210,11335,9218,4313,1421,47191
+7,Attempt to commit Culpable Homicide,2124,1867,1925,1484,595,117,8112
+8,Attempt to Commit Suicide,157,212,288,271,85,17,1030
+9,"Miscarriage, Infanticide, Foeticide and Abandonment",64,137,106,67,31,2,407
+10,Hurt,153952,127562,97709,62895,25311,6393,473822
+11,Wrongful Restraint/Confinement,3177,2918,2586,1526,805,245,11257
+12,Assault on Women with Intent to Outrage her Modesty,19100,22385,16201,10108,4813,1003,73610
+13,Kidnapping and Abduction,6838,8503,7194,5460,3421,665,32081
+14,Human Trafficking,71,235,188,282,202,27,1005
+15,Exploitation of Trafficked Person,9,12,21,27,9,0,78
+16,Selling of Minors for Prostitution,1,6,3,3,0,1,14
+17,Buying of Minors for Prostitution,0,0,1,0,6,0,7
+18,Rape,6361,6948,4494,3436,2191,263,23693
+19,Attempt to Commit Rape,763,754,539,363,330,47,2796
+20,Unnatural Offences,238,218,154,102,53,5,770
+Offences Affecting the Human Body (Total),Offences Affecting the Human Body (Total),231045,220454,173445,117388,53076,12275,807683
+21,Offences against State,6,8,10,9,9,19,61
+Offences against the State (Total),Offences against the State (Total),6,8,10,9,9,19,61
+22,Unlawful Assembly,3149,2201,1559,1277,451,122,8759
+23,Riots,7045,10936,11195,8684,4386,817,43063
+24,Offences promoting enmity between different groups,171,229,155,143,69,44,811
+25,Affray,2189,1159,1357,609,178,15,5507
+Offences against Public Tranquility (Total),Offences against Public Tranquility (Total),12554,14525,14266,10713,5084,998,58140
+26,Theft,24526,30120,30125,24039,12312,2616,123738
+27,Burglary,5841,8864,8830,7031,3583,643,34792
+28,Extortion & Blackmailing,1247,1748,1445,1191,878,162,6671
+29,Robbery,2906,4092,3889,3227,1737,319,16170
+30,Attempt to Commit Dacoity/Robbery,139,91,89,47,28,0,394
+31,Dacoity,230,464,495,502,313,71,2075
+32,Making Preparation and Assembly for committing Dacoity,777,649,597,617,430,82,3152
+33,Criminal Misappropriation,9,30,150,59,18,1,267
+34,Criminal Breach of Trust,1740,2764,2372,2092,1433,409,10810
+35,Dishonestly Receiving/Dealing-in Stolen Property,2339,1389,962,694,434,73,5891
+Offences against Property (Total),Offences against Property (Total),39754,50211,48954,39499,21166,4376,203960
+36,Counterfeiting,81,144,143,121,67,19,575
+37,"Forgery, Cheating & Fraud",6046,9756,12846,15045,10407,2882,56982
+Offences Relating to Documents & Property Marks (Total),Offences Relating to Documents & Property Marks (Total),6127,9900,12989,15166,10474,2901,57557
+38,Offences relating to Elections,126,99,197,251,143,13,829
+39,Disobedience to order duly promulgated by Public Servant,231534,128842,88534,28458,4266,663,482297
+40,Harbouring an Offender,78,26,11,6,5,1,127
+41,Offences relating to Adulteration or Sale of Food/Drugs,845,825,1187,786,182,18,3843
+42,Rash Driving on Public way,112645,69156,50722,33028,13638,1460,280649
+43,Obstruction on Public way,32287,11458,9129,2118,466,61,55519
+44,Sale of obscene Books/Objects,13,7,13,8,7,1,49
+45,Obscene Acts and Songs at Public Places,11930,6314,4521,1998,310,61,25134
+46,Offences relating to Religion,212,235,249,191,98,24,1009
+47,Cheating by Impersonation,25,49,48,43,88,2,255
+48,Offences related to Mischief,472,520,408,275,83,7,1765
+49,Arson,830,1170,1024,833,415,55,4327
+50,Criminal Trespass,9734,7689,6654,4409,2033,234,30753
+51,Cruelty by Husband or his Relatives,21176,21693,22073,18278,10450,2483,96153
+52,Circulate False/Fake News/Rumours,172,224,138,110,28,1,673
+53,Criminal Intimidation,40220,34555,16420,5132,2128,488,98943
+54,Insult to the Modesty of Women,1010,1538,1465,1098,426,62,5599
+Miscellaneous IPC Crimes(Total),Miscellaneous IPC Crimes(Total),463309,284400,202793,97022,34766,5634,1087924
+55,Other IPC crimes,114201,119346,66673,69546,24691,2143,396600
+Total Cognizable IPC crimes,Total Cognizable IPC crimes,866996,698844,519130,349343,149266,28346,2611925

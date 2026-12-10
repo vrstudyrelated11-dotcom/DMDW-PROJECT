@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),2018 - (Col. 3),Note of 2018 - (Col. 3),2019 - (Col. 4),Note of 2019 - (Col. 4),2020 - (Col. 5),Chargesheeting Rate (2020) - (Col. 6)
+1,State,Andhra Pradesh,4,NA,8,NA,4,100
+2,State,Arunachal Pradesh,2,NA,4,NA,1,100
+3,State,Assam,31,NA,54,NA,24,80
+4,State,Bihar,3,NA,8,NA,1,100
+5,State,Chhattisgarh,4,NA,0,NA,5,100
+6,State,Goa,138,NA,110,NA,80,89.7
+7,State,Gujarat,23,NA,22,NA,3,100
+8,State,Haryana,35,NA,25,NA,40,100
+9,State,Himachal Pradesh,147,NA,121,NA,99,97.2
+10,State,Jharkhand,0,NA,1,NA,0,100
+11,State,Karnataka,175,NA,167,NA,344,98.6
+12,State,Kerala,26,NA,47,NA,17,100
+13,State,Madhya Pradesh,9,NA,7,NA,15,94.1
+14,State,Maharashtra,134,NA,237,NA,134,99.2
+15,State,Manipur,19,NA,7,NA,2,100
+16,State,Meghalaya,20,NA,11,NA,19,90.9
+17,State,Mizoram,27,NA,54,NA,13,100
+18,State,Nagaland,0,NA,1,NA,3,100
+19,State,Odisha,0,NA,0,NA,0,NA
+20,State,Punjab,74,NA,53,NA,31,92.3
+21,State,Rajasthan,33,NA,12,NA,4,66.7
+22,State,Sikkim,1,NA,4,NA,1,100
+23,State,Tamil Nadu,96,NA,76,NA,92,98.5
+24,State,Telangana,49,NA,47,NA,34,92.5
+25,State,Tripura,58,NA,44,NA,49,100
+26,State,Uttar Pradesh,35,NA,41,NA,91,100
+27,State,Uttarakhand,12,NA,53,NA,13,100
+28,State,West Bengal,744,NA,1145,NA,635,99.7
+Total State(s),Total State(s),Total State(s),1899,NA,2359,NA,1754,98.3
+29,Union Territories,A & N Islands,11,NA,7,NA,10,100
+30,Union Territories,Chandigarh,5,NA,13,NA,1,100
+31,Union Territories,D & N Haveli and Daman & Diu,0, +,0, +,0,NA
+32,Union Territories,Delhi,203,NA,264,NA,168,98.8
+33,Union Territories,Jammu & Kashmir,10,*,9,*,3,100
+34,Union Territories,Ladakh,NA,NA,NA,NA,0,NA
+35,Union Territories,Lakshadweep,0,NA,0,NA,1,NA
+36,Union Territories,Puducherry,0,NA,0,NA,0,NA
+Total UT(s),Total UT(s),Total UT(s),229,NA,293,NA,183,99
+Total All India,Total All India,Total All India,2128,NA,2652,NA,1937,98.4

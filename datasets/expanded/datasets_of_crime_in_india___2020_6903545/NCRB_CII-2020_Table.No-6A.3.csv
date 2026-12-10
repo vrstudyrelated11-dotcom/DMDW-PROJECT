@@ -1,0 +1,24 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Investigations from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases Reopened for Investigation - (Col. 5),Total Cases for Investigation (Col.3+Col.4+Col.5) - (Col. 6),Cases Not Investigated Under 157_1_b CRPC - (Col. 7),Cases Transferred to Other State or Agency - (Col. 8),Cases Withdrawn by the Govt during Investigation - (Col. 9),Final Report - Cases Ended as FR Non Cognizable - (Col. 10),Final Report - Cases Ended as Final Report False - (Col. 11),Final Report - Cases Ended as Mistake of Fact or of law or Civil Dispute - (Col. 12),Final Report - Cases True but Insufficient Evidence or Untraced or No Clue - (Col. 13),Final Report - Cases Abated during Investigation - (Col. 14),Final Report - Total (Col.10+ Col.11+ Col.12+ Col.13+ Col.14) - (Col. 15),Charge Sheets Submitted - Cases ChargeSheeted Out of cases frm prv. Year - (Col. 16),Charge Sheets Submitted - Cases Chargesheeted Out of Cases during the year - (Col. 17),Charge Sheets Submitted - Cases Chargesheeted (Col.16+Col.17) - (Col. 18),Total Cases Disposed Off by Police (Col.7+8+15+18) - (Col. 19),Cases Quashed at Investigation Stage - (Col. 20),Cases Stayed at Investigation Stage - (Col. 21),Cases Pending Invsgn.at end of the year (Cols.6-9-19-20) - (Col. 22),Chargesheeting Rate (Col.18/ 19*100) - (Col. 23),Pendency Percentage (Col.22/ 6*100) - (Col. 24)
+1,Murder,540,1159,0,1699,0,2,0,0,8,3,40,11,62,217,811,1028,1092,0,0,607,94.1,35.7
+2,Culpable Homicide not amounting to Murder,67,81,0,148,0,0,0,0,3,1,2,0,6,44,45,89,95,0,0,53,93.7,35.8
+3,Attempt to Commit Murder,286,413,0,699,0,1,0,0,8,4,3,2,17,113,275,388,406,3,0,290,95.6,41.5
+4,Attempt to commit Culpable Homicide,40,45,1,86,0,0,0,0,0,0,0,0,0,8,30,38,38,0,0,48,100,55.8
+5,Simple Hurt,1472,6396,1,7869,0,0,0,10,78,39,33,1,161,735,5190,5925,6086,1,0,1782,97.4,22.6
+6,Grievous Hurt,387,1138,3,1528,0,0,0,0,13,19,9,1,42,190,920,1110,1152,1,0,375,96.4,24.5
+7,Assault on Women with Intent to Outrage her Modesty,86,204,0,290,0,0,0,2,14,6,4,0,26,34,121,155,181,0,0,109,85.6,37.6
+8,Kidnapping and Abduction,29,31,0,60,0,0,0,0,9,5,5,0,19,2,7,9,28,0,0,32,32.1,53.3
+9,Rape,33,57,1,91,0,0,0,0,1,1,1,1,4,11,37,48,52,0,0,39,92.3,42.9
+10,Theft,2714,2872,16,5602,3,13,0,1,18,54,2376,0,2449,276,638,914,3379,3,0,2220,27,39.6
+11,Extortion,71,88,0,159,0,0,0,0,3,4,5,0,12,15,57,72,84,0,0,75,85.7,47.2
+12,Robbery,1081,643,0,1724,0,1,0,0,5,0,265,0,270,114,259,373,644,1,0,1079,57.9,62.6
+13,Dacoity,35,28,0,63,0,0,0,0,1,0,2,0,3,6,17,23,26,0,0,37,88.5,58.7
+13.1,Dacoity,35,28,0,63,0,0,0,0,1,0,2,0,3,6,17,23,26,0,0,37,88.5,58.7
+13.2,Dacoity with Murder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+14,Criminal Trespass,382,915,0,1297,0,0,0,1,61,31,32,1,126,172,518,690,816,0,0,481,84.6,37.1
+15,"Forgery, Cheating & Fraud",4325,2490,1,6816,0,6,0,3,146,111,699,2,961,541,457,998,1965,3,3,4848,50.8,71.1
+15.1,Fraud,394,327,1,722,0,1,0,1,10,14,59,0,84,41,54,95,180,0,1,542,52.8,75.1
+15.2,Other Cheating,3735,2044,0,5779,0,5,0,2,126,97,622,2,849,486,381,867,1721,3,1,4055,50.4,70.2
+15.3,Other Forgery,196,119,0,315,0,0,0,0,10,0,18,0,28,14,22,36,64,0,1,251,56.3,79.7
+16,Criminal Intimidation,196,1664,0,1860,0,0,0,0,28,6,20,0,54,101,1501,1602,1656,2,0,202,96.7,10.9
+17,Other IPC Crimes,4833,6570,5,11408,1,1,0,0,365,162,928,33,1488,999,4055,5054,6544,0,0,4864,77.2,42.6
+Total Crimes against Senior Citizen,Total Crimes against Senior Citizen,16577,24794,28,41399,4,24,0,17,761,446,4424,52,5700,3578,14938,18516,24244,14,3,17141,76.4,41.4

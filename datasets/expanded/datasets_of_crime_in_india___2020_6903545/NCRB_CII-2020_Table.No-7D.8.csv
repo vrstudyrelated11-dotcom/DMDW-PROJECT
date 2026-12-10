@@ -1,0 +1,21 @@
+Si. No(Col. 1),City(Col. 2),Persons Arrested - Male -(Col. 3),Persons Arrested - Female -(Col. 4),Persons Arrested - Total -(Col. 5),Persons Chargesheeted - Male -(Col. 6),Persons Chargesheeted - Female -(Col. 7),Persons Chargesheeted - Total -(Col. 8),Persons Convicted - Male -(Col. 9),Persons Convicted - Female -(Col. 10),Persons Convicted - Total -(Col. 11),Persons Discharged - Male -(Col. 12),Persons Discharged - Female -(Col. 13),Persons Discharged - Total -(Col. 14),Persons Acquitted - Male -(Col. 15),Persons Acquitted - Female -(Col. 16),Persons Acquitted - Total -(Col. 17)
+1,Ahmedabad (Gujarat),7,0,7,7,0,7,0,0,0,0,0,0,0,0,0
+2,Bengaluru (Karnataka),22,1,23,20,1,21,0,0,0,0,0,0,7,0,7
+3,Chennai (Tamil Nadu),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+4,Coimbatore (Tamil nadu),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+5,Delhi City,4,0,4,6,0,6,0,0,0,0,0,0,0,0,0
+6,Ghaziabad (Uttar Pradesh),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,Hyderabad (Telangana),11,0,11,22,0,22,0,0,0,0,0,0,8,0,8
+8,Indore (Madhya Pradesh),13,1,14,17,1,18,0,0,0,0,0,0,1,0,1
+9,Jaipur (Rajasthan),65,4,69,66,4,70,8,0,8,10,0,10,0,0,0
+10,Kanpur (Uttar Pradesh),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+11,Kochi (Kerala),2,0,2,1,0,1,0,0,0,0,0,0,0,0,0
+12,Kolkata (West Bengal),0,0,0,1,1,2,0,0,0,0,0,0,0,0,0
+13,Kozhikode (Kerala),1,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+14,Lucknow (Uttar Pradesh),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+15,Mumbai (Maharashtra),7,1,8,4,0,4,0,0,0,0,0,0,0,0,0
+16,Nagpur (Maharashtra),13,0,13,7,0,7,0,0,0,0,0,0,0,0,0
+17,Patna (Bihar),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18,Pune (Maharashtra),2,0,2,2,0,2,0,0,0,0,0,0,0,0,0
+19,Surat (Gujarat),21,0,21,21,0,21,0,0,0,0,0,0,0,0,0
+Total Cities,Total Cities,168,7,175,175,7,182,8,0,8,10,0,10,16,0,16

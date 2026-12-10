@@ -1,0 +1,21 @@
+Si. No (Col. 1),City (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+Col.16+Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/Col.5)*100 - (Col. 22)
+1,Ahmedabad (Gujarat),1695,493,2188,0,0,0,0,1,1,0,0,0,0,0,5,5,6,2182,0,99.7
+2,Bengaluru (Karnataka),540,130,670,0,0,0,0,0,0,0,0,0,0,0,9,9,9,661,0,98.7
+3,Chennai (Tamil Nadu),279,18,297,0,0,0,0,0,0,0,0,1,1,0,0,1,1,296,100,99.7
+4,Coimbatore (Tamil nadu),156,42,198,0,0,0,0,0,0,0,5,0,5,0,11,16,16,182,31.3,91.9
+5,Delhi City,1301,237,1538,0,0,15,1,0,16,0,0,0,0,1,4,5,21,1517,0,98.6
+6,Ghaziabad (Uttar Pradesh),13,0,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,13,NA,100
+7,Hyderabad (Telangana),74,134,208,0,0,53,0,3,56,0,9,3,12,0,62,74,130,78,16.2,37.5
+8,Indore (Madhya Pradesh),299,92,391,0,0,10,0,0,10,0,6,0,6,0,6,12,22,369,50,94.4
+9,Jaipur (Rajasthan),91,54,145,0,0,0,0,0,0,0,5,0,5,0,1,6,6,139,83.3,95.9
+10,Kanpur (Uttar Pradesh),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+11,Kochi (Kerala),69,25,94,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,NA,100
+12,Kolkata (West Bengal),37,74,111,0,0,0,0,0,0,0,0,0,0,0,0,0,0,111,NA,100
+13,Kozhikode (Kerala),55,24,79,0,0,0,0,0,0,0,1,0,1,0,1,2,2,77,50,97.5
+14,Lucknow (Uttar Pradesh),77,27,104,0,0,0,0,0,0,0,0,0,0,0,0,0,0,104,NA,100
+15,Mumbai (Maharashtra),1787,175,1962,0,0,0,0,0,0,0,6,1,7,0,5,12,12,1950,58.3,99.4
+16,Nagpur (Maharashtra),447,104,551,0,0,0,0,0,0,0,0,0,0,0,3,3,3,548,0,99.5
+17,Patna (Bihar),8,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,NA,100
+18,Pune (Maharashtra),633,48,681,0,0,0,0,0,0,0,0,0,0,0,0,0,0,681,NA,100
+19,Surat (Gujarat),291,44,335,0,0,0,0,0,0,0,0,0,0,0,0,0,0,335,NA,100
+Total Cities,Total Cities,7852,1721,9573,0,0,78,1,4,83,0,32,5,37,1,107,145,228,9345,25.5,97.6

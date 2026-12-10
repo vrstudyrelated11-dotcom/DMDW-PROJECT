@@ -1,0 +1,50 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Investigation from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases Reopened for Investigation - (Col. 5),Total Cases for Investigation (Col.3+Col.4+Col.5) - (Col. 6),Cases Not Investigated Under 157_1_b CRPC - (Col. 7),Cases Transferred to Other State or Agency - (Col. 8),Cases Withdrawn by the Govt during Investigation - (Col. 9),Final Report - Cases Ended as FR Non Cognizable - (Col. 10),Final Report - Cases Ended as Final Report False - (Col. 11),Final Report - Cases Ended as Mistake of Fact or of law or Civil Dispute - (Col. 12),Final Report - Cases True but Insufficient Evidence or Untraced or No Clue - (Col. 13),Final Report - Cases Abated during Investigation - (Col. 14),Final Report - Total (Col.10+Col.11+Col.12+Col13+Col.14) - (Col. 15),Charge Sheets Submitted - Cases ChargeSheeted Out of cases frm prv. Year - (Col. 16),Charge Sheets Submitted - Cases Chargesheeted Out of Cases during the year - (Col. 17),Charge Sheets Submitted - Cases Chargesheeted (Col.16+Col.17) - (Col. 18),Total Cases Disposed Off by Police (Col.7+8+15+18) - (Col. 19),Cases Quashed at Investigation Stage - (Col. 20),Cases Stayed at Investigation Stage - (Col. 21),Cases Pending Invsgn.at end of the year (Cols.6-9-19-20) - (Col. 22),Chargesheeting Rate (Col.18/19*100) - (Col. 23),Pendency Percentage (Col.22/6*100) - (Col. 24)
+1A,SC/ST (Prevention of Atrocities) Act,15494,45995,28,61517,0,40,4,127,5343,1210,1393,47,8120,7036,29142,36178,44338,62,86,17113,81.6,27.8
+1A.1,Murder,351,855,2,1208,0,0,0,0,35,6,25,3,69,161,587,748,817,0,0,391,91.6,32.4
+1A.2,Attempt to Commit Murder,331,1119,0,1450,0,0,0,0,44,14,18,0,76,129,691,820,896,0,1,554,91.5,38.2
+1A.3,Simple Hurt,5674,16543,4,22221,0,0,0,68,1573,372,268,1,2282,2579,10566,13145,15427,10,5,6784,85.2,30.5
+1A.4,Grievous Hurt,561,1587,4,2152,0,0,0,0,74,41,64,0,179,261,960,1221,1400,3,1,749,87.2,34.8
+1A.4.1,Grievous Hurt,553,1529,4,2086,0,0,0,0,72,40,61,0,173,258,935,1193,1366,3,1,717,87.3,34.4
+1A.4.2,Acid Attack,1,3,0,4,0,0,0,0,1,0,0,0,1,0,2,2,3,0,0,1,66.7,25
+1A.4.3,Attempt to Acid Attack,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,100,0
+1A.4.4,Other Grievous Hurt,7,54,0,61,0,0,0,0,1,1,3,0,5,3,22,25,30,0,0,31,83.3,50.8
+1A.5,Assault on Women with Intent to Outrage her Modesty,1005,3373,3,4381,0,0,1,3,437,63,74,9,586,423,2251,2674,3260,2,5,1118,82,25.5
+1A.5A,Assault on Women,928,3037,2,3967,0,0,1,3,413,57,68,2,543,389,1997,2386,2929,2,5,1035,81.5,26.1
+1A.5A.1,Assault on Women with Intent to Outrage her Modesty,575,1870,0,2445,0,0,1,2,259,35,41,0,337,225,1250,1475,1812,2,4,630,81.4,25.8
+1A.5A.2,Sexual Harassment,183,613,1,797,0,0,0,1,86,13,13,2,115,91,405,496,611,0,1,186,81.2,23.3
+1A.5A.3,Assault or use of Criminal Force on women with intent to Disrobe,96,267,0,363,0,0,0,0,43,5,13,0,61,32,140,172,233,0,0,130,73.8,35.8
+1A.5A.4,Voyeurism,10,66,0,76,0,0,0,0,3,0,0,0,3,4,51,55,58,0,0,18,94.8,23.7
+1A.5A.5,Stalking,64,221,1,286,0,0,0,0,22,4,1,0,27,37,151,188,215,0,0,71,87.4,24.8
+1A.5B,Assault of Children,77,336,1,414,0,0,0,0,24,6,6,7,43,34,254,288,331,0,0,83,87,20
+1A.6,Insult to the Modesty of Women,162,144,0,306,0,0,0,0,45,6,0,1,52,70,52,122,174,0,1,132,70.1,43.1
+1A.7,Kidnapping and Abduction,280,847,0,1127,0,1,0,3,84,59,102,0,248,94,469,563,812,2,1,313,69.3,27.8
+1A.7.1,Kidnapping and Abduction,124,299,0,423,0,0,0,2,23,21,26,0,72,37,180,217,289,0,0,134,75.1,31.7
+1A.7.1.1,Missing Children Deemed as Kidnapped,28,68,0,96,0,0,0,0,4,7,7,0,18,6,44,50,68,0,0,28,73.5,29.2
+1A.7.1.2,Other Kidnapping & Abduction,96,231,0,327,0,0,0,2,19,14,19,0,54,31,136,167,221,0,0,106,75.6,32.4
+1A.7.2,Kidnapping and Abduction for the Purpose of Begging,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+1A.7.3,Kidnapping and Abduction in order to Murder,1,11,0,12,0,0,0,0,1,0,1,0,2,1,7,8,10,0,0,2,80,16.7
+1A.7.4,Kidnapping for Ransom,2,1,0,3,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,2,100,66.7
+1A.7.5,Kidnapping and Abduction of Women to compel her for marriage,90,394,0,484,0,1,0,1,36,24,72,0,133,41,205,246,380,1,0,103,64.7,21.3
+1A.7.6,Procuration of Minor Girls,9,24,0,33,0,0,0,0,3,1,0,0,4,2,13,15,19,0,0,14,78.9,42.4
+1A.7.7,Other Kidnapping & Abduction,53,118,0,171,0,0,0,0,21,13,3,0,37,12,64,76,113,1,1,57,67.3,33.3
+1A.8,Rape,1111,3372,4,4487,0,7,1,3,289,31,44,3,370,610,2349,2959,3336,4,2,1146,88.7,25.5
+1A.8.1,Rape of Women,804,2317,3,3124,0,6,1,3,266,29,39,1,338,426,1526,1952,2296,3,2,824,85,26.4
+1A.8.2,Rape of Children,307,1055,1,1363,0,1,0,0,23,2,5,2,32,184,823,1007,1040,1,0,322,96.8,23.6
+1A.9,Attempt to Commit Rape,33,90,0,123,0,0,0,0,45,0,2,1,48,18,39,57,105,0,0,18,54.3,14.6
+1A.10,Riots,566,1445,0,2011,0,0,0,9,85,50,29,0,173,306,958,1264,1437,8,5,566,88,28.1
+1A.11,Robbery,37,56,0,93,0,0,0,0,10,2,2,0,14,12,25,37,51,3,1,39,72.5,41.9
+1A.12,Dacoity,14,13,0,27,0,0,0,1,1,1,1,0,4,4,10,14,18,0,0,9,77.8,33.3
+1A.12.1,Dacoity with Murder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+1A.12.2,Dacoity,14,13,0,27,0,0,0,1,1,1,1,0,4,4,10,14,18,0,0,9,77.8,33.3
+1A.13,Arson,87,95,0,182,0,0,0,0,10,3,4,0,17,28,65,93,110,0,0,72,84.5,39.6
+1A.14,Criminal Intimidation,890,3788,1,4679,0,0,0,1,297,61,135,1,495,480,2641,3121,3616,15,24,1048,86.3,22.4
+1A.15,Other IPC crimes,4392,12668,10,17070,0,32,2,39,2314,501,625,28,3507,1861,7479,9340,12879,15,40,4174,72.5,24.5
+1B,SC / ST (Prevention of Atrocities) Act only,2600,4273,22,6895,0,6,0,69,483,158,538,4,1252,744,2205,2949,4207,5,29,2683,70.1,38.9
+1B.1,Intentionally Insult or Intimidate with Intent to Humiliate,1393,1819,17,3229,0,4,0,68,227,47,210,0,552,474,920,1394,1950,4,8,1275,71.5,39.5
+1B.2,Occupy/Disposes Land Belongs to SCs/STs,63,87,0,150,0,0,0,0,19,10,3,0,32,14,16,30,62,0,7,88,48.4,58.7
+1B.3,Prevent or deny or obstruct usage of public place/passage,7,34,0,41,0,0,0,0,1,1,3,0,5,2,25,27,32,0,0,9,84.4,22
+1B.4,Force to leave place of Residence/Social Boycott,2,19,0,21,0,0,0,0,2,0,0,0,2,0,5,5,7,0,0,14,71.4,66.7
+1B.5,Other Offences,1135,2314,5,3454,0,2,0,1,234,100,322,4,661,254,1239,1493,2156,1,14,1297,69.2,37.6
+1,Total of SC/ST (Prevention of Atrocities) Act,18094,50268,50,68412,0,46,4,196,5826,1368,1931,51,9372,7780,31347,39127,48545,67,115,19796,80.6,28.9
+2,Protection of Civil Rights Act,21,23,0,44,0,0,0,0,3,1,0,0,4,3,8,11,15,0,0,29,73.3,65.9
+Crime/Atrocities against SCs,Crime/Atrocities against SCs,18115,50291,50,68456,0,46,4,196,5829,1369,1931,51,9376,7783,31355,39138,48560,67,115,19825,80.6,29

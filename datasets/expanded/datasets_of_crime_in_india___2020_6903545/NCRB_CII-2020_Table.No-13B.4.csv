@@ -1,0 +1,29 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+ Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trail (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+ Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+ Col.16+ Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+ Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/ Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/ Col.5)*100 - (Col. 22)
+1,Murder,52,12,64,0,0,0,0,0,0,0,2,0,2,0,2,4,4,60,50,93.8
+2,Attempt to Commit Murder,24,10,34,0,0,0,0,0,0,0,1,0,1,0,3,4,4,30,25,88.2
+3,Culpable Homicide not Amounting to Murder,4,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,NA,100
+4,Hurt,48,15,63,0,0,0,0,0,0,0,9,3,12,0,2,14,14,49,85.7,77.8
+5,Grievous Hurt,9,2,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,NA,100
+6,Kidnapping and Abduction,6,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,NA,100
+7,Human Trafficking,9,3,12,0,0,0,0,0,0,0,0,0,0,0,2,2,2,10,0,83.3
+8,Rape,56,12,68,0,0,0,0,0,0,0,3,0,3,0,3,6,6,62,50,91.2
+9,Unnatural Offences,3,1,4,0,0,0,0,0,0,0,1,0,1,0,0,1,1,3,100,75
+10,Theft,61,41,102,0,0,0,0,0,0,0,14,2,16,0,3,19,19,83,84.2,81.4
+11,Extortion,6,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,NA,100
+12,Robbery,16,2,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,NA,100
+13,Dacoity,8,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8,NA,100
+14,Cheating,385,71,456,1,0,2,0,0,3,0,1,1,2,0,1,3,6,450,66.7,98.7
+15,Forgery,223,35,258,0,0,0,0,0,0,0,6,0,6,0,2,8,8,250,75,96.9
+16,Counterfeiting,20,3,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,NA,100
+17,Other IPC Crimes,354,147,501,0,0,3,0,0,3,0,34,29,63,0,11,74,77,424,85.1,84.6
+18,Foreigner Act & Registration of Foreigners Act,4293,1349,5642,4,0,0,0,8,12,0,47,124,171,0,31,202,214,5428,84.7,96.2
+19,Narcotic Drugs & Psychotropic Substances Act,818,224,1042,1,0,1,0,0,2,0,8,1,9,0,8,17,19,1023,52.9,98.2
+20,Passport Act,605,128,733,0,0,0,0,1,1,0,18,23,41,1,14,56,57,676,73.2,92.2
+21,Arms Act,46,9,55,0,0,0,0,1,1,0,1,0,1,1,0,2,3,52,50,94.5
+22,POCSO Act,10,2,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12,NA,100
+23,Information Technology Act,71,64,135,0,0,0,0,0,0,0,0,0,0,0,0,0,0,135,NA,100
+24,Explosives and Explosive Substances Act,5,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,NA,100
+25,Copy Right Act,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+26,The Unlawful Activities (P) Act,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,NA,100
+27,Other SLL Crimes,227,102,329,0,0,16,0,0,16,0,7,22,29,0,2,31,47,282,93.5,85.7
+Total Crimes Committed by Foreigners,Total Crimes Committed by Foreigners,7363,2234,9597,6,0,22,0,10,38,0,152,205,357,2,84,443,481,9116,80.6,95

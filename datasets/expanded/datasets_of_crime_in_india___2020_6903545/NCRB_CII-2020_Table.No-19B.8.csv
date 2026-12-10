@@ -1,0 +1,21 @@
+Si. No. (Col. 1),City (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1,Ahmedabad (Gujarat),25274,4175,29449,25274,4175,29449,3724,616,4340,1,0,1,1999,176,2175
+2,Bengaluru (Karnataka),11186,845,12031,13170,864,14034,2379,4,2383,0,0,0,756,129,885
+3,Chennai (Tamil Nadu),82988,3952,86940,11415,211,11626,6997,96,7093,0,0,0,142,10,152
+4,Coimbatore (Tamil Nadu),14546,75,14621,14545,72,14617,7283,17,7300,0,0,0,67,5,72
+5,Delhi City,22976,931,23907,17930,583,18513,1951,19,1970,142,1,143,568,40,608
+6,Ghaziabad (Uttar Pradesh),3032,30,3062,5353,30,5383,103,0,103,0,0,0,27,0,27
+7,Hyderabad (Telangana),1260,48,1308,4088,176,4264,2225,0,2225,0,0,0,859,6,865
+8,Indore (Madhya Pradesh),8024,344,8368,8379,347,8726,2335,11,2346,0,0,0,72,2,74
+9,Jaipur (Rajasthan),8387,335,8722,8403,350,8753,6255,135,6390,244,6,250,117,0,117
+10,Kanpur (Uttar Pradesh),12231,0,12231,12108,0,12108,3668,1,3669,0,0,0,642,4,646
+11,Kochi (Kerala),12404,48,12452,15819,155,15974,13308,4,13312,0,0,0,106,0,106
+12,Kolkata (West Bengal),2588,454,3042,1742,54,1796,62,8,70,0,0,0,5,0,5
+13,Kozhikode (Kerala),1299,4,1303,12136,26,12162,2186,1,2187,1,0,1,76,0,76
+14,Lucknow (Uttar Pradesh),6135,0,6135,6168,0,6168,316,0,316,35,0,35,0,0,0
+15,Mumbai (Maharashtra),14968,366,15334,9487,184,9671,2630,15,2645,74,0,74,369,7,376
+16,Nagpur (Maharashtra),7416,425,7841,7543,517,8060,260,0,260,0,0,0,847,10,857
+17,Patna (Bihar),2399,87,2486,7451,0,7451,3,0,3,0,0,0,7,0,7
+18,Pune (Maharashtra),3900,511,4411,2968,454,3422,79,4,83,4,0,4,168,7,175
+19,Surat (Gujarat),23392,6882,30274,23372,6882,30254,2527,0,2527,0,0,0,1,0,1
+Total Cities,Total Cities,264405,19512,283917,207351,15080,222431,58291,931,59222,501,7,508,6828,396,7224

@@ -1,0 +1,50 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Investigation from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases Reopened for Investigation - (Col. 5),Total Cases for Investigation (Col.3+Col.4+Col.5) - (Col. 6),Cases Not Investigated Under 157_1_b CRPC - (Col. 7),Cases Transferred to Other State or Agency - (Col. 8),Cases Withdrawn by the Govt during Investigation - (Col. 9),Final Report - (Col. 10),Final Report - (Col. 11),Final Report - (Col. 12),Final Report - (Col. 13),Final Report - (Col. 14),Final Report - (Col. 15),Charge Sheets Submitted - (Col. 16),Charge Sheets Submitted - (Col. 17),Charge Sheets Submitted - (Col. 18),Total Cases Disposed Off by Police (Col.7+8+15+18) - (Col. 19),Cases Quashed at Investigation Stage - (Col. 20),Cases Stayed at Investigation Stage - (Col. 21),Cases Pending Invsgn.at end of the year (Cols. 6-9-19-20) - (Col. 22),Chargesheeting Rate (Col.18/19*100) - (Col. 23),Pendency Percentage (Col.22/6*100) - (Col. 24)
+1A,SC/ST (Prevention of Atrocities) Act,2370,7891,2,10263,0,13,0,5,923,229,63,11,1231,959,5344,6303,7547,6,14,2710,83.5,26.4
+1A.1,Murder,73,172,1,246,0,0,0,0,5,1,0,1,7,34,132,166,173,0,0,73,96,29.7
+1A.2,Attempt to Commit Murder,60,144,0,204,0,0,0,0,6,1,0,0,7,26,108,134,141,0,0,63,95,30.9
+1A.3,Simple Hurt,392,2247,0,2639,0,0,0,0,227,32,7,0,266,180,1653,1833,2099,0,2,540,87.3,20.5
+1A.4,Grievous Hurt,89,125,0,214,0,0,0,0,4,2,0,0,6,18,94,112,118,0,0,96,94.9,44.9
+1A.4.1,Grievous Hurt,79,117,0,196,0,0,0,0,4,2,0,0,6,18,88,106,112,0,0,84,94.6,42.9
+1A.4.2,Acid Attack,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+1A.4.3,Attempt to Acid Attack,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+1A.4.4,Other Grievous Hurt,10,7,0,17,0,0,0,0,0,0,0,0,0,0,6,6,6,0,0,11,100,64.7
+1A.5,Assault on Women with Intent to Outrage her Modesty,299,885,0,1184,0,0,0,3,75,12,3,7,100,136,659,795,895,0,1,289,88.8,24.4
+1A.5A,Assault on Women,264,813,0,1077,0,0,0,2,73,12,3,0,90,120,599,719,809,0,1,268,88.9,24.9
+1A.5.1,Assault on Women with Intent to Outrage her Modesty,164,502,0,666,0,0,0,2,52,10,3,0,67,72,362,434,501,0,0,165,86.6,24.8
+1A.5.2,Sexual Harassment,61,195,0,256,0,0,0,0,12,1,0,0,13,35,155,190,203,0,1,53,93.6,20.7
+1A.5.3,Assault or use of Criminal Force on women with intent to Disrobe,18,40,0,58,0,0,0,0,5,0,0,0,5,8,28,36,41,0,0,17,87.8,29.3
+1A.5.4,Voyeurism,3,8,0,11,0,0,0,0,0,0,0,0,0,1,5,6,6,0,0,5,100,45.5
+1A.5.5,Stalking,18,68,0,86,0,0,0,0,4,1,0,0,5,4,49,53,58,0,0,28,91.4,32.6
+1A.5B,Assault of Children,35,72,0,107,0,0,0,1,2,0,0,7,10,16,60,76,86,0,0,21,88.4,19.6
+1A.6,Insult to the Modesty of Women,27,24,0,51,0,0,0,0,2,0,0,0,2,8,12,20,22,0,0,29,90.9,56.9
+1A.7,Kidnapping and Abduction,64,148,1,213,0,0,0,0,19,8,8,0,35,16,98,114,149,0,0,64,76.5,30
+1A.7.1,Kidnapping and Abduction,18,77,0,95,0,0,0,0,5,3,2,0,10,8,57,65,75,0,0,20,86.7,21.1
+1A.7.1.1,Missing Children Deemed as Kidnapped,6,19,0,25,0,0,0,0,1,2,1,0,4,2,14,16,20,0,0,5,80,20
+1A.7.1.2,Other Kidnapping & Abduction,12,58,0,70,0,0,0,0,4,1,1,0,6,6,43,49,55,0,0,15,89.1,21.4
+1A.7.2,Kidnapping and Abduction for the Purpose of Begging,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,100,0
+1A.7.3,Kidnapping and Abduction in order to Murder,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+1A.7.4,Kidnapping for Ransom,1,3,0,4,0,0,0,0,1,1,0,0,2,0,0,0,2,0,0,2,0,50
+1A.7.5,Kidnapping and Abduction of Women to compel her for marriage,27,34,1,62,0,0,0,0,4,2,6,0,12,1,19,20,32,0,0,30,62.5,48.4
+1A.7.6,Procuration of Minor Girls,3,4,0,7,0,0,0,0,2,0,0,0,2,1,3,4,6,0,0,1,66.7,14.3
+1A.7.7,Other Kidnapping & Abduction,13,30,0,43,0,0,0,0,7,2,0,0,9,5,19,24,33,0,0,10,72.7,23.3
+1A.8,Rape,285,1137,0,1422,0,1,0,0,51,6,3,0,60,137,904,1041,1102,3,0,317,94.5,22.3
+1A.8.1,Rape of Women,207,681,0,888,0,1,0,0,45,5,2,0,52,88,509,597,650,2,0,236,91.8,26.6
+1A.8.2,Rape of Children,78,456,0,534,0,0,0,0,6,1,1,0,8,49,395,444,452,1,0,81,98.2,15.2
+1A.9,Attempt to Commit Rape,14,25,0,39,0,0,0,0,6,1,0,1,8,5,13,18,26,0,0,13,69.2,33.3
+1A.10,Riots,97,197,0,294,0,0,0,1,12,5,4,0,22,46,146,192,214,0,3,80,89.7,27.2
+1A.11,Robbery,6,16,0,22,0,0,0,0,2,0,2,0,4,1,8,9,13,0,0,9,69.2,40.9
+1A.12,Dacoity,5,2,0,7,0,0,0,0,0,0,0,0,0,2,1,3,3,0,0,4,100,57.1
+1A.12.1,Dacoity with Murder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+1A.12.2,Dacoity,5,2,0,7,0,0,0,0,0,0,0,0,0,2,1,3,3,0,0,4,100,57.1
+1A.13,Arson,14,12,0,26,0,0,0,0,0,0,4,0,4,2,9,11,15,0,0,11,73.3,42.3
+1A.14,Criminal Intimidation,157,409,0,566,0,0,0,0,37,9,2,0,48,62,278,340,388,3,6,175,87.6,30.9
+1A.15,Other IPC crimes,788,2348,0,3136,0,12,0,1,477,152,30,2,662,286,1229,1515,2189,0,2,947,69.2,30.2
+1B,SC / ST (Prevention of Atrocities) Act only,546,379,5,930,0,1,0,13,66,12,17,0,108,82,98,180,289,3,2,638,62.3,68.6
+1B.1,Intentionally Insult or Intimidate with Intent to Humiliate,157,118,3,278,0,0,0,12,30,5,10,0,57,22,32,54,111,1,2,166,48.6,59.7
+1B.2,Occupy/Disposes Land Belongs to SCs/STs,18,33,0,51,0,0,0,0,1,0,0,0,1,5,0,5,6,0,0,45,83.3,88.2
+1B.3,Prevent or deny or obstruct usage of public place/passage,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,100,0
+1B.4,Force to leave place of Residence/Social Boycott,30,28,0,58,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,NA,100
+1B.5,Other Offences,341,199,2,542,0,1,0,1,35,7,7,0,50,55,65,120,171,2,0,369,70.2,68.1
+1,Total of SC/ST (Prevention of Atrocities) Act,2916,8270,7,11193,0,14,0,18,989,241,80,11,1339,1041,5442,6483,7836,9,16,3348,82.7,29.9
+2,Protection of Civil Rights Act,5,2,0,7,0,0,0,0,0,0,3,0,3,0,1,1,4,0,0,3,25,42.9
+Crime/Atrocities against STs,Crime/Atrocities against STs,2921,8272,7,11200,0,14,0,18,989,241,83,11,1342,1041,5443,6484,7840,9,16,3351,82.7,29.9

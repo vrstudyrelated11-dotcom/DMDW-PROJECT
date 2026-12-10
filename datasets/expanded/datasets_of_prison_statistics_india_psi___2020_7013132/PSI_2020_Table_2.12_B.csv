@@ -1,0 +1,40 @@
+Sl. No.,State/UT,Domicile - Belongs to State,Domicile - Belongs to other State,Domicile - Belongs to other Country,Domicile - Total
+1,Andhra Pradesh,13,0,0,13
+2,Arunachal Pradesh,0,0,0,0
+3,Assam,0,0,0,0
+4,Bihar,4,0,0,4
+5,Chhattisgarh,1,0,0,1
+6,Goa,0,0,0,0
+7,Gujarat,1116,53,0,1169
+8,Haryana,0,12,8,20
+9,Himachal Pradesh,0,0,0,0
+10,Jharkhand,3,0,0,3
+11,Karnataka,42,0,0,42
+12,Kerala,41,0,5,46
+13,Madhya Pradesh,79,0,0,79
+14,Maharashtra,104,0,0,104
+15,Manipur,13,0,1,14
+16,Meghalaya,0,0,0,0
+17,Mizoram,0,0,0,0
+18,Nagaland,35,0,0,35
+19,Odisha,13,0,0,13
+20,Punjab,0,0,0,0
+21,Rajasthan,0,0,0,0
+22,Sikkim,0,0,0,0
+23,Tamil Nadu,1430,0,0,1430
+24,Telangana,251,6,1,258
+25,Tripura,0,0,0,0
+26,Uttar Pradesh,72,29,0,101
+27,Uttarakhand,0,0,0,0
+28,West Bengal,0,0,0,0
+Total (States),Total (States),3217,100,15,3332
+29,A & N Islands,0,0,0,0
+30,Chandigarh,0,0,0,0
+31,Dadra and Nagar Haveli and Daman and Diu,4,0,0,4
+32,Delhi,3,4,9,16
+33,Jammu & Kashmir,211,0,17,228
+34,Ladakh,0,0,0,0
+35,Lakshadweep,0,0,0,0
+36,Puducherry,10,0,0,10
+Total (UTs),Total (UTs),228,4,26,258
+Total (All-India),Total (All-India),3445,104,41,3590

@@ -1,0 +1,40 @@
+Sl. No. (Col. 1),State/UT (Col. 2),Natural Deaths - (Col. 3),Un-Natural Deaths - (Col. 4),Cause Not Known - (Col. 5),Total Deaths (Col.3 + Col.4 + Col. 5) - (Col. 6)
+1,Andhra Pradesh,39,7,0,46
+2,Arunachal Pradesh,2,0,0,2
+3,Assam,42,0,0,42
+4,Bihar,133,7,0,140
+5,Chhattisgarh,63,2,0,65
+6,Goa,1,0,0,1
+7,Gujarat,50,13,0,63
+8,Haryana,39,11,0,50
+9,Himachal Pradesh,14,0,0,14
+10,Jharkhand,37,3,0,40
+11,Karnataka,71,3,0,74
+12,Kerala,20,10,0,30
+13,Madhya Pradesh,126,11,0,137
+14,Maharashtra,94,8,0,102
+15,Manipur,1,1,0,2
+16,Meghalaya,3,1,0,4
+17,Mizoram,3,0,0,3
+18,Nagaland,3,0,0,3
+19,Odisha,67,8,0,75
+20,Punjab,118,5,0,123
+21,Rajasthan,17,4,56,77
+22,Sikkim,1,1,0,2
+23,Tamil Nadu,73,8,0,81
+24,Telangana,16,3,0,19
+25,Tripura,3,2,0,5
+26,Uttar Pradesh,401,33,0,434
+27,Uttarakhand,36,5,0,41
+28,West Bengal,126,22,0,148
+Total (States),Total (States),1599,168,56,1823
+29,A & N Islands,1,0,0,1
+30,Chandigarh,2,1,0,3
+31,Dadra and Nagar Haveli and Daman and Diu,0,0,0,0
+32,Delhi,28,20,0,48
+33,Jammu & Kashmir,12,0,0,12
+34,Ladakh,0,0,0,0
+35,Lakshadweep,0,0,0,0
+36,Puducherry,0,0,0,0
+Total (UTs),Total (UTs),43,21,0,64
+Total (All-India),Total (All-India),1642,189,56,1887

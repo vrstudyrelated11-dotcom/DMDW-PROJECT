@@ -1,0 +1,63 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Total Cases Pending Investigation at the End of Year - (Col. 3),Case Investigation Pending - Upto 6 months - (Col. 4),Case Investigation Pending - 6 months to 1 Yr - (Col. 5),Case Investigation Pending - 1 to 3 Yrs - (Col. 6),Case Investigation Pending - More than 3 Yrs - (Col. 7)
+1,Murder,22118,7140,6268,6178,2532
+2,Culpable Homicide not amounting to Murder,1811,720,540,442,109
+3,Causing Death by Negligence,58006,26133,18851,11668,1354
+4,Dowry Deaths,3651,1292,1107,1076,176
+5,Abetment of Suicide,6044,2370,1961,1495,218
+6,Attempt to Commit Murder,35822,12891,11268,8968,2695
+7,Attempt to commit Culpable Homicide,3975,1507,1210,963,295
+8,Attempt to Commit Suicide,1364,527,466,343,28
+9,"Miscarriage, Infanticide, Foeticide and Abandonment",895,363,338,178,16
+10,Hurt,233139,99598,67892,49945,15704
+11,Wrongful Restraint/Confinement,6281,2865,1653,1303,460
+12,Assault on Women with Intent to Outrage her Modesty,34587,16440,10656,6380,1111
+13,Kidnapping and Abduction,70309,22773,20803,20806,5927
+14,Human Trafficking,1037,311,299,378,49
+15,Exploitation of Trafficked Person,204,58,69,65,12
+16,Selling of Minors for Prostitution,75,20,12,27,16
+17,Buying of Minors for Prostitution,19,1,4,10,4
+18,Rape,14348,5523,4265,3613,947
+19,Attempt to Commit Rape,1794,769,614,309,102
+20,Unnatural Offences,420,192,125,89,14
+Offences Affecting the Human Body (Total),Offences Affecting the Human Body (Total),495899,201493,148401,114236,31769
+21,Offences against State,739,90,72,247,330
+Offences against the State (Total),Offences against the State (Total),739,90,72,247,330
+22,Unlawful Assembly,8192,2877,2514,2321,480
+23,Riots,33486,12527,10310,8602,2047
+24,Offences promoting enmity between different groups,2022,560,812,495,155
+25,Affray,1723,999,508,185,31
+Offences against Public Tranquility (Total),Offences against Public Tranquility (Total),45423,16963,14144,11603,2713
+26,Theft,216653,90842,69039,49445,7327
+27,Burglary,55488,21823,18434,13212,2019
+28,Extortion & Blackmailing,7965,2636,2542,2271,516
+29,Robbery,21323,7910,6659,5709,1045
+30,Attempt to Commit Dacoity/Robbery,310,102,141,62,5
+31,Dacoity,3053,1054,928,910,161
+32,Making Preparation and Assembly for committing Dacoity,1621,634,509,397,81
+33,Criminal Misappropriation,131,58,43,28,2
+34,Criminal Breach of Trust,24519,7007,7154,7562,2796
+35,Dishonestly Receiving/Dealing-in Stolen Property,2316,874,735,649,58
+Offences against Property (Total),Offences against Property (Total),333379,132940,106184,80245,14010
+36,Counterfeiting,2320,265,297,983,775
+37,"Forgery, Cheating & Fraud",173979,51615,49114,55341,17909
+Offences Relating to Documents & Property Marks (Total),Offences Relating to Documents & Property Marks (Total),176299,51880,49411,56324,18684
+38,Offences relating to Elections,819,298,260,240,21
+39,Disobedience to order duly promulgated by Public Servant,136202,82467,47923,5530,282
+40,Harbouring an Offender,67,36,17,12,2
+41,Offences relating to Adulteration or Sale of Food/Drugs,2381,1296,832,240,13
+42,Rash Driving on Public way,107878,51416,35244,18273,2945
+43,Obstruction on Public way,4784,3381,879,427,97
+44,Sale of obscene Books/Objects,151,42,55,46,8
+45,Obscene Acts and Songs at Public Places,4906,2563,1056,1180,107
+46,Offences relating to Religion,1649,573,586,432,58
+47,Cheating by Impersonation,885,104,124,637,20
+48,Offences related to Mischief,1632,743,525,278,86
+49,Arson,6869,2168,1979,1918,804
+50,Criminal Trespass,17308,8050,5119,3617,522
+51,Cruelty by Husband or his Relatives,54442,21421,15449,14919,2653
+52,Circulate False/Fake News/Rumours,1004,335,433,187,49
+53,Criminal Intimidation,23541,11069,6391,4469,1612
+54,Insult to the Modesty of Women,5185,2173,1719,1110,183
+Miscellaneous IPC Crimes(Total),Miscellaneous IPC Crimes(Total),369703,188135,118591,53515,9462
+55,Other IPC crimes,713533,373906,289804,39192,10631
+Total Cognizable IPC crimes,Total Cognizable IPC crimes,2134975,965407,726607,355362,87599

@@ -1,0 +1,24 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial from the Previous Year - (Col. 3),Cases Sent for Trial during the year - (Col. 4),Total Cases for Trial (Col.3+Col.4) - (Col. 5),Cases Abated by Court - (Col. 6),Cases Withdrawn from Prosecution - (Col. 7),Cases Compounded or Compromised - (Col. 8),Cases Disposed off by Plea Bargaining - (Col. 9),Cases Quashed - (Col. 10),Cases Disposed off without Trial (Col.6+Col.7+Col.8+Col.9+Col.10) - (Col. 11),Cases Stayed or Sent to Record Room - (Col. 12),Cases Convicted Out of Cases from Previous Year - (Col. 13),Cases Convicted Out of Cases during the Year - (Col. 14),Cases Convicted (Col.13+Col.14) - (Col. 15),Cases Discharged - (Col. 16),Cases Acquitted - (Col. 17),Cases which Trials were Completed (Col.15+Col.16+Col.17) - (Col. 18),Cases Disposed off by Courts (Col.11+Col.18) - (Col. 19),Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20),Conviction Rate (Col.15/Col.18)*100 - (Col. 21),Pendency Percentage (Col.20/Col.5)*100 - (Col. 22)
+1,Murder,323,60,383,0,0,0,0,0,0,0,0,0,0,0,5,5,5,378,0,98.7
+2,Culpable Homicide not amounting to Murder,31,15,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,NA,100
+3,Attempt to Commit Murder,76,19,95,0,0,0,0,0,0,0,0,0,0,0,3,3,3,92,0,96.8
+4,Attempt to commit Culpable Homicide,29,3,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,NA,100
+5,Simple Hurt,780,246,1026,0,0,34,0,0,34,0,7,0,7,0,19,26,60,966,26.9,94.2
+6,Grievous Hurt,245,66,311,0,0,0,0,0,0,0,0,0,0,0,0,0,0,311,NA,100
+7,Assault on Women with Intent to Outrage her Modesty,60,22,82,0,0,0,0,0,0,0,0,0,0,0,0,0,0,82,NA,100
+8,Kidnapping and Abduction,9,0,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,NA,100
+9,Rape,19,3,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,NA,100
+10,Theft,755,193,948,0,0,0,0,0,0,0,4,0,4,0,13,17,17,931,23.5,98.2
+11,Extortion,66,10,76,0,0,0,0,0,0,0,0,0,0,0,0,0,0,76,NA,100
+12,Robbery,1051,116,1167,0,0,0,0,0,0,0,2,1,3,0,7,10,10,1157,30,99.1
+13,Dacoity,37,2,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,NA,100
+13.1,Dacoity,35,2,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,NA,100
+13.2,Dacoity with Murder,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,NA,100
+14,Criminal Trespass,86,65,151,0,0,10,0,0,10,0,9,3,12,0,16,28,38,113,42.9,74.8
+15,"Forgery, Cheating & Fraud",897,243,1140,0,0,16,0,3,19,0,0,1,1,0,30,31,50,1090,3.2,95.6
+15.1,Fraud,89,10,99,0,0,0,0,0,0,0,0,0,0,0,0,0,0,99,NA,100
+15.2,Other Cheating,776,227,1003,0,0,16,0,3,19,0,0,1,1,0,30,31,50,953,3.2,95
+15.3,Other Forgery,32,6,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,NA,100
+16,Criminal Intimidation,261,169,430,0,0,0,0,1,1,0,0,0,0,0,2,2,3,427,0,99.3
+17,Other IPC Crimes,3127,489,3616,0,0,18,1,0,19,0,10,0,10,1,12,23,42,3574,43.5,98.8
+Total Crimes against Senior Citizen,Total Crimes against Senior Citizen,7852,1721,9573,0,0,78,1,4,83,0,32,5,37,1,107,145,228,9345,25.5,97.6

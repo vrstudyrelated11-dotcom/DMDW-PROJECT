@@ -1,0 +1,40 @@
+Sl.No.,State/UT,National Human Rights Commission (N H R C) - No. of Complaints Received,National Human Rights Commission (N H R C) - No. of Complaints Disposed Off during the year,National Human Rights Commission (N H R C) - No. of Complaints Pending,National Human Rights Commission (N H R C) - % of Complaint Disposed off to Total Complaints Received,State Human Rights Commission (S H R C) - No. of Complaints Received,State Human Rights Commission (S H R C) - No. of Complaints Disposed Off during the year,State Human Rights Commission (S H R C) - No. of Complaints Pending,State Human Rights Commission (S H R C) - % of Complaint Disposed off to Total Complaints Received,SC/ST Commission - No. of Complaints Received,SC/ST Commission - No. of Complaints Disposed Off during the year,SC/ST Commission - No. of Complaints Pending,SC/ST Commission - % of Complaint Disposed off to Total Complaints Received,OBC Commission - No. of Complaints Received,OBC Commission - No. of Complaints Disposed Off during the year,OBC Commission - No. of Complaints Pending,OBC Commission - % of Complaint Disposed off to Total Complaints Received,Other Commissions - No. of Complaints Received,Other Commissions - No. of Complaints Disposed Off during the year,Other Commissions - No. of Complaints Pending,Other Commissions - % of Complaint Disposed off to Total Complaints Received,Total - No. of Complaints Received,Total - No. of Complaints Disposed Off during the year,Total - No. of Complaints Pending,Total - % of Complaint Disposed off to Total Complaints Received
+1,ANDHRA PRADESH,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,100
+2,ARUNACHAL PRADESH,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,ASSAM,2,2,0,100,3,3,0,100,0,0,0,0,0,0,0,0,0,0,0,0,5,5,0,100
+4,BIHAR,40,8,35,20,42,14,32,33.3,0,0,0,0,0,0,0,0,0,0,0,0,82,22,67,26.8
+5,CHHATTISGARH,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+6,GOA,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+7,GUJARAT,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,HARYANA,0,0,0,0,3,3,0,100,0,0,0,0,0,0,0,0,0,0,0,0,3,3,0,100
+9,HIMACHAL PRADESH,1,1,1,100,1,1,0,100,0,0,0,0,0,0,0,0,0,0,0,0,2,2,1,100
+10,JHARKHAND,11,5,6,45.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,5,6,45.5
+11,KARNATAKA,4,0,4,0,7,30,7,428.6,0,0,0,0,0,0,0,0,0,0,0,0,11,30,11,272.7
+12,KERALA,25,25,0,100,27,27,0,100,0,0,0,0,1,1,0,100,5,5,0,100,58,58,0,100
+13,MADHYA PRADESH,3,5,0,166.7,57,99,18,173.7,1,1,0,100,0,0,0,0,0,0,0,0,61,105,18,172.1
+14,MAHARASHTRA,5,4,5,80,4,8,1,200,0,0,0,0,0,0,0,0,0,0,0,0,9,12,6,133.3
+15,MANIPUR,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+16,MEGHALAYA,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+17,MIZORAM,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18,NAGALAND,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+19,ODISHA,40,57,0,142.5,9,1,8,11.1,0,0,0,0,0,0,0,0,0,0,0,0,49,58,8,118.4
+20,PUNJAB,44,12,32,27.3,165,73,92,44.2,0,0,0,0,0,0,0,0,0,0,0,0,209,85,124,40.7
+21,RAJASTHAN,11,11,1,100,40,39,3,97.5,0,0,0,0,0,0,0,0,0,0,0,0,51,50,4,98
+22,SIKKIM,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+23,TAMIL NADU,65,74,23,113.8,22,31,1,140.9,3,3,0,100,0,0,0,0,0,0,0,0,90,108,24,120
+24,TELANGANA,1,0,3,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,4,0
+25,TRIPURA,1,2,0,200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,200
+26,UTTAR PRADESH,15,12,10,80,2,2,0,100,0,0,0,0,0,0,0,0,18,18,0,100,35,32,10,91.4
+27,UTTARAKHAND,8,3,15,37.5,8,5,16,62.5,0,0,0,0,0,0,0,0,0,0,0,0,16,8,31,50
+28,WEST BENGAL,7,87,0,1242.9,79,83,0,105.1,0,0,0,0,0,0,0,0,0,0,0,0,86,170,0,197.7
+NA,TOTAL (STATES),283,309,135,109.2,470,419,180,89.1,4,4,0,100,1,1,0,100,23,23,0,100,781,756,315,96.8
+29,Andaman and Nicobar Islands,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+30,CHANDIGARH,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+31,Dadra and Nagar Haveli and Daman and Diu,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+32,DELHI,92,66,31,71.7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,92,66,31,71.7
+33,JAMMU & KASHMIR,1,1,0,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,100
+34,LADAKH,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+35,LAKSHADWEEP,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+36,PUDUCHERRY,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NA,TOTAL (UTs),93,67,31,72,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,93,67,31,72
+NA,TOTAL (ALL-INDIA),376,376,166,100,470,419,180,89.1,4,4,0,100,1,1,0,100,23,23,0,100,874,823,346,94.2

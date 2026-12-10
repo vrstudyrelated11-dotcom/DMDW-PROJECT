@@ -1,0 +1,40 @@
+Sl.No.,State/UT,Central Jails - Total Jails,Central Jails - No. of Jails with  VC,District Jails - Total Jails,District Jails - No. of Jails with VC,Sub Jails - Total Jails,Sub Jails - No. of Jails with  VC,Women Jails - Total Jails,Women Jails - No. of Jails with  VC,Borstal Schools - Total Jails,Borstal Schools - No. of Jails with VC,Open Jails - Total Jails,Open Jails - No. of Jails with VC,Special Jails - Total Jails,Special Jails - No. of Jails with VC,Others - Total Jails,Others - No. of Jails with VC,Total - Total Jails,Total - No. of Jails with  VC
+1,ANDHRA PRADESH,4,4,8,8,91,65,2,1,0,0,1,0,0,0,0,0,106,78
+2,ARUNACHAL PRADESH,0,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0,2,2
+3,ASSAM,6,6,22,22,1,1,0,0,0,0,1,1,1,1,0,0,31,31
+4,BIHAR,8,8,31,31,17,16,2,2,0,0,1,0,0,0,0,0,59,57
+5,CHHATTISGARH,5,5,20,19,8,7,0,0,0,0,0,0,0,0,0,0,33,31
+6,GOA,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+7,GUJARAT,4,4,11,11,9,9,2,2,0,0,4,2,2,2,0,0,32,30
+8,HARYANA,3,3,16,16,0,0,0,0,0,0,0,0,0,0,0,0,19,19
+9,HIMACHAL PRADESH,2,2,9,9,3,2,0,0,1,1,1,1,0,0,0,0,16,15
+10,JHARKHAND,7,7,16,15,7,6,0,0,1,0,1,1,0,0,0,0,32,29
+11,KARNATAKA,8,8,21,20,25,10,1,1,0,0,1,0,1,0,0,0,57,39
+12,KERALA,4,3,13,12,16,16,3,3,1,1,3,3,15,15,1,1,56,54
+13,MADHYA PRADESH,11,11,41,40,73,72,0,0,0,0,6,0,0,0,0,0,131,123
+14,MAHARASHTRA,9,9,28,26,4,0,1,0,1,0,19,12,1,1,1,0,64,48
+15,MANIPUR,2,2,2,0,1,0,0,0,0,0,0,0,0,0,0,0,5,2
+16,MEGHALAYA,0,0,5,5,0,0,0,0,0,0,0,0,0,0,0,0,5,5
+17,MIZORAM,1,1,8,6,0,0,1,0,0,0,0,0,0,0,0,0,10,7
+18,NAGALAND,1,1,10,4,0,0,0,0,0,0,0,0,0,0,0,0,11,5
+19,ODISHA,5,5,9,9,73,59,1,1,0,0,1,0,2,2,1,0,92,76
+20,PUNJAB,10,9,7,7,5,5,1,1,1,1,1,0,1,1,0,0,26,24
+21,RAJASTHAN,9,9,26,25,60,52,7,4,1,1,39,0,2,1,0,0,144,92
+22,SIKKIM,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,2,2
+23,TAMIL NADU,9,9,14,10,96,80,5,5,12,10,3,0,3,3,0,0,142,117
+24,TELANGANA,3,2,7,7,20,11,1,1,1,0,1,0,4,0,0,0,37,21
+25,TRIPURA,1,1,2,2,10,10,0,0,0,0,0,0,0,0,0,0,13,13
+26,UTTAR PRADESH,7,5,62,62,2,2,2,2,0,0,0,0,2,1,0,0,75,72
+27,UTTARAKHAND,1,1,7,7,2,2,0,0,0,0,1,1,0,0,0,0,11,11
+28,WEST BENGAL,8,8,13,13,30,30,1,1,0,0,4,4,4,4,0,0,60,60
+NA,TOTAL (STATES),130,125,411,389,553,455,30,24,19,14,88,25,38,31,3,1,1272,1064
+29,Andaman and Nicobar Islands,0,0,1,1,3,0,0,0,0,0,0,0,0,0,0,0,4,1
+30,CHANDIGARH,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+31,Dadra and Nagar Haveli and Daman and Diu,0,0,0,0,2,2,0,0,0,0,0,0,0,0,0,0,2,2
+32,DELHI,14,14,0,0,0,0,2,2,0,0,0,0,0,0,0,0,16,16
+33,JAMMU & KASHMIR,2,2,10,9,1,1,0,0,0,0,0,0,1,1,0,0,14,13
+34,LADAKH,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1
+35,LAKSHADWEEP,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,4,0
+36,PUDUCHERRY,1,1,0,0,1,1,0,0,0,0,0,0,2,2,0,0,4,4
+NA,TOTAL (UTs),18,18,13,11,11,4,2,2,0,0,0,0,3,3,0,0,47,38
+NA,TOTAL (ALL-INDIA),148,143,424,400,564,459,32,26,19,14,88,25,41,34,3,1,1319,1102

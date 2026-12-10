@@ -1,0 +1,62 @@
+Sl. No,Cause,No. of Cases - 2021,Persons Injured-2021 - Male,Persons Injured-2021 - Female,Persons Injured-2021 - Transgender,Persons Injured-2021 - Total,Persons Died-2021 - Male,Persons Died-2021 - Female,Persons Died-2021 - Transgender,Persons Died-2021 - Total
+1,Air Crash,3,0,1,0,1,15,1,0,16
+2,Ship Accidents,0,0,0,0,0,0,0,0,0
+3,Collapse of Structure (Total),1576,122,44,0,166,1116,514,0,1630
+3,3.1 Collapse of Dwelling House/Residential Building,1158,84,37,0,121,790,408,0,1198
+3,3.2 Collapse of Official/Commercial Building,53,5,0,0,5,43,10,0,53
+3,3.3 Collapse of Dam,9,0,0,0,0,8,1,0,9
+3,3.4 Collapse of Bridge,8,0,0,0,0,5,0,0,5
+3,3.5 Others,348,33,7,0,40,270,95,0,365
+4,Drowning (Total),35930,529,170,4,703,28648,7710,4,36362
+4,4.1 Boat Capsize,270,30,6,0,36,207,52,0,259
+4,4.2 Accidental Falls into Waterbody,25778,341,121,4,466,20599,5506,2,26107
+4,4.3 Other Cases,9882,158,43,0,201,7842,2152,2,9996
+5,Electrocution,12542,234,62,7,303,10679,1850,0,12529
+6,Accidental Explosion (Total),461,41,26,0,67,265,189,0,454
+6,6.1 Domestic Gas Cylinder,214,15,24,0,39,84,111,0,195
+6,6.2 Industrial Boiler/Gas Cylinder Explosion,50,20,1,0,21,55,4,0,59
+6,6.3 Ammunition Explosion in Armed Forces/Police/CPMF,5,0,0,0,0,4,0,0,4
+6,6.4 Other,192,6,1,0,7,122,74,0,196
+7,Falls (Total),21738,394,90,0,484,18295,3312,2,21609
+7,7.1 Fall from Height,11259,193,25,0,218,9631,1607,1,11239
+7,"7.2 Fall from Vehicles (Automobile like Bus, Trucks, etc.)",5564,104,50,0,154,4656,787,0,5443
+7,7.3 Fall into Manhole/Sewer,143,20,1,0,21,120,14,0,134
+7,7.4 Fall into Pit,633,24,2,0,26,525,100,0,625
+7,7.5 Fall into Borewell,33,0,0,0,0,24,9,0,33
+7,7.6 Others,4106,53,12,0,65,3339,795,1,4135
+8,Factory/Machine Accidents,879,137,22,0,159,666,108,0,774
+9,Accidental Fire (Total),8491,287,196,2,485,4315,4033,0,8348
+9,9.1 Electrical Short circuit,1808,103,41,0,144,1348,309,0,1657
+9,9.2 Riot/Agitation,3,7,2,0,9,2,0,0,2
+9,9.3 Fireworks,129,56,22,1,79,85,63,0,148
+9,9.4 Cooking Gas Cylinder/Stove Burst,1606,30,27,1,58,524,1061,0,1585
+9,9.5 Other Causes,4945,91,104,0,195,2356,2600,0,4956
+10,Firearm,272,36,6,0,42,253,25,0,278
+11,Mines or Quarry Disaster,75,4,4,0,8,61,17,0,78
+12,Traffic Accidents (Total),422659,302611,71268,5,373884,149918,23935,7,173860
+12,12.1 Road Accidents,403116,300981,70898,5,371884,134374,21243,5,155622
+12,12.2 Railway Crossing Accidents,1550,116,32,0,148,1493,314,0,1807
+12,12.3 Railway Accidents,17993,1514,338,0,1852,14051,2378,2,16431
+13,Stampede,25,1,0,0,1,22,3,0,25
+14,Sudden Deaths (Total),50739,0,0,0,0,42026,8738,9,50773
+14,14.1 Heart Attack,28413,0,0,0,0,24510,3936,3,28449
+14,14.2 Others,22326,0,0,0,0,17516,4802,6,22324
+15,Deaths of Women during Pregnancy (Total),973,0,0,0,0,0,975,0,975
+15,15.1 Due to Abortions,91,0,0,0,0,0,91,0,91
+15,15.2 Other than Abortions,882,0,0,0,0,0,884,0,884
+16,Deaths Due to Consumption of Illicit/Spurious Liquor,708,0,0,0,0,753,29,0,782
+17,Killed / Injured by Animals,1260,0,0,0,0,995,269,0,1264
+18,Poisoning (Total),23323,96,72,0,168,15638,7832,2,23472
+18,18.1 Food Poisoning,695,8,4,0,12,501,213,0,714
+18,18.2 Accidental Intake of Insecticides/Pesticides,7950,24,20,0,44,5363,2442,0,7805
+18,18.3 Poisonous Gases (Total),268,8,20,0,28,153,98,0,251
+18,18.3.1 Carbon Monoxide (CO) Gas,13,0,0,0,0,16,3,0,19
+18,18.3.2 Other Poisonous Gases,255,8,20,0,28,137,95,0,232
+18,18.4 Snake Bite,10450,38,26,0,64,6432,3950,0,10382
+18,18.5 Animal/Reptiles/Insects Bite,897,0,2,0,2,629,270,0,899
+18,18.6 Other,3063,18,0,0,18,2560,859,2,3421
+19,Suffocation,1218,0,1,0,1,930,305,0,1235
+20,Drug Overdose,747,2,5,0,7,645,92,0,737
+21,Other than above Causes,40187,286,63,0,349,31312,9132,6,40450
+22,Causes Not Known,14885,200,42,0,242,12120,2632,1,14753
+Total,Total,638691,304980,72072,18,377070,318672,71701,31,390404

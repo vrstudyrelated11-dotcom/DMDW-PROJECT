@@ -1,0 +1,21 @@
+Si. No. (Col. 1) ,City (Col. 2) ,Cases Pending Trial from the Previous Year - (Col. 3) ,Cases Sent for Trial during the year - (Col. 4) ,Total Cases for Trial (Col.3+Col.4) - (Col. 5) ,Cases Abated by Court - (Col. 6) ,Cases Withdrawn from Prosecution - (Col. 7) ,Cases Compounded or Compromised - (Col. 8) ,Cases Disposed off by Plea Bargaining - (Col. 9) ,Cases Quashed - (Col. 10) ,Cases Disposed off without Trial (Col.6+Col.7+Col.8+ Col.9+Col.10) - (Col. 11) ,Cases Stayed or Sent to Record Room - (Col. 12) ,Cases Convicted Out of Cases from Previous Year - (Col. 13) ,Cases Convicted Out of Cases during the Year - (Col. 14) ,Cases Convicted (Col.13+Col.14) - (Col. 15) ,Cases Discharged - (Col. 16) ,Cases Acquitted - (Col. 17) ,Cases which Trials were Completed (Col.15+Col.16+ Col.17) - (Col. 18) ,Cases Disposed off by Courts (Col.11+Col.18) - (Col. 19) ,Cases Pending Trial at End of the Year (Col.5-Col.19) - (Col. 20) ,Conviction Rate (Col.15/ Col.18)*100 - (Col. 21) ,Pendency Percentage (Col.20/ Col.5)*100 - (Col. 22) 
+1,Ahmedabad (Gujarat),159952,21323,181275,15,0,0,0,1,16,0,3388,264,3652,1,1651,5304,5320,175955,68.9,97.1
+2,Bengaluru (Karnataka),14249,7688,21937,7,0,2598,0,18,2623,13,330,833,1163,0,389,1552,4175,17762,74.9,81
+3,Chennai (Tamil Nadu),28663,11183,39846,0,91,1,0,0,92,0,343,6645,6988,0,83,7071,7163,32683,98.8,82
+4,Coimbatore (Tamil Nadu),2177,13498,15675,1,0,0,0,0,1,0,689,5848,6537,0,45,6582,6583,9092,99.3,58
+5,Delhi City,51796,14464,66260,15,0,48,44,23,130,1,1030,552,1582,89,505,2176,2306,63954,72.7,96.5
+6,Ghaziabad (Uttar Pradesh),39698,3811,43509,0,0,0,0,0,0,0,93,1,94,0,27,121,121,43388,77.7,99.7
+7,Hyderabad (Telangana),4467,2034,6501,1,0,139,0,0,140,144,637,355,992,0,565,1557,1697,4804,63.7,73.9
+8,Indore (Madhya Pradesh),9560,6387,15947,0,0,35,0,0,35,0,135,1692,1827,0,61,1888,1923,14024,96.8,87.9
+9,Jaipur (Rajasthan),29466,6364,35830,0,4,0,0,3,7,0,4488,611,5099,169,82,5350,5357,30473,95.3,85
+10,Kanpur (Uttar Pradesh),15049,10231,25280,0,0,0,0,0,0,0,2519,0,2519,0,299,2818,2818,22462,89.4,88.9
+11,Kochi (Kerala),121463,12298,133761,0,0,5,0,0,5,0,11672,941,12613,0,85,12698,12703,121058,99.3,90.5
+12,Kolkata (West Bengal),10981,1794,12775,0,0,0,0,0,0,0,2,33,35,0,5,40,40,12735,87.5,99.7
+13,Kozhikode (Kerala),4424,11720,16144,11,0,2098,0,0,2109,6,1409,647,2056,1,73,2130,4239,11905,96.5,73.7
+14,Lucknow (Uttar Pradesh),56831,3653,60484,0,0,0,0,0,0,0,190,0,190,33,0,223,223,60261,85.2,99.6
+15,Mumbai (Maharashtra),76899,7007,83906,12,160,119,0,0,291,0,741,1791,2532,52,298,2882,3173,80733,87.9,96.2
+16,Nagpur (Maharashtra),112361,5416,117777,10,0,25,0,0,35,0,0,129,129,0,631,760,795,116982,17,99.3
+17,Patna (Bihar),21773,7438,29211,0,0,0,0,0,0,0,2,0,2,0,4,6,6,29205,33.3,100
+18,Pune (Maharashtra),165521,2188,167709,1,1,5,0,0,7,0,31,13,44,4,119,167,174,167535,26.3,99.9
+19,Surat (Gujarat),367877,25694,393571,0,0,0,0,0,0,0,0,2493,2493,0,1,2494,2494,391077,100,99.4
+Total Cities,Total Cities,1293207,174191,1467398,73,256,5073,44,45,5491,164,27699,22848,50547,349,4923,55819,61310,1406088,90.6,95.8

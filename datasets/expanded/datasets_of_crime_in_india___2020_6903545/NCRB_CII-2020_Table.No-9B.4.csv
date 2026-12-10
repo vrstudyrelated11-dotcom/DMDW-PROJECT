@@ -1,0 +1,50 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Investigation from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases Reopened for Investigation - (Col. 5),Total Cases for Investigation (Col.3+Col.4+Col.5) - (Col. 6),Cases Not Investigated Under 157_1_b CRPC - (Col. 7),Cases Transferred to Other State or Agency - (Col. 8),Cases Withdrawn by the Govt during Investigation - (Col. 9),Final Report - Cases Ended as FR Non Cognizable - (Col. 10),Final Report - Cases Ended as Final Report False - (Col. 11),Final Report - Cases Ended as Mistake of Fact or of law or Civil Dispute - (Col. 12),Final Report - Cases True but Insufficient Evidence or Untraced or No Clue - (Col. 13),Final Report - Cases Abated during Investigation - (Col. 14),Final Report - Total (Col.10+ Col.11+ Col.12+ Col.13+ Col.14) - (Col. 15),Charge Sheets Submitted - Cases ChargeSheeted Out of cases frm prv. Year - (Col. 16),Charge Sheets Submitted - Cases Chargesheeted Out of Cases during the year - (Col. 17),Charge Sheets Submitted - Cases Chargesheeted (Col.16+ Col.17) - (Col. 18),Total Cases Disposed Off by Police (Col.7+8+15+18) - (Col. 19),Cases Quashed at Investigation Stage - (Col. 20),Cases Stayed at Investigation Stage - (Col. 21),Cases Pending Invsgn.at end of the year (Cols. 6-9- 19-20) - (Col. 22),Chargesheeting Rate (Col.18/19*100) - (Col. 23),Pendency Percentage (Col.22/6*100) - (Col. 24)
+1,Tampering computer source documents,36,3,0,39,0,0,0,0,2,0,4,0,6,1,0,1,7,0,0,32,14.3,82.1
+2,Computer Related Offences,19006,11356,769,31131,0,45,0,1,58,81,3041,0,3181,268,2757,3025,6251,0,1,24880,48.4,79.9
+2.1,Computer Related Offences,1260,949,0,2209,0,3,0,0,4,20,928,0,952,125,88,213,1168,0,1,1041,18.2,47.1
+2.1.1,Ransom-ware,505,516,0,1021,0,0,0,0,0,17,486,0,503,46,23,69,572,0,0,449,12.1,44
+2.1.2,Offences other than Ransom-ware,755,433,0,1188,0,3,0,0,4,3,442,0,449,79,65,144,596,0,1,592,24.2,49.8
+2.2,Dishonestly receiving stolen computer resource or communication device,45,9,0,54,0,0,0,0,1,0,4,0,5,4,1,5,10,0,0,44,50,81.5
+2.3,Identity Theft,16049,3396,769,20214,0,30,0,1,17,20,329,0,367,68,2225,2293,2690,0,0,17524,85.2,86.7
+2.4,Cheating by personation by using computer resource,1577,6954,0,8531,0,11,0,0,32,41,1771,0,1844,63,437,500,2355,0,0,6176,21.2,72.4
+2.5,Violation of Privacy,75,48,0,123,0,1,0,0,4,0,9,0,13,8,6,14,28,0,0,95,50,77.2
+3,Cyber Terrorism,2,3,0,5,0,0,0,0,0,0,1,0,1,0,1,1,2,0,0,3,50,60
+4,Publication/transmission of obscene / sexually explicit act in electronic form,938,742,0,1680,0,5,0,0,25,8,170,0,203,61,135,196,404,0,0,1276,48.5,76
+4.1,Publishing or transmitting obscene material in Electronic Form,521,414,0,935,0,0,0,0,12,7,130,0,149,36,86,122,271,0,0,664,45,71
+4.2,Publishing or transmitting of material containing Sexually explicit act in electronic form,384,140,0,524,0,2,0,0,10,1,31,0,42,22,14,36,80,0,0,444,45,84.7
+4.3,Publishing or transmitting of material depicting children in Sexually explicit act in electronic form,15,117,0,132,0,1,0,0,3,0,1,0,4,2,16,18,23,0,0,109,78.3,82.6
+4.4,Preservation and retention of information by intermediaries,3,6,0,9,0,0,0,0,0,0,4,0,4,0,0,0,4,0,0,5,0,55.6
+4.5,Other Sections 67 IT Act,15,65,0,80,0,2,0,0,0,0,4,0,4,1,19,20,26,0,0,54,76.9,67.5
+5,Interception or Monitoring or decryption of Information,2,3,0,5,0,0,0,0,0,0,0,0,0,0,3,3,3,0,0,2,100,40
+6,Un-authorized access/attempt to access to protected computer system,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,NA,100
+7,Abetment to Commit Offences,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+8,Attempt to Commit Offences,1,3,0,4,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,3,0,75
+9,Other Sections of IT Act,181,114,0,295,0,0,0,0,0,18,34,0,52,13,13,26,78,0,0,217,33.3,73.6
+Total Offences under I.T. Act,Total Offences under I.T. Act,20166,12225,769,33160,0,50,0,1,85,107,3251,0,3444,343,2909,3252,6746,0,1,26414,48.2,79.7
+10,Abetment of Suicide (Online),0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,100,0
+11,Cyber Stalking/Bullying of Women/Children,328,217,0,545,0,0,0,0,0,2,23,0,25,31,45,76,101,0,0,444,75.2,81.5
+12,Data theft,56,22,0,78,0,0,0,0,0,0,7,0,7,1,11,12,19,0,0,59,63.2,75.6
+13,Fraud,2244,3460,0,5704,2,0,0,2,18,33,407,0,460,99,355,454,916,0,0,4788,49.6,83.9
+13.1,Credit Card/Debit Card,323,427,0,750,0,0,0,0,16,24,57,0,97,1,124,125,222,0,0,528,56.3,70.4
+13.2,ATMs,1112,398,0,1510,0,0,0,0,0,3,102,0,105,87,110,197,302,0,0,1208,65.2,80
+13.3,Online Banking Fraud,360,1766,0,2126,1,0,0,0,1,3,135,0,139,1,70,71,211,0,0,1915,33.6,90.1
+13.4,OTP Frauds,66,448,0,514,1,0,0,0,0,1,24,0,25,1,38,39,65,0,0,449,60,87.4
+13.5,Others,383,421,0,804,0,0,0,2,1,2,89,0,94,9,13,22,116,0,0,688,19,85.6
+14,Cheating,3218,1602,0,4820,0,0,0,0,1,57,864,0,922,36,74,110,1032,1,0,3787,10.7,78.6
+15,Forgery,121,82,0,203,0,0,0,0,0,3,8,0,11,2,9,11,22,0,0,181,50,89.2
+16,Defamation/Morphing,6,20,0,26,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,25,100,96.2
+17,Fake Profile,19,10,0,29,0,0,0,0,0,0,2,0,2,0,0,0,2,0,0,27,0,93.1
+18,Counterfeiting,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+18.1,Currency,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+18.2,Stamps,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+19,Cyber Blackmailing/Threatening,39,67,0,106,0,0,0,0,4,4,5,0,13,0,16,16,29,0,0,77,55.2,72.6
+20,Fake News on Social Media,56,146,0,202,0,0,0,0,0,10,39,0,49,2,4,6,55,0,0,147,10.9,72.8
+21,Other Offences,514,758,0,1272,0,0,0,1,1,8,73,1,84,29,157,186,270,1,1,1001,68.9,78.7
+Total Offences under IPC,Total Offences under IPC,6601,6385,0,12986,2,0,0,3,24,117,1428,1,1573,200,673,873,2448,2,1,10536,35.7,81.1
+22,Gambling Act (Online Gambling),5,9,0,14,0,0,0,0,0,0,0,0,0,1,9,10,10,0,0,4,100,28.6
+23,Lotteries Act (Online Lotteries),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA
+24,Copy Right Act,14,18,0,32,0,0,0,0,0,0,3,0,3,0,8,8,11,0,0,21,72.7,65.6
+25,Trade Marks Act,5,3,0,8,0,0,0,0,0,0,1,0,1,0,1,1,2,0,0,6,50,75
+26,Other SLL Crimes,10,17,0,27,0,0,0,0,0,0,0,0,0,1,6,7,7,1,0,19,100,70.4
+Total Offences under SLL,Total Offences under SLL,34,47,0,81,0,0,0,0,0,0,4,0,4,2,24,26,30,1,0,50,86.7,61.7
+Total Cyber Crimes,Total Cyber Crimes,26801,18657,769,46227,2,50,0,4,109,224,4683,1,5021,545,3606,4151,9224,3,2,37000,45,80

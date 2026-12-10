@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Cases which Offenders were known to Victim - Cases Offender known to Victim (Total) (Col.4+Col.5+Col.6) - (Col. 3),Cases which Offenders were known to Victim - Family Members - (Col. 4),Cases which Offenders were known to Victim - Family Friends/ Neighbors/ Employer or Other Known Persons - (Col. 5),Cases which Offenders were known to Victim - Friends/Online-Friends or Live in Partners on Pretext of Marriage - (Col. 6),Cases Offenders Unknown or Not Identified - (Col. 7),Total Cases (Known+Unknown Offenders) (Col.3+Col.7) - (Col. 8),Percentage Share of Known Persons Cases to Total Cases - (Col. 9)
+1,State,Andhra Pradesh,247,6,109,132,25,272,90.8
+2,State,Arunachal Pradesh,16,8,8,0,1,17,94.1
+3,State,Assam,902,144,523,235,147,1049,86
+4,State,Bihar,620,62,300,258,8,628,98.7
+5,State,Chhattisgarh,1526,90,449,987,9,1535,99.4
+6,State,Goa,0,0,0,0,0,0,NA
+7,State,Gujarat,1821,140,479,1202,50,1871,97.3
+8,State,Haryana,1073,94,764,215,28,1101,97.5
+9,State,Himachal Pradesh,0,0,0,0,0,0,NA
+10,State,Jharkhand,648,26,394,228,33,681,95.2
+11,State,Karnataka,1588,214,743,631,13,1601,99.2
+12,State,Kerala,1269,280,367,622,4,1273,99.7
+13,State,Madhya Pradesh,3189,264,1070,1855,70,3259,97.9
+14,State,Maharashtra,2776,221,1060,1495,9,2785,99.7
+15,State,Manipur,54,6,19,29,1,55,98.2
+16,State,Meghalaya,230,69,134,27,21,251,91.6
+17,State,Mizoram,61,22,36,3,0,61,100
+18,State,Nagaland,15,2,9,4,0,15,100
+19,State,Odisha,1483,3,215,1265,146,1629,91
+20,State,Punjab,547,58,247,242,2,549,99.6
+21,State,Rajasthan,2,0,2,0,0,2,100
+22,State,Sikkim,70,24,33,13,0,70,100
+23,State,Tamil Nadu,2218,230,568,1420,11,2229,99.5
+24,State,Telangana,1411,251,318,842,4,1415,99.7
+25,State,Tripura,86,8,53,25,0,86,100
+26,State,Uttar Pradesh,2495,133,1649,713,135,2630,94.9
+27,State,Uttarakhand,203,2,155,46,193,396,51.3
+28,State,West Bengal,1399,109,1139,151,142,1541,90.8
+Total State(s),Total State(s),Total State(s),25949,2466,10843,12640,1052,27001,96.1
+29,Union Territories,A & N Islands,105,9,25,71,0,105,100
+30,Union Territories,Chandigarh,0,0,0,0,0,0,NA
+31,Union Territories,D & N Haveli and Daman & Diu,39,0,23,16,0,39,100
+32,Union Territories,Delhi,686,74,292,320,35,721,95.1
+33,Union Territories,Jammu & Kashmir,152,7,89,56,0,152,100
+34,Union Territories,Ladakh,0,0,0,0,0,0,NA
+35,Union Territories,Lakshadweep,3,0,0,3,0,3,100
+36,Union Territories,Puducherry,0,0,0,0,44,44,0
+Total UT(s),Total UT(s),Total UT(s),985,90,429,466,79,1064,92.6
+Total All India,Total All India,Total All India,26934,2556,11272,13106,1131,28065,96

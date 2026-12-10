@@ -1,0 +1,40 @@
+Sl. No,State/UT,Rehabilitation Support - No. of Prisoners to whom Financial Assistance provided on Release - Male,Rehabilitation Support - No. of Prisoners to whom Financial Assistance provided on Release - Female,Rehabilitation Support - No. of Prisoners to whom Financial Assistance provided on Release - Transgender,Rehabilitation Support - No. of Prisoners to whom Financial Assistance provided on Release - Total,Rehabilitation Support - No. of Convicts Rehabilitated - Male,Rehabilitation Support - No. of Convicts Rehabilitated - Female,Rehabilitation Support - No. of Convicts Rehabilitated - Transgender,Rehabilitation Support - No. of Convicts Rehabilitated - Total,Other Support - No. of Prisoners to whom Legal Aid provided - Male,Other Support - No. of Prisoners to whom Legal Aid provided - Female,Other Support - No. of Prisoners to whom Legal Aid provided - Transgender,Other Support - No. of Prisoners to whom Legal Aid provided - Total,Other Support - Wages paid per day to Convicts ( in ) - Skilled,Other Support - Wages paid per day to Convicts ( in ) - Semi Skilled,Other Support - Wages paid per day to Convicts ( in ) - Un-skilled
+1,Andhra Pradesh,0,0,0,0,0,0,0,0,1189,124,0,1313,200,180,160
+2,Arunachal Pradesh,0,0,0,0,0,0,0,0,135,20,0,155,75,NA,55
+3,Assam,0,0,0,0,0,0,0,0,3508,206,0,3714,100,NA,80
+4,Bihar,57,3,0,60,0,0,0,0,4272,335,0,4607,156,112,103
+5,Chhattisgarh,0,0,0,0,0,0,0,0,5160,86,0,5246,75,NA,60
+6,Goa,0,0,0,0,0,0,0,0,161,9,0,170,80,60,50
+7,Gujarat,2,0,0,2,87,3,0,90,17231,706,0,17937,100,80,70
+8,Haryana,0,0,0,0,0,0,0,0,3492,192,1,3685,100,90,80
+9,Himachal Pradesh,0,0,0,0,0,0,0,0,545,16,0,561,NA,NA,350
+10,Jharkhand,0,0,0,0,0,0,0,0,2482,288,0,2770,144,113,91
+11,Karnataka,8,0,0,8,143,0,0,143,3286,65,0,3351,615,548,524
+12,Kerala,0,0,0,0,3,0,0,3,6706,114,0,6820,152,127,63
+13,Madhya Pradesh,0,0,0,0,0,0,0,0,4501,232,0,4733,120,NA,72
+14,Maharashtra,145,29,0,174,10,8,0,18,8706,760,84,9550,67,61,48
+15,Manipur,0,0,0,0,0,0,0,0,0,3,0,3,50,40,30
+16,Meghalaya,263,0,0,263,0,0,0,0,303,24,0,327,148.4,140.7,132.3
+17,Mizoram,2,0,0,2,0,0,0,0,411,217,0,628,30,24,20
+18,Nagaland,2,1,0,3,0,0,0,0,78,6,0,84,135,125,115
+19,Odisha,0,0,0,0,0,0,0,0,2455,198,0,2653,145,115,95
+20,Punjab,146,9,0,155,94,5,0,99,6617,414,1,7032,60,50,40
+21,Rajasthan,4,0,0,4,64,7,0,71,1954,147,0,2101,180,NA,156
+22,Sikkim,0,0,0,0,0,0,0,0,226,1,0,227,40,30,30
+23,Tamil Nadu,1780,385,0,2165,689,44,0,733,8632,589,0,9221,200,180,160
+24,Telangana,4,0,0,4,322,0,0,322,1243,296,0,1539,70,50,30
+25,Tripura,0,0,0,0,0,0,0,0,236,17,0,253,49.5,42,36
+26,Uttar Pradesh,302,3,0,305,8,3,0,11,4685,394,0,5079,40,30,25
+27,Uttarakhand,0,0,0,0,0,0,0,0,2183,82,0,2265,67,52,44
+28,West Bengal,0,0,0,0,51,5,0,56,6971,549,4,7524,100,90,80
+Total (States),Total (States),2715,430,0,3145,1471,75,0,1546,97368,6090,90,103548,NA,NA,NA
+29,Andaman and Nicobar Islands,0,0,0,0,62,0,0,62,122,0,0,122,110,NA,87
+30,Chandigarh,0,0,0,0,0,0,0,0,521,92,0,613,110,100,90
+31,Dadra and Nagar Haveli and Daman and Diu,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA,NA
+32,Delhi,13,1,0,14,13,1,0,14,69881,8780,78,78739,308,248,194
+33,Jammu and Kashmir,0,0,0,0,0,0,0,0,166,18,0,184,72,NA,60
+34,Ladakh,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA,NA
+35,Lakshadweep,0,0,0,0,0,0,0,0,0,0,0,0,NA,NA,NA
+36,Puducherry,0,0,0,0,0,0,0,0,90,24,0,114,180,160,150
+Total (UTs),Total (UTs),13,1,0,14,75,1,0,76,70780,8914,78,79772,NA,NA,NA
+Total (All India),Total (All India),2728,431,0,3159,1546,76,0,1622,168148,15004,168,183320,NA,NA,NA

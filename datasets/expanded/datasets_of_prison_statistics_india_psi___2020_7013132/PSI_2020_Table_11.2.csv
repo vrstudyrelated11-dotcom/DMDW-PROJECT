@@ -1,0 +1,40 @@
+Sl. No. (Col. 1),State/UT (Col. 2),Total Number of Inmates - (Col. 3),Jail Officials - No. of Staff - (Col. 4),Jail Officials - No. of inmates per jail official - (Col. 5),Correctional Staff - No. of Staff - (Col. 6),Correctional Staff - No. of inmates per correctional Staff - (Col. 7),Medical Staff - No. of Staff - (Col. 8),Medical Staff - No. of inmates permedical staff - (Col. 9),Total Prison Staff (including ministerrial staff and others) - (Col. 10),Total No. of inmates per prison staff (Col 3 /Col 10) - (Col. 11)
+1,Andhra Pradesh,7375,1543,4,0,NA,43,171,1843,4
+2,Arunachal Pradesh,253,139,1,0,NA,9,28,174,1
+3,Assam,9274,742,12,17,545,41,226,824,11
+4,Bihar,51934,4185,12,234,221,342,151,5087,10
+5,Chhattisgarh,18068,1525,11,49,368,57,316,1672,10
+6,Goa,524,149,3,0,NA,2,262,179,2
+7,Gujarat,15217,2152,7,2,7608,83,183,2500,6
+8,Haryana,18309,2369,7,0,NA,49,373,2731,6
+9,Himachal Pradesh,2427,521,4,4,606,12,202,591,4
+10,Jharkhand,22190,826,26,2,11095,78,284,965,22
+11,Karnataka,14308,2787,5,3,4769,26,550,3197,4
+12,Kerala,6049,1862,3,27,224,35,172,2060,2
+13,Madhya Pradesh,45484,5294,8,66,689,106,429,5891,7
+14,Maharashtra,31825,3771,8,108,294,70,454,4298,7
+15,Manipur,625,334,1,0,NA,27,23,500,1
+16,Meghalaya,1007,171,5,0,NA,20,50,245,4
+17,Mizoram,1049,258,4,0,NA,9,116,315,3
+18,Nagaland,391,433,0,2,195,5,78,580,0
+19,Odisha,18881,1800,10,99,190,100,188,2211,8
+20,Punjab,18470,2068,8,0,NA,100,184,2541,7
+21,Rajasthan,22063,3020,7,1,22063,119,185,3364,6
+22,Sikkim,452,84,5,0,NA,5,90,96,4
+23,Tamil Nadu,14302,3704,3,88,162,115,124,4688,3
+24,Telangana,6114,1107,5,1,6114,33,185,1573,3
+25,Tripura,870,353,2,4,217,21,41,440,1
+26,Uttar Pradesh,107395,4592,23,2,53697,199,539,5517,19
+27,Uttarakhand,5969,603,9,1,5969,14,426,637,9
+28,West Bengal,25863,2773,9,38,680,78,331,3073,8
+Total (States),Total (States),466688,49165,9,748,623,1798,259,57792,8
+29,A & N Islands,331,59,5,1,331,6,55,101,3
+30,Chandigarh,968,80,12,2,484,4,242,91,10
+31,Dadra and Nagar Haveli and Daman and Diu,157,21,7,0,NA,0,NA,21,7
+32,Delhi,15995,1773,9,19,841,346,46,2336,6
+33,Jammu & Kashmir,4105,595,6,19,216,75,54,836,4
+34,Ladakh,26,10,2,0,NA,1,26,11,2
+35,Lakshadweep,3,0,NA,0,NA,0,NA,0,NA
+36,Puducherry,238,94,2,0,NA,2,119,108,2
+Total (UTs),Total (UTs),21823,2632,8,41,532,434,50,3504,6
+Total (All-India),Total (All-India),488511,51797,9,789,619,2232,218,61296,7

@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Persons Arrested - (Col. 3),Juveniles - Apprehended for First Time - (Col. 4),Juveniles - Apprehended but not Convicted in Past - (Col. 5),Juveniles - Apprehended were Convicted in Past - (Col. 6),Adult - Persons Arrested for First Time - (Col. 7),Adult - Persons Arrested but not Convicted in Past - (Col. 8),Adult - Persons Arrested and Convicted in Past - (Col. 9),% of Recidivism (Col.5+6+8+9)/Col.3)*100 - (Col. 10)
+1,State,Andhra Pradesh,126736,733,74,18,118258,6768,885,6.1
+2,State,Arunachal Pradesh,2153,33,0,0,2043,77,0,3.6
+3,State,Assam,133641,173,5,0,131644,1708,111,1.4
+4,State,Bihar,114032,685,17,14,101682,10724,910,10.2
+5,State,Chhattisgarh,93751,2239,109,38,77907,11188,2270,14.5
+6,State,Goa,4486,26,3,0,4416,41,0,1
+7,State,Gujarat,436717,1891,13,1,430975,3546,291,0.9
+8,State,Haryana,89261,1081,8,1,83507,4232,432,5.2
+9,State,Himachal Pradesh,12921,219,0,0,12412,269,21,2.2
+10,State,Jharkhand,49010,57,0,0,46875,1643,435,4.2
+11,State,Karnataka,131913,430,24,5,130216,1190,48,1
+12,State,Kerala,163606,344,16,4,158043,3894,1305,3.2
+13,State,Madhya Pradesh,252480,4704,155,29,233397,8454,5741,5.7
+14,State,Maharashtra,309940,4599,96,0,289179,14766,1300,5.2
+15,State,Manipur,1461,17,0,0,1418,26,0,1.8
+16,State,Meghalaya,1360,29,0,0,1328,1,2,0.2
+17,State,Mizoram,1540,12,0,0,946,12,570,37.8
+18,State,Nagaland,989,11,0,0,956,9,13,2.2
+19,State,Odisha,47089,1334,0,0,45493,262,0,0.6
+20,State,Punjab,67274,273,2,0,63305,2816,878,5.5
+21,State,Rajasthan,167264,2767,48,5,158018,4737,1689,3.9
+22,State,Sikkim,573,7,0,0,505,46,15,10.6
+23,State,Tamil Nadu,1345778,3122,101,86,1271609,44059,26801,5.3
+24,State,Telangana,94450,1140,42,9,85966,4888,2405,7.8
+25,State,Tripura,2604,19,0,0,2581,4,0,0.2
+26,State,Uttar Pradesh,454485,1100,1,0,446861,6181,342,1.4
+27,State,Uttarakhand,10106,54,4,6,9710,288,44,3.4
+28,State,West Bengal,155120,441,31,0,134023,13496,7129,13.3
+Total State(s),Total State(s),Total State(s),4270740,27540,749,216,4043273,145325,53637,4.7
+29,Union Territories,A & N Islands,601,11,1,0,571,0,18,3.2
+30,Union Territories,Chandigarh,2931,64,11,2,2506,321,27,12.3
+31,Union Territories,D & N Haveli and Daman & Diu,964,24,0,0,940,0,0,0
+32,Union Territories,Delhi,107691,2614,140,12,95238,8412,1275,9.1
+33,Union Territories,Jammu & Kashmir,33146,191,0,0,32231,570,154,2.2
+34,Union Territories,Ladakh,471,0,0,0,426,30,15,9.6
+35,Union Territories,Lakshadweep,62,1,0,0,59,2,0,3.2
+36,Union Territories,Puducherry,8246,42,0,0,8204,0,0,0
+Total UT(s),Total UT(s),Total UT(s),154112,2947,152,14,140175,9335,1489,7.1
+Total All India,Total All India,Total All India,4424852,30487,901,230,4183448,154660,55126,4.8

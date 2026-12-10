@@ -1,0 +1,50 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Persons Arrested - Male - (Col. 3),Persons Arrested - Female - (Col. 4),Persons Arrested - Total - (Col. 5),Persons Chargesheeted - Male - (Col. 6),Persons Chargesheeted - Female - (Col. 7),Persons Chargesheeted - Total - (Col. 8),Persons Convicted - Male - (Col. 9),Persons Convicted - Female - (Col. 10),Persons Convicted - Total - (Col. 11),Persons Discharged - Male - (Col. 12),Persons Discharged - Female - (Col. 13),Persons Discharged - Total - (Col. 14),Persons Acquitted - Male - (Col. 15),Persons Acquitted - Female - (Col. 16),Persons Acquitted - Total - (Col. 17)
+1A,SC/ST (Prevention of Atrocities) Act,1893,74,1967,1884,60,1944,75,0,75,32,0,32,72,1,73
+1A.1,Murder,125,3,128,116,3,119,10,0,10,1,0,1,8,0,8
+1A.2,Attempt to Commit Murder,46,0,46,44,0,44,0,0,0,0,0,0,4,0,4
+1A.3,Simple Hurt,312,4,316,288,5,293,0,0,0,0,0,0,10,1,11
+1A.4,Grievous Hurt,75,5,80,60,2,62,0,0,0,0,0,0,0,0,0
+1A.4.1,Grievous Hurt,74,5,79,59,2,61,0,0,0,0,0,0,0,0,0
+1A.4.2,Acid Attack,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.4.3,Attempt to Acid Attack,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.4.4,Other Grievous Hurt,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+1A.5,Assault on Women with Intent to Outrage her Modesty,140,9,149,119,7,126,0,0,0,3,0,3,1,0,1
+1A.5A,Assault on Women,126,9,135,109,7,116,0,0,0,3,0,3,1,0,1
+1A.5A.1,Assault on Women with Intent to Outrage her Modesty,70,6,76,63,4,67,0,0,0,0,0,0,0,0,0
+1A.5A.2,Sexual Harassment,40,3,43,33,3,36,0,0,0,1,0,1,1,0,1
+1A.5A.3,Assault or use of Criminal Force on women with intent to Disrobe,6,0,6,6,0,6,0,0,0,0,0,0,0,0,0
+1A.5A.4,Voyeurism,3,0,3,2,0,2,0,0,0,2,0,2,0,0,0
+1A.5A.5,Stalking,7,0,7,5,0,5,0,0,0,0,0,0,0,0,0
+1A.5B,Assault of Children,14,0,14,10,0,10,0,0,0,0,0,0,0,0,0
+1A.6,Insult to the Modesty of Women,5,1,6,6,1,7,0,0,0,0,0,0,0,0,0
+1A.7,Kidnapping and Abduction,13,0,13,13,0,13,7,0,7,0,0,0,4,0,4
+1A.7.1,Kidnapping and Abduction,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.7.1.1,Missing Children Deemed as Kidnapped,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.7.1.2,Other Kidnapping & Abduction,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.7.2,Kidnapping and Abduction for the Purpose of Begging,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.7.3,Kidnapping and Abduction in order to Murder,3,0,3,3,0,3,0,0,0,0,0,0,0,0,0
+1A.7.4,Kidnapping for Ransom,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.7.5,Kidnapping and Abduction of Women to compel her for marriage,10,0,10,10,0,10,7,0,7,0,0,0,4,0,4
+1A.7.6,Procuration of Minor Girls,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.7.7,Other Kidnapping & Abducion,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.8,Rape,251,8,259,231,7,238,8,0,8,5,0,5,12,0,12
+1A.8.1,Rape of Women,146,1,147,130,0,130,8,0,8,5,0,5,2,0,2
+1A.8.2,Rape of Children,105,7,112,101,7,108,0,0,0,0,0,0,10,0,10
+1A.9,Attempt to Commit Rape,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.10,Riots,80,7,87,70,6,76,0,0,0,0,0,0,0,0,0
+1A.11,Robbery,4,0,4,4,0,4,0,0,0,0,0,0,0,0,0
+1A.12,Dacoity,57,0,57,57,0,57,0,0,0,0,0,0,0,0,0
+1A.12.1,Dacoity with Murder,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.12.2,Dacoity,57,0,57,57,0,57,0,0,0,0,0,0,0,0,0
+1A.13,Arson,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1A.14,Criminal Intimidation,130,19,149,256,14,270,0,0,0,0,0,0,8,0,8
+1A.15,Other IPC crimes,655,18,673,620,15,635,50,0,50,23,0,23,25,0,25
+1B,SC / ST (Prevention of Atrocities) Act only,95,23,118,216,19,235,5,0,5,10,0,10,97,8,105
+1B.1,Intentionally Insult or Intimidate with Intent to Humiliate,82,18,100,150,13,163,5,0,5,10,0,10,49,6,55
+1B.2,Occupy/Disposes Land Belongs to SCs/STs,3,1,4,0,0,0,0,0,0,0,0,0,1,0,1
+1B.3,Prevent or deny or obstruct usage of public place/passage,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1B.4,Force to leave place of Residence/Social Boycott,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1B.5,Other Offences,10,4,14,66,6,72,0,0,0,0,0,0,47,2,49
+1,Total of SC/ST (Prevention of Atrocities) Act,1988,97,2085,2100,79,2179,80,0,80,42,0,42,169,9,178
+2,Protection of Civil Rights Act,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Crime/Atrocities against SCs,Crime/Atrocities against SCs,1988,97,2085,2100,79,2179,80,0,80,42,0,42,169,9,178

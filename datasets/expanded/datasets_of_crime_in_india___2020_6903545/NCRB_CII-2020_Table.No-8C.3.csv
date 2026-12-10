@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),Cases Pending Investigation from Previous Year - (Col. 3),Cases Reported during the year - (Col. 4),Cases ReOpened for Investigation - (Col. 5),Cases Transferred to other State or Agency - (Col. 6),Cases With drawn by the Govt - (Col. 7),Cases in Which Final Reports Submitted - (Col. 8),Cases Charge- sheeted - (Col. 9),Cases Pending Investigation at End of the Year - (Col. 10)
+1,State,Andhra Pradesh,403,91,0,6,0,0,50,438
+2,State,Arunachal Pradesh,74,21,0,0,0,3,4,88
+3,State,Assam,102,16,0,0,0,11,5,102
+4,State,Bihar,305,41,0,0,0,8,53,285
+5,State,Chhattisgarh,NA,NA,NA,NA,NA,NA,NA,NA
+6,State,Goa,63,5,0,0,0,6,4,58
+7,State,Gujarat,645,199,0,2,0,5,176,661
+8,State,Haryana,168,57,0,0,0,6,45,174
+9,State,Himachal Pradesh,186,48,1,0,0,26,21,188
+10,State,Jharkhand,125,63,0,0,0,7,60,121
+11,State,Karnataka,907,296,3,1,0,25,158,1022
+12,State,Kerala,NA,NA,NA,NA,NA,NA,NA,NA
+13,State,Madhya Pradesh,508,151,0,0,0,25,105,529
+14,State,Maharashtra,971,664,0,0,0,2,389,1244
+15,State,Manipur,14,9,0,0,0,0,0,23
+16,State,Meghalaya,11,8,0,6,0,1,4,8
+17,State,Mizoram,5,0,0,0,0,1,2,2
+18,State,Nagaland,38,4,0,0,0,6,2,34
+19,State,Odisha,1493,245,0,0,0,8,153,1577
+20,State,Punjab,354,143,0,3,0,10,109,375
+21,State,Rajasthan,1694,363,1,0,0,43,197,1818
+22,State,Sikkim,44,0,0,0,0,0,1,43
+23,State,Tamil Nadu,642,304,1,0,0,83,113,751
+24,State,Telangana,397,84,0,0,0,1,69,411
+25,State,Tripura,0,0,0,0,0,0,0,0
+26,State,Uttar Pradesh,125,62,0,0,0,2,105,80
+27,State,Uttarakhand,6,14,0,0,0,2,6,12
+28,State,West Bengal,17,11,0,2,0,0,9,17
+Total State(s),Total State(s),Total State(s),10327,3008,6,20,0,430,1966,10925
+29,Union Territories,A & N Islands,18,2,0,0,0,1,2,17
+30,Union Territories,Chandigarh,16,5,0,0,0,1,3,17
+31,Union Territories,D & N Haveli and Daman & Diu,4,0,0,0,0,0,0,4
+32,Union Territories,Delhi,203,12,2,0,0,17,21,179
+33,Union Territories,Jammu & Kashmir,404,71,6,19,3,25,48,386
+34,Union Territories,Ladakh,4,0,0,0,0,0,0,4
+35,Union Territories,Lakshadweep,3,0,0,0,0,0,0,3
+36,Union Territories,Puducherry,21,2,0,0,0,0,3,20
+Total UT(s),Total UT(s),Total UT(s),673,92,8,19,3,44,77,630
+Total All India,Total All India,Total All India,11000,3100,14,39,3,474,2043,11555

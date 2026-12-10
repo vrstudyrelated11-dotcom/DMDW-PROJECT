@@ -1,0 +1,40 @@
+Si. No (Col. 1),Category ,State/UT (Col. 2),2018 - (Col. 3),Note of 2018 - (Col. 3),2019 - (Col. 4),Note of 2019 - (Col. 4),2020 - (Col. 5)
+1,State,Andhra Pradesh,151,NA,123,NA,91
+2,State,Arunachal Pradesh,18,NA,13,NA,21
+3,State,Assam,25,NA,18,NA,16
+4,State,Bihar,69,NA,71,NA,41
+5,State,Chhattisgarh,17,NA,,NA,NA
+6,State,Goa,11,NA,9,NA,5
+7,State,Gujarat,333,NA,255,NA,199
+8,State,Haryana,107,NA,89,NA,57
+9,State,Himachal Pradesh,28,NA,62,NA,48
+10,State,Jharkhand,90,NA,77,NA,63
+11,State,Karnataka,378,NA,379,NA,296
+12,State,Kerala,92,NA,,NA,NA
+13,State,Madhya Pradesh,256,NA,318,NA,151
+14,State,Maharashtra,936,NA,891,NA,664
+15,State,Manipur,4,NA,6,NA,9
+16,State,Meghalaya,1,NA,5,NA,8
+17,State,Mizoram,7,NA,2,NA,0
+18,State,Nagaland,16,NA,1,NA,4
+19,State,Odisha,429,NA,353,NA,245
+20,State,Punjab,176,NA,169,NA,143
+21,State,Rajasthan,372,NA,424,NA,363
+22,State,Sikkim,0,NA,0,NA,0
+23,State,Tamil Nadu,264,NA,418,NA,304
+24,State,Telangana,139,NA,177,NA,84
+25,State,Tripura,6,NA,6,NA,0
+26,State,Uttar Pradesh,84,NA,134,NA,62
+27,State,Uttarakhand,17,NA,13,NA,14
+28,State,West Bengal,9,NA,21,NA,11
+Total State(s),Total State(s),Total State(s),4035,NA,4143,NA,3008
+29,Union Territories,A & N Islands,1,NA,3,NA,2
+30,Union Territories,Chandigarh,3,NA,5,NA,5
+31,Union Territories,D & N Haveli and Daman & Diu,2, +,1, +,0
+32,Union Territories,Delhi,6,NA,18,NA,12
+33,Union Territories,Jammu & Kashmir,82,*,73,*,71
+34,Union Territories,Ladakh,NA,NA,NA,NA,0
+35,Union Territories,Lakshadweep,0,NA,0,NA,0
+36,Union Territories,Puducherry,0,NA,1,NA,2
+Total UT(s),Total UT(s),Total UT(s),94,NA,101,NA,92
+Total All India,Total All India,Total All India,4129,NA,4244,NA,3100
